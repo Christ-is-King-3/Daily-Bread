@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T19:03:28.510638+00:00",
+  "updated": "2026-11-29T01:24:41.683870+00:00",
   "items": [
     {
       "title": "Crisis in Gaza: What to know and how to help",
@@ -16,6 +16,26 @@
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XSXl4OU5zMkZoRkpWTHlwQnNRV3VsUU9USU5sWEVTMmV5SXo4SnNUaGMteHBTSjhWRW9ENjM5M1F1VW10c2l1QmQzUHllaHpmMnppT1dIYmUyWHJ1UkZPT3dRWjZzM05iZE9RZUVHR1NORVk?oc=5",
           "publisher": "International Rescue Committee",
           "date": "Tue, 10 Nov 2026 08:00:00 GMT",
+          "section": "World"
+        }
+      ],
+      "reflectionStatus": "topic-guidance"
+    },
+    {
+      "title": "Yemen’s Hunger Crisis Worsens As Humanitarian Funding Drops To 20%",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUxUdng2UW8tQVNFSFhncm5adGZuLU45QWdUZTdPdjdVUHFxVVJGXzZyeGhFUHFSV3ItSGRiLTRfRTloeGU3SE93LWZ5UllSX0ltb2NXSEJQa2ZEZ2lDWjVxb2M1Z2wxODAwNlA0YzJrLTNDNnJNd3VDcGdxZ19kRVNtX3ZoazBNckpiVXRyVjhwZw?oc=5",
+      "publisher": "TVC News",
+      "date": "Sun, 29 Nov 2026 01:00:00 GMT",
+      "section": "World",
+      "sections": [
+        "World"
+      ],
+      "sources": [
+        {
+          "title": "Yemen’s Hunger Crisis Worsens As Humanitarian Funding Drops To 20%",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUxUdng2UW8tQVNFSFhncm5adGZuLU45QWdUZTdPdjdVUHFxVVJGXzZyeGhFUHFSV3ItSGRiLTRfRTloeGU3SE93LWZ5UllSX0ltb2NXSEJQa2ZEZ2lDWjVxb2M1Z2wxODAwNlA0YzJrLTNDNnJNd3VDcGdxZ19kRVNtX3ZoazBNckpiVXRyVjhwZw?oc=5",
+          "publisher": "TVC News",
+          "date": "Sun, 29 Nov 2026 01:00:00 GMT",
           "section": "World"
         }
       ],
@@ -56,26 +76,6 @@
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pQ09jRDFKQ1lXYmRVTmRiZjNBS0tiUTlERXFmTHY5bXZsLWZlUnFpZVUwcTE0LVNGLWhYUi1yZ2IyODRVOVJiR0ltalFMZzhUWGowQUt1cw?oc=5",
           "publisher": "UN News",
           "date": "Mon, 14 Sep 2026 07:00:00 GMT",
-          "section": "World"
-        }
-      ],
-      "reflectionStatus": "topic-guidance"
-    },
-    {
-      "title": "Gaza’s humanitarian crisis exposes fault lines in the global philanthropy and aid system",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOEJ5SmdxUnNKZjFzWEo0TEttNlhXNjB4TFBoZVN1dW9DNXlsdUhtYW5ldzNuZFd2YXlzMl83bVE4c3dvcWU2WGE5Si1wWGdyUGEwOWgtYUJmVG9xVkdYNUxoUFR4YWliWmNHUmJKZEF1TXltNC1HdjlpeGQxWTRjbi1HOHAxOEVLNDdJenJ5SzlfMElGYkJNaXBRdE4wcmhWY3ZUZm5vdlQ5bUJfN2p4VTdVbjF5eUJ0ZEZZOGpENmpZRHNM?oc=5",
-      "publisher": "Alliance magazine",
-      "date": "Wed, 28 Oct 2026 07:00:00 GMT",
-      "section": "World",
-      "sections": [
-        "World"
-      ],
-      "sources": [
-        {
-          "title": "Gaza’s humanitarian crisis exposes fault lines in the global philanthropy and aid system",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOEJ5SmdxUnNKZjFzWEo0TEttNlhXNjB4TFBoZVN1dW9DNXlsdUhtYW5ldzNuZFd2YXlzMl83bVE4c3dvcWU2WGE5Si1wWGdyUGEwOWgtYUJmVG9xVkdYNUxoUFR4YWliWmNHUmJKZEF1TXltNC1HdjlpeGQxWTRjbi1HOHAxOEVLNDdJenJ5SzlfMElGYkJNaXBRdE4wcmhWY3ZUZm5vdlQ5bUJfN2p4VTdVbjF5eUJ0ZEZZOGpENmpZRHNM?oc=5",
-          "publisher": "Alliance magazine",
-          "date": "Wed, 28 Oct 2026 07:00:00 GMT",
           "section": "World"
         }
       ],
@@ -258,30 +258,10 @@
   ],
   "pendingStories": [
     {
-      "title": "Department for Work and Pensions confirms cyber-attack on its systems",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYlFOMDgxd2lDNkc1aE1JTFEwbGNBOEVZdlVMV2NJSUl2Y0MxZHg0S3JlMmVEN3h2S1BaeTMyME0zSUpmM0JmcFg3SEx2dU9BUVhCNE90SU5GRUNpVDdkQXpqUkZOeVhVMnVIWU56MF82T1FQdnBIMUF1ZjJiWTAzSl8zcHBOT1kyYXlGWjBpQXZhMk1oX2VwNzVxRlJkMTZybVpDbHhSd2h2QUZvVm9oQjdZMldIblp5dEJZcms0bw?oc=5",
-      "publisher": "The Guardian",
-      "date": "Sat, 28 Nov 2026 18:05:00 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "Department for Work and Pensions confirms cyber-attack on its systems",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYlFOMDgxd2lDNkc1aE1JTFEwbGNBOEVZdlVMV2NJSUl2Y0MxZHg0S3JlMmVEN3h2S1BaeTMyME0zSUpmM0JmcFg3SEx2dU9BUVhCNE90SU5GRUNpVDdkQXpqUkZOeVhVMnVIWU56MF82T1FQdnBIMUF1ZjJiWTAzSl8zcHBOT1kyYXlGWjBpQXZhMk1oX2VwNzVxRlJkMTZybVpDbHhSd2h2QUZvVm9oQjdZMldIblp5dEJZcms0bw?oc=5",
-          "publisher": "The Guardian",
-          "date": "Sat, 28 Nov 2026 18:05:00 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
       "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxdEQ1aHdnYThITzZJdjVZSlhvSzZKeVk5ZmhvQTM5SVBqNjB6T1FpM3p0LW1MWHZGTTNsdmxXUkxpdllHa1lHSldYaGhtTWpvaU5VdlpsanQ?oc=5",
       "publisher": "BBC",
-      "date": "Sat, 28 Nov 2026 18:38:13 GMT",
+      "date": "Sat, 28 Nov 2026 17:26:29 GMT",
       "section": "UK",
       "sections": [
         "UK"
@@ -291,67 +271,47 @@
           "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxdEQ1aHdnYThITzZJdjVZSlhvSzZKeVk5ZmhvQTM5SVBqNjB6T1FpM3p0LW1MWHZGTTNsdmxXUkxpdllHa1lHSldYaGhtTWpvaU5VdlpsanQ?oc=5",
           "publisher": "BBC",
-          "date": "Sat, 28 Nov 2026 18:38:13 GMT",
+          "date": "Sat, 28 Nov 2026 17:26:29 GMT",
           "section": "UK"
         }
       ],
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "Keep Russia-Ukraine war out of the Mediterranean, Italy's Giorgia Meloni tells Volodymyr Zelenskyy",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZTdFMWRST0lmRXNZeHFHSklNX2RJSnpwNy1LdGJBOE5STXlaOWxubnJoTFpMaUNuLVpoNGJVbUh3OEVMQU1UWHpFTFhNZGxmVmtNR1U2YzhNQWFmNVB0SXhQOW5BSkN1UGI3b0xsUVBHU0hSQWFoTC1seHc1SnkyQjVLX0EtMWxYbmFhR1BMdXZOa3FCdjV3LUM2SnpaYk55VXBsQ1lJMkE4R0JIYWZBYXdDQlhTYzVBdzY5b21NQmRSNC1KcXVxRklBek4?oc=5",
-      "publisher": "Sky News",
-      "date": "Sat, 28 Nov 2026 12:20:42 GMT",
+      "title": "Department for Work and Pensions confirms cyber-attack on its systems",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYlFOMDgxd2lDNkc1aE1JTFEwbGNBOEVZdlVMV2NJSUl2Y0MxZHg0S3JlMmVEN3h2S1BaeTMyME0zSUpmM0JmcFg3SEx2dU9BUVhCNE90SU5GRUNpVDdkQXpqUkZOeVhVMnVIWU56MF82T1FQdnBIMUF1ZjJiWTAzSl8zcHBOT1kyYXlGWjBpQXZhMk1oX2VwNzVxRlJkMTZybVpDbHhSd2h2QUZvVm9oQjdZMldIblp5dEJZcms0bw?oc=5",
+      "publisher": "The Guardian",
+      "date": "Sat, 28 Nov 2026 16:46:00 GMT",
       "section": "UK",
       "sections": [
         "UK"
       ],
       "sources": [
         {
-          "title": "Keep Russia-Ukraine war out of the Mediterranean, Italy's Giorgia Meloni tells Volodymyr Zelenskyy",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZTdFMWRST0lmRXNZeHFHSklNX2RJSnpwNy1LdGJBOE5STXlaOWxubnJoTFpMaUNuLVpoNGJVbUh3OEVMQU1UWHpFTFhNZGxmVmtNR1U2YzhNQWFmNVB0SXhQOW5BSkN1UGI3b0xsUVBHU0hSQWFoTC1seHc1SnkyQjVLX0EtMWxYbmFhR1BMdXZOa3FCdjV3LUM2SnpaYk55VXBsQ1lJMkE4R0JIYWZBYXdDQlhTYzVBdzY5b21NQmRSNC1KcXVxRklBek4?oc=5",
-          "publisher": "Sky News",
-          "date": "Sat, 28 Nov 2026 12:20:42 GMT",
+          "title": "Department for Work and Pensions confirms cyber-attack on its systems",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYlFOMDgxd2lDNkc1aE1JTFEwbGNBOEVZdlVMV2NJSUl2Y0MxZHg0S3JlMmVEN3h2S1BaeTMyME0zSUpmM0JmcFg3SEx2dU9BUVhCNE90SU5GRUNpVDdkQXpqUkZOeVhVMnVIWU56MF82T1FQdnBIMUF1ZjJiWTAzSl8zcHBOT1kyYXlGWjBpQXZhMk1oX2VwNzVxRlJkMTZybVpDbHhSd2h2QUZvVm9oQjdZMldIblp5dEJZcms0bw?oc=5",
+          "publisher": "The Guardian",
+          "date": "Sat, 28 Nov 2026 16:46:00 GMT",
           "section": "UK"
         }
       ],
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "Expect fewer frosts and more hot days as UK seasons shift, says Met Office",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9icDQ0RmFLekRqdVFoejdzc0tSSTlYWWRCaUtWcXBoU200VlVHTndUaHctaFZYYTB2TTg4Y0ZVWlo2R3M3bXB4Y3dMRHgtYzdZUE05OElwa3dwbm5tUUJF?oc=5",
-      "publisher": "BBC",
-      "date": "Thu, 26 Nov 2026 00:08:07 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "Expect fewer frosts and more hot days as UK seasons shift, says Met Office",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9icDQ0RmFLekRqdVFoejdzc0tSSTlYWWRCaUtWcXBoU200VlVHTndUaHctaFZYYTB2TTg4Y0ZVWlo2R3M3bXB4Y3dMRHgtYzdZUE05OElwa3dwbm5tUUJF?oc=5",
-          "publisher": "BBC",
-          "date": "Thu, 26 Nov 2026 00:08:07 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "Ukraine-Russia war latest: Kyiv uses laser to shoot down Russian drone after Zelensky hits out at Trump",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeWl2OWpLLXZ2LUxGcWdadEtpeGJLQm5qeDFSUjFoYVBtdEFOTlBjRm1ILUVGS3RmblZCa0pMOFNHMzFSMy1aX2c0QmZNR1JGUjNqLWVxYjZRLWNWVzRKWVNoLXgySTlqV2J4Wk53Sko4RnR4b2I4WVMzZ01FZzQxSklYZmhkS0RrLUdrTXVnd2lxeEJ4THFiZkZwTEU5eFdHSmJ6T0RhY01YZXFZNmJ1QnhFbGJIeUVmc3p1Q2pSc1g1bUU?oc=5",
+      "title": "DWP latest to be hit in string of cyber attacks raising alarm across US and Europe",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGY1dnZjd0drM3NwTTlsQ3l0bG56VlVIVUY3NHl3NFlmZmY0NVA3Y1VjZUhmMWNKc1ItbjNwVFd3ZVA4czhUUml4bkJyeU9ReDdFa1J0OEgyZFVBaGNuYTh5UGFadENRVHZsaHI1NWNLWkRnUENkdXJkVEdaLVY4dEptbnNBSjhaY0JUWFNJTEVtX2ZUa09tbVVoRDhxREdzTUxsdy13?oc=5",
       "publisher": "The Independent",
-      "date": "Sat, 28 Nov 2026 17:53:54 GMT",
+      "date": "Sat, 28 Nov 2026 16:42:00 GMT",
       "section": "UK",
       "sections": [
         "UK"
       ],
       "sources": [
         {
-          "title": "Ukraine-Russia war latest: Kyiv uses laser to shoot down Russian drone after Zelensky hits out at Trump",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeWl2OWpLLXZ2LUxGcWdadEtpeGJLQm5qeDFSUjFoYVBtdEFOTlBjRm1ILUVGS3RmblZCa0pMOFNHMzFSMy1aX2c0QmZNR1JGUjNqLWVxYjZRLWNWVzRKWVNoLXgySTlqV2J4Wk53Sko4RnR4b2I4WVMzZ01FZzQxSklYZmhkS0RrLUdrTXVnd2lxeEJ4THFiZkZwTEU5eFdHSmJ6T0RhY01YZXFZNmJ1QnhFbGJIeUVmc3p1Q2pSc1g1bUU?oc=5",
+          "title": "DWP latest to be hit in string of cyber attacks raising alarm across US and Europe",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGY1dnZjd0drM3NwTTlsQ3l0bG56VlVIVUY3NHl3NFlmZmY0NVA3Y1VjZUhmMWNKc1ItbjNwVFd3ZVA4czhUUml4bkJyeU9ReDdFa1J0OEgyZFVBaGNuYTh5UGFadENRVHZsaHI1NWNLWkRnUENkdXJkVEdaLVY4dEptbnNBSjhaY0JUWFNJTEVtX2ZUa09tbVVoRDhxREdzTUxsdy13?oc=5",
           "publisher": "The Independent",
-          "date": "Sat, 28 Nov 2026 17:53:54 GMT",
+          "date": "Sat, 28 Nov 2026 16:42:00 GMT",
           "section": "UK"
         }
       ],
@@ -378,60 +338,100 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "Black barrister tells of racist abuse after Rupert Lowe viral tweet",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNmhlbkRBVlE5bkhvOWh3Qkd2aW1qUTdVaGFiZEVhM3VySU90bG9zOWp6TThLOVpEODBOUmJJQW1IQjFoRGVTalMzZUtOUHM1ektrSjBlT2k0SEUtLXBLdE1fa1NIVXBac3VjcTZJaU1pQkVBdUJqMC1mX2hhbld6cXk3cXBQSzJQclZuZTVIQU5NS0h2Rld0cHZscExNUUZuRnlVY2gxU3J3ZWRLTFNQWQ?oc=5",
-      "publisher": "The Guardian",
-      "date": "Sat, 28 Nov 2026 13:00:00 GMT",
+      "title": "Netanyahu offers to step down - and let Eisenkot rule first",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVDhxTVFuRWkzbUhlMXZqOFZCelVjZmZpWHRuMDhRamc3bHNRWFZfWE1kMFBaRnJMaV9EM0tTZzJCcXRhMGVoR05vbXF1bF94Wk0yNzlBcTF4VjBtd1dlTTZ0ZXVTUVBhb0k0bHhKVjExOTlvZXlOZVQ2dFIzdmpvc3dGcU5seXk2MXJBT1cxZmJYWFl4dUZUUQ?oc=5",
+      "publisher": "Sky News",
+      "date": "Sat, 28 Nov 2026 19:33:34 GMT",
       "section": "UK",
       "sections": [
         "UK"
       ],
       "sources": [
         {
-          "title": "Black barrister tells of racist abuse after Rupert Lowe viral tweet",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNmhlbkRBVlE5bkhvOWh3Qkd2aW1qUTdVaGFiZEVhM3VySU90bG9zOWp6TThLOVpEODBOUmJJQW1IQjFoRGVTalMzZUtOUHM1ektrSjBlT2k0SEUtLXBLdE1fa1NIVXBac3VjcTZJaU1pQkVBdUJqMC1mX2hhbld6cXk3cXBQSzJQclZuZTVIQU5NS0h2Rld0cHZscExNUUZuRnlVY2gxU3J3ZWRLTFNQWQ?oc=5",
-          "publisher": "The Guardian",
-          "date": "Sat, 28 Nov 2026 13:00:00 GMT",
+          "title": "Netanyahu offers to step down - and let Eisenkot rule first",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVDhxTVFuRWkzbUhlMXZqOFZCelVjZmZpWHRuMDhRamc3bHNRWFZfWE1kMFBaRnJMaV9EM0tTZzJCcXRhMGVoR05vbXF1bF94Wk0yNzlBcTF4VjBtd1dlTTZ0ZXVTUVBhb0k0bHhKVjExOTlvZXlOZVQ2dFIzdmpvc3dGcU5seXk2MXJBT1cxZmJYWFl4dUZUUQ?oc=5",
+          "publisher": "Sky News",
+          "date": "Sat, 28 Nov 2026 19:33:34 GMT",
           "section": "UK"
         }
       ],
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "GTA 6 crashes into top end of music chart after its record launch",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5idGlkc0t4ZDhKR3ktVHJDMFJnbWpzQnRlbURtSmNRa09jXzlIMERtU1dqekxwSllNUnowOWlkZWxxcXlvX1pDc1BVNzBNdVFvdWo3cFFHOUt5dE9YeHc?oc=5",
+      "title": "UK flu vaccine: Who should get it this winter and why?",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtWTZZcDNlWS13QWRZbWNybVdMOUJsVDVhX1o0VUd5bzAyMTFWeXVaY2dMeVNyTzNScXBfdE1LWTRiZndTUUJOM3NWUTZMWUlxRGhWVGV6MmFuNl8tVFE?oc=5",
       "publisher": "BBC",
-      "date": "Fri, 27 Nov 2026 16:18:18 GMT",
+      "date": "Sat, 28 Nov 2026 01:03:11 GMT",
       "section": "UK",
       "sections": [
         "UK"
       ],
       "sources": [
         {
-          "title": "GTA 6 crashes into top end of music chart after its record launch",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5idGlkc0t4ZDhKR3ktVHJDMFJnbWpzQnRlbURtSmNRa09jXzlIMERtU1dqekxwSllNUnowOWlkZWxxcXlvX1pDc1BVNzBNdVFvdWo3cFFHOUt5dE9YeHc?oc=5",
+          "title": "UK flu vaccine: Who should get it this winter and why?",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtWTZZcDNlWS13QWRZbWNybVdMOUJsVDVhX1o0VUd5bzAyMTFWeXVaY2dMeVNyTzNScXBfdE1LWTRiZndTUUJOM3NWUTZMWUlxRGhWVGV6MmFuNl8tVFE?oc=5",
           "publisher": "BBC",
-          "date": "Fri, 27 Nov 2026 16:18:18 GMT",
+          "date": "Sat, 28 Nov 2026 01:03:11 GMT",
           "section": "UK"
         }
       ],
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "Argentina fails to block oil drilling off Falkland Islands",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeFlyQTFRY0VhMkNrNnY0N0tET1FMUUZMXzQ2ZkE1cjRPOUs4a1BINFduYWhiZ3RIVmdHbUpCM29vMklram1jcVVXV0dieklGY2x6WXRZcHRJZTJ3d0pZTUVraWdSNUpiaVZkZ2hKQnI3eExTRmtVTngwcEpQUHBiYjRPSjBWQjB5YmZwczVMUWhyLWNQbXNKbVBYZ2V2ZEU4X0NldkUtTlNxdW1CX2k0?oc=5",
-      "publisher": "The Guardian",
-      "date": "Sat, 28 Nov 2026 12:11:00 GMT",
+      "title": "Town's last butcher closes after 46 years and says he 'can't compete' with online",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORDUyUFotVVpCY0xNUExpODBHN3k1Y0YxaURhUHJXLUdMUVdpQkY4TzMzZkVhWXotM3pvVE8yb05zLUNHbWs0RkdpNlpPTHFLTDlDMlJjN3dZX2o3S0JTcEVocTZZMGtndlhLM0xNZTlvd19PT053WnY5VDBtZmRRaXZaUWxWN0NaV1JTZHVfUHg?oc=5",
+      "publisher": "The Argus",
+      "date": "Sat, 28 Nov 2026 17:00:00 GMT",
       "section": "UK",
       "sections": [
         "UK"
       ],
       "sources": [
         {
-          "title": "Argentina fails to block oil drilling off Falkland Islands",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeFlyQTFRY0VhMkNrNnY0N0tET1FMUUZMXzQ2ZkE1cjRPOUs4a1BINFduYWhiZ3RIVmdHbUpCM29vMklram1jcVVXV0dieklGY2x6WXRZcHRJZTJ3d0pZTUVraWdSNUpiaVZkZ2hKQnI3eExTRmtVTngwcEpQUHBiYjRPSjBWQjB5YmZwczVMUWhyLWNQbXNKbVBYZ2V2ZEU4X0NldkUtTlNxdW1CX2k0?oc=5",
-          "publisher": "The Guardian",
-          "date": "Sat, 28 Nov 2026 12:11:00 GMT",
+          "title": "Town's last butcher closes after 46 years and says he 'can't compete' with online",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORDUyUFotVVpCY0xNUExpODBHN3k1Y0YxaURhUHJXLUdMUVdpQkY4TzMzZkVhWXotM3pvVE8yb05zLUNHbWs0RkdpNlpPTHFLTDlDMlJjN3dZX2o3S0JTcEVocTZZMGtndlhLM0xNZTlvd19PT053WnY5VDBtZmRRaXZaUWxWN0NaV1JTZHVfUHg?oc=5",
+          "publisher": "The Argus",
+          "date": "Sat, 28 Nov 2026 17:00:00 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "UK Championship: Mark Selby and Mark Williams advance on opening day",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yOGdKUUZTbVkwOVBMR2hFU0ptNFQxYy1hejVPb2dRUFlqVG9zc2w1bUR2dTRGZjVvU0NuSjBTQUhOZW93Q1FuSko5R2dXVmtjQ1ZON01HZ3RnSzVQaEpCemhUc2ZvcEx6Nmc?oc=5",
+      "publisher": "BBC",
+      "date": "Sat, 28 Nov 2026 19:05:30 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "UK Championship: Mark Selby and Mark Williams advance on opening day",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yOGdKUUZTbVkwOVBMR2hFU0ptNFQxYy1hejVPb2dRUFlqVG9zc2w1bUR2dTRGZjVvU0NuSjBTQUhOZW93Q1FuSko5R2dXVmtjQ1ZON01HZ3RnSzVQaEpCemhUc2ZvcEx6Nmc?oc=5",
+          "publisher": "BBC",
+          "date": "Sat, 28 Nov 2026 19:05:30 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "F1 LIVE: Qatar Grand Prix 2026 qualifying UK time, start time, grid, radio & updates",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpekI1djBKNmwycWJ1UVJ0dVRsMk1OTVlRODRuQkVtX2dyOGVnNHplTzhHYUNuUk0xWXNfUWdod2tDWlpiVEJCNE1UY3dmRnAzeFNQbjI4cWpmWUh2M1VvckNPek0?oc=5",
+      "publisher": "BBC",
+      "date": "Sat, 28 Nov 2026 18:52:04 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "F1 LIVE: Qatar Grand Prix 2026 qualifying UK time, start time, grid, radio & updates",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpekI1djBKNmwycWJ1UVJ0dVRsMk1OTVlRODRuQkVtX2dyOGVnNHplTzhHYUNuUk0xWXNfUWdod2tDWlpiVEJCNE1UY3dmRnAzeFNQbjI4cWpmWUh2M1VvckNPek0?oc=5",
+          "publisher": "BBC",
+          "date": "Sat, 28 Nov 2026 18:52:04 GMT",
           "section": "UK"
         }
       ],
