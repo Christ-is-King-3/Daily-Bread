@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:24:41.683870+00:00",
+  "updated": "2026-11-29T07:26:16.296345+00:00",
   "items": [
     {
       "title": "Crisis in Gaza: What to know and how to help",
@@ -16,26 +16,6 @@
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XSXl4OU5zMkZoRkpWTHlwQnNRV3VsUU9USU5sWEVTMmV5SXo4SnNUaGMteHBTSjhWRW9ENjM5M1F1VW10c2l1QmQzUHllaHpmMnppT1dIYmUyWHJ1UkZPT3dRWjZzM05iZE9RZUVHR1NORVk?oc=5",
           "publisher": "International Rescue Committee",
           "date": "Tue, 10 Nov 2026 08:00:00 GMT",
-          "section": "World"
-        }
-      ],
-      "reflectionStatus": "topic-guidance"
-    },
-    {
-      "title": "Yemen’s Hunger Crisis Worsens As Humanitarian Funding Drops To 20%",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUxUdng2UW8tQVNFSFhncm5adGZuLU45QWdUZTdPdjdVUHFxVVJGXzZyeGhFUHFSV3ItSGRiLTRfRTloeGU3SE93LWZ5UllSX0ltb2NXSEJQa2ZEZ2lDWjVxb2M1Z2wxODAwNlA0YzJrLTNDNnJNd3VDcGdxZ19kRVNtX3ZoazBNckpiVXRyVjhwZw?oc=5",
-      "publisher": "TVC News",
-      "date": "Sun, 29 Nov 2026 01:00:00 GMT",
-      "section": "World",
-      "sections": [
-        "World"
-      ],
-      "sources": [
-        {
-          "title": "Yemen’s Hunger Crisis Worsens As Humanitarian Funding Drops To 20%",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUxUdng2UW8tQVNFSFhncm5adGZuLU45QWdUZTdPdjdVUHFxVVJGXzZyeGhFUHFSV3ItSGRiLTRfRTloeGU3SE93LWZ5UllSX0ltb2NXSEJQa2ZEZ2lDWjVxb2M1Z2wxODAwNlA0YzJrLTNDNnJNd3VDcGdxZ19kRVNtX3ZoazBNckpiVXRyVjhwZw?oc=5",
-          "publisher": "TVC News",
-          "date": "Sun, 29 Nov 2026 01:00:00 GMT",
           "section": "World"
         }
       ],
@@ -62,6 +42,26 @@
       "reflectionStatus": "topic-guidance"
     },
     {
+      "title": "Yemen’s Hunger Crisis Worsens As Humanitarian Funding Drops To 20%",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUxUdng2UW8tQVNFSFhncm5adGZuLU45QWdUZTdPdjdVUHFxVVJGXzZyeGhFUHFSV3ItSGRiLTRfRTloeGU3SE93LWZ5UllSX0ltb2NXSEJQa2ZEZ2lDWjVxb2M1Z2wxODAwNlA0YzJrLTNDNnJNd3VDcGdxZ19kRVNtX3ZoazBNckpiVXRyVjhwZw?oc=5",
+      "publisher": "TVC News",
+      "date": "Sun, 29 Nov 2026 01:00:00 GMT",
+      "section": "World",
+      "sections": [
+        "World"
+      ],
+      "sources": [
+        {
+          "title": "Yemen’s Hunger Crisis Worsens As Humanitarian Funding Drops To 20%",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUxUdng2UW8tQVNFSFhncm5adGZuLU45QWdUZTdPdjdVUHFxVVJGXzZyeGhFUHFSV3ItSGRiLTRfRTloeGU3SE93LWZ5UllSX0ltb2NXSEJQa2ZEZ2lDWjVxb2M1Z2wxODAwNlA0YzJrLTNDNnJNd3VDcGdxZ19kRVNtX3ZoazBNckpiVXRyVjhwZw?oc=5",
+          "publisher": "TVC News",
+          "date": "Sun, 29 Nov 2026 01:00:00 GMT",
+          "section": "World"
+        }
+      ],
+      "reflectionStatus": "topic-guidance"
+    },
+    {
       "title": "UN agencies warn humanitarian system in Sudan ‘could collapse’",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pQ09jRDFKQ1lXYmRVTmRiZjNBS0tiUTlERXFmTHY5bXZsLWZlUnFpZVUwcTE0LVNGLWhYUi1yZ2IyODRVOVJiR0ltalFMZzhUWGowQUt1cw?oc=5",
       "publisher": "UN News",
@@ -82,29 +82,29 @@
       "reflectionStatus": "topic-guidance"
     },
     {
-      "title": "Gaza Catastrophe Highlights World’s Need to Break Silence",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON09MQ3Y4dWc1cGVmWHQ3MlBYa2tOUHczbmFLRjJoSERxbU16U3FEUWFQZ3VFSHhJaUFjQmk3cGJ3S3lqZ3pWc3pwRHU5bXN6b21qczJ0REY4aEhRbGFWQWJtM1RWUHE5cG1ESlJZNTFLQmhQWVRET2JIekIzSVh5MU1GeE1JSi1Za21yR0ZzZnVROXU2eHZkRDJUVTktUk9Na2oydk9R?oc=5",
-      "publisher": "اسلام تايمز",
-      "date": "Thu, 26 Nov 2026 09:08:07 GMT",
+      "title": "The UN and the crisis in Sudan (Jan-Jun 2026)",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwaEFlNTNhTk5jcnlfcWgtUG9zdVViUzdvNmc1YTBYOE93SDBzTnBvak11MXMtMTVYUEd1SDktOXZrSHJQRlAxSUNDb3pqYzhxWEdnaWtLVGVHazN4ZXMzUXBXQWZuUFZ0dGFtcWhkUDR4ZVk?oc=5",
+      "publisher": "Unric",
+      "date": "Wed, 23 Sep 2026 07:00:00 GMT",
       "section": "World",
       "sections": [
         "World"
       ],
       "sources": [
         {
-          "title": "Gaza Catastrophe Highlights World’s Need to Break Silence",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON09MQ3Y4dWc1cGVmWHQ3MlBYa2tOUHczbmFLRjJoSERxbU16U3FEUWFQZ3VFSHhJaUFjQmk3cGJ3S3lqZ3pWc3pwRHU5bXN6b21qczJ0REY4aEhRbGFWQWJtM1RWUHE5cG1ESlJZNTFLQmhQWVRET2JIekIzSVh5MU1GeE1JSi1Za21yR0ZzZnVROXU2eHZkRDJUVTktUk9Na2oydk9R?oc=5",
-          "publisher": "اسلام تايمز",
-          "date": "Thu, 26 Nov 2026 09:08:07 GMT",
+          "title": "The UN and the crisis in Sudan (Jan-Jun 2026)",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwaEFlNTNhTk5jcnlfcWgtUG9zdVViUzdvNmc1YTBYOE93SDBzTnBvak11MXMtMTVYUEd1SDktOXZrSHJQRlAxSUNDb3pqYzhxWEdnaWtLVGVHazN4ZXMzUXBXQWZuUFZ0dGFtcWhkUDR4ZVk?oc=5",
+          "publisher": "Unric",
+          "date": "Wed, 23 Sep 2026 07:00:00 GMT",
           "section": "World"
         }
       ],
       "reflectionStatus": "topic-guidance"
     },
     {
-      "title": "New Zealand commune’s funding trust loses charity status over child labor and other misconduct",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWFphRndtb2c0b1lSaHUwMW5yU3o5bGIyWkJrR1pPbkl0TUI0OHVNaWViZktxOU5mY3I2YnkyRVZsMGJpRS11dHFnenlrMFRRd2xzWTh5amhuQkd5bHJReHZGSE5mRG5uY2sxMjNEclRlSDJyTzZYZjRRNmtaM2NlMXl5dDRiOFVQZ1Z1OXpYS1A1ZjFPVnR6SFFxN0VzZTRQeEZmYnQxZmtNTzNKdDRfTzVVRHh6dW8xUk8yWUJ3VGowSlVUbTBpeQ?oc=5",
-      "publisher": "Survivors Network of those Abused by Priests",
+      "title": "New Zealand commune's funding trust loses charity status over child labor and other misconduct",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVlc1SDVSQmZocUxiQmN1elBMTjQ2dUN1aVZCM0xXQUZMVnJ0UkQ0R2JBUjlSMW9vbzhmOVgtWDdZVWh5SHVnQ0ZGQWxYRkM2Q0tuc05BVmZQN1RteUlnNmZ5blZtc1dnc1BHT1BhZVotaDZ2dF9lTWlUMGFybUZNZkVwVk1NaU9ZMFh2RlhtQWFEa3hGTy03djZYM21qTDhOOXB2Yi1QYld3Tk5IbTlFaTlxNDg5YVZoMTFTbVNLeUJ3ZWxHOXRxYTVqTHlVcnJfcFh3SVk1ZngxR2ZRNlp0Mg?oc=5",
+      "publisher": "The Washington Post",
       "date": "Tue, 22 Sep 2026 07:00:00 GMT",
       "section": "Christian world",
       "sections": [
@@ -112,17 +112,10 @@
       ],
       "sources": [
         {
-          "title": "New Zealand commune’s funding trust loses charity status over child labor and other misconduct",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWFphRndtb2c0b1lSaHUwMW5yU3o5bGIyWkJrR1pPbkl0TUI0OHVNaWViZktxOU5mY3I2YnkyRVZsMGJpRS11dHFnenlrMFRRd2xzWTh5amhuQkd5bHJReHZGSE5mRG5uY2sxMjNEclRlSDJyTzZYZjRRNmtaM2NlMXl5dDRiOFVQZ1Z1OXpYS1A1ZjFPVnR6SFFxN0VzZTRQeEZmYnQxZmtNTzNKdDRfTzVVRHh6dW8xUk8yWUJ3VGowSlVUbTBpeQ?oc=5",
-          "publisher": "Survivors Network of those Abused by Priests",
+          "title": "New Zealand commune's funding trust loses charity status over child labor and other misconduct",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVlc1SDVSQmZocUxiQmN1elBMTjQ2dUN1aVZCM0xXQUZMVnJ0UkQ0R2JBUjlSMW9vbzhmOVgtWDdZVWh5SHVnQ0ZGQWxYRkM2Q0tuc05BVmZQN1RteUlnNmZ5blZtc1dnc1BHT1BhZVotaDZ2dF9lTWlUMGFybUZNZkVwVk1NaU9ZMFh2RlhtQWFEa3hGTy03djZYM21qTDhOOXB2Yi1QYld3Tk5IbTlFaTlxNDg5YVZoMTFTbVNLeUJ3ZWxHOXRxYTVqTHlVcnJfcFh3SVk1ZngxR2ZRNlp0Mg?oc=5",
+          "publisher": "The Washington Post",
           "date": "Tue, 22 Sep 2026 07:00:00 GMT",
-          "section": "Christian world"
-        },
-        {
-          "title": "Child labour from age six among findings as Gloriavale Trust loses charity status",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSDM0WmpvMDRCVFJLUFFMN0thRDJfc1o5bGZydjZXcWgwd0N3REctYVFVejJ2dmxzdll2NFhVNHZybk9Wa3pjOU5OcmtrNl9Cd3FhRTM0WVpQeDhlUXhTWVVYdDhaNm16a2ItMDN0cV9maUtvX3FpTHVvWFZKWGRDaDYxei1Cd0tlUjdGZVUxRGxuLXZ0Qm93UlR5d3hGQ0tzbWtteGNtekM5Z3dzS3NPX1k0cFUxQQ?oc=5",
-          "publisher": "Stuff",
-          "date": "Mon, 21 Sep 2026 07:00:00 GMT",
           "section": "Christian world"
         },
         {
@@ -136,40 +129,20 @@
       "reflectionStatus": "topic-guidance"
     },
     {
-      "title": "'Bittersweet' win after decade-long fight over Gloriavale trust",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYUc0bi1wV21zQ1RfX2FFcnpIME83N3FXSVFrQzlOZjNWT2x4ZnRCdEM2cWFpNEcyYnVmYUtnbkIzVU1aWjhQa0YwOXJmS3ZTOWE3U1JPYnlhNzlBekRMYk9HMEJEUlJqTFgyYTBKbW9fdFFmcm4wYXBZaE1PcE1IQmkwYWRHdGpQdFhPWno2X3NiRmxFMTlhQnJTWUdIQQ?oc=5",
-      "publisher": "1News",
-      "date": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "title": "Charity Commission opens case into Essex church",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYUM3NnR0MDFLWDhvQ0p5Z2tKV2JEblIzc28wWWZmMmJ2OG83LVJWeEZqZ29HUDhiazBhQTZ6cnpyT2JfTHFrQzFublBKaklCR2NXNHp5dFVtTGtaRkdYWUtEZDF2eWNJUGtkWERxX1dRTnduUE41Qlh4dWUzS0h5M0pkc2J4TG51MWhr?oc=5",
+      "publisher": "www.christiantoday.com",
+      "date": "Thu, 11 Jun 2026 07:00:00 GMT",
       "section": "Christian world",
       "sections": [
         "Christian world"
       ],
       "sources": [
         {
-          "title": "'Bittersweet' win after decade-long fight over Gloriavale trust",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYUc0bi1wV21zQ1RfX2FFcnpIME83N3FXSVFrQzlOZjNWT2x4ZnRCdEM2cWFpNEcyYnVmYUtnbkIzVU1aWjhQa0YwOXJmS3ZTOWE3U1JPYnlhNzlBekRMYk9HMEJEUlJqTFgyYTBKbW9fdFFmcm4wYXBZaE1PcE1IQmkwYWRHdGpQdFhPWno2X3NiRmxFMTlhQnJTWUdIQQ?oc=5",
-          "publisher": "1News",
-          "date": "Wed, 23 Sep 2026 07:00:00 GMT",
-          "section": "Christian world"
-        }
-      ],
-      "reflectionStatus": "topic-guidance"
-    },
-    {
-      "title": "Faith, Work and Family - Why business is so central in our Community",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTmE4X05VQTU0NUJ4VVZCc0c3ejdkRFRqVjJKUnUyZENERzNLWnNWbjJoVy13Y0RzWnREdThSWlNsb2lVNTJvUlBieDNqOWhEc3dxeng1RDIzaWhRVjlfS1lHV05IVkFYQXBPYUJfTFROYUFhWlUtdTJjQUNMWEdBVGhTZkFBYS1PU0pTdG1pWVdTZVVxcXlfTFctMXlhaEVWNjU5RFAtSy0yelVmdjhDV21JbE1LRlRneGtZZGRTX3I?oc=5",
-      "publisher": "Plymouth Brethren Christian Church",
-      "date": "Wed, 15 Apr 2026 11:36:09 GMT",
-      "section": "Christian world",
-      "sections": [
-        "Christian world"
-      ],
-      "sources": [
-        {
-          "title": "Faith, Work and Family - Why business is so central in our Community",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTmE4X05VQTU0NUJ4VVZCc0c3ejdkRFRqVjJKUnUyZENERzNLWnNWbjJoVy13Y0RzWnREdThSWlNsb2lVNTJvUlBieDNqOWhEc3dxeng1RDIzaWhRVjlfS1lHV05IVkFYQXBPYUJfTFROYUFhWlUtdTJjQUNMWEdBVGhTZkFBYS1PU0pTdG1pWVdTZVVxcXlfTFctMXlhaEVWNjU5RFAtSy0yelVmdjhDV21JbE1LRlRneGtZZGRTX3I?oc=5",
-          "publisher": "Plymouth Brethren Christian Church",
-          "date": "Wed, 15 Apr 2026 11:36:09 GMT",
+          "title": "Charity Commission opens case into Essex church",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYUM3NnR0MDFLWDhvQ0p5Z2tKV2JEblIzc28wWWZmMmJ2OG83LVJWeEZqZ29HUDhiazBhQTZ6cnpyT2JfTHFrQzFublBKaklCR2NXNHp5dFVtTGtaRkdYWUtEZDF2eWNJUGtkWERxX1dRTnduUE41Qlh4dWUzS0h5M0pkc2J4TG51MWhr?oc=5",
+          "publisher": "www.christiantoday.com",
+          "date": "Thu, 11 Jun 2026 07:00:00 GMT",
           "section": "Christian world"
         }
       ],
@@ -190,6 +163,86 @@
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWjNOemlfd1l1cVZMbHI1UmZNMEpiUXFxWXhPcHlXQkxLUm4wUkZiVUNwWEVSSkszMTh3S0w4MFdtSTktaTBOM2hYaE1Oa2h1N3lkTnRuV216NkUwNDVNY1VvMGdNZzZTXzhRcktNOGV6cU5TNlhEMjN1dTNLTHFGaXo1REFzakMtaFJHNUEwenF3XzQzd1Y4YlBsTUFfNEZQdjBUQWpCdw?oc=5",
           "publisher": "Civil Society Media",
           "date": "Thu, 28 May 2026 07:00:00 GMT",
+          "section": "Christian world"
+        }
+      ],
+      "reflectionStatus": "topic-guidance"
+    },
+    {
+      "title": "PBCC, Business and Political Donations: The Facts",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeTNiMkUwQW1zUzdOVlhtS0UxTGhJZDlsTDJibDZaQUVKUkxpRjJsV1JxMG8tQk81clBlSE1QY0x3YkZpbzJYYk5xWWsyZ1hOOE5yYjJiVlIxcVExRHB3eVhkZkp2VzZZZUNNMGlaamtKV1pHdGZDMU1WMHVudVdpdnpkYlAzb1RQeUdNTzZ4c2l4Q2tYZDl4V0ZsTW56aUFvWVpodnNRTTE?oc=5",
+      "publisher": "Plymouth Brethren Christian Church",
+      "date": "Wed, 15 Apr 2026 13:39:19 GMT",
+      "section": "Christian world",
+      "sections": [
+        "Christian world"
+      ],
+      "sources": [
+        {
+          "title": "PBCC, Business and Political Donations: The Facts",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeTNiMkUwQW1zUzdOVlhtS0UxTGhJZDlsTDJibDZaQUVKUkxpRjJsV1JxMG8tQk81clBlSE1QY0x3YkZpbzJYYk5xWWsyZ1hOOE5yYjJiVlIxcVExRHB3eVhkZkp2VzZZZUNNMGlaamtKV1pHdGZDMU1WMHVudVdpdnpkYlAzb1RQeUdNTzZ4c2l4Q2tYZDl4V0ZsTW56aUFvWVpodnNRTTE?oc=5",
+          "publisher": "Plymouth Brethren Christian Church",
+          "date": "Wed, 15 Apr 2026 13:39:19 GMT",
+          "section": "Christian world"
+        }
+      ],
+      "reflectionStatus": "topic-guidance"
+    },
+    {
+      "title": "Bustling charity shop is welcoming hub for Thirsk community",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ2xuei1hM09wSFBUbjdscGVWVmVfaHdhbHFCODZQbFhtRmFUMWxJU2lzUS1Eb2gxXzQzNnFHSndpbExmbXpINkkyeG1BWERDWXVESVY5dzFDQjBjbHhLZ3JDYW1zQkxNN0M0b0JPZ1FtVUxpZjRfblFuT0lScWVRV1VES1BCODFFd21iTTI3Nnhsdm92?oc=5",
+      "publisher": "The Salvation Army",
+      "date": "Wed, 16 Sep 2026 07:00:00 GMT",
+      "section": "Christian world",
+      "sections": [
+        "Christian world"
+      ],
+      "sources": [
+        {
+          "title": "Bustling charity shop is welcoming hub for Thirsk community",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ2xuei1hM09wSFBUbjdscGVWVmVfaHdhbHFCODZQbFhtRmFUMWxJU2lzUS1Eb2gxXzQzNnFHSndpbExmbXpINkkyeG1BWERDWXVESVY5dzFDQjBjbHhLZ3JDYW1zQkxNN0M0b0JPZ1FtVUxpZjRfblFuT0lScWVRV1VES1BCODFFd21iTTI3Nnhsdm92?oc=5",
+          "publisher": "The Salvation Army",
+          "date": "Wed, 16 Sep 2026 07:00:00 GMT",
+          "section": "Christian world"
+        }
+      ],
+      "reflectionStatus": "topic-guidance"
+    },
+    {
+      "title": "Sign up to Faith Will to leave a lasting legacy of Quaker change",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0xSUXJsV2cxWlhRcDZEbktKM1hxZHBFZ2hwR1YxeDFybXVpalJaalMzY2ZIdjl6ck9QbWY3ZkFTYV9GX3JmYTYxYW9rb2t5TjJKdDUxX2xuZTBKRXdzMnNxQTMtV1l6UXJialI1eVRBaDNvTWx6bFZjVWxFZ3lydFRGVmliSGpiTF9kY2M3NlJRMmw3ZE9UZV81dXoyQjRLUjJsWU4zTjdTNzg?oc=5",
+      "publisher": "Quakers in Britain",
+      "date": "Mon, 01 Jul 2024 07:00:00 GMT",
+      "section": "Christian world",
+      "sections": [
+        "Christian world"
+      ],
+      "sources": [
+        {
+          "title": "Sign up to Faith Will to leave a lasting legacy of Quaker change",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0xSUXJsV2cxWlhRcDZEbktKM1hxZHBFZ2hwR1YxeDFybXVpalJaalMzY2ZIdjl6ck9QbWY3ZkFTYV9GX3JmYTYxYW9rb2t5TjJKdDUxX2xuZTBKRXdzMnNxQTMtV1l6UXJialI1eVRBaDNvTWx6bFZjVWxFZ3lydFRGVmliSGpiTF9kY2M3NlJRMmw3ZE9UZV81dXoyQjRLUjJsWU4zTjdTNzg?oc=5",
+          "publisher": "Quakers in Britain",
+          "date": "Mon, 01 Jul 2024 07:00:00 GMT",
+          "section": "Christian world"
+        }
+      ],
+      "reflectionStatus": "topic-guidance"
+    },
+    {
+      "title": "'I gave last 46p': Young people tell how they felt pressure to donate to church",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YVGZnQ2ZkRzI3eURwMVlYZU0wVVB4WDh0Ym0wUGtFZzdoaHI3alFWYTZvQlh1Tjkyejh6OTlLenlHQ0JxeTFTY3V2UTg2YkRGanlMb3FpLXRQcWFa?oc=5",
+      "publisher": "BBC",
+      "date": "Fri, 23 Jan 2026 08:00:00 GMT",
+      "section": "Christian world",
+      "sections": [
+        "Christian world"
+      ],
+      "sources": [
+        {
+          "title": "'I gave last 46p': Young people tell how they felt pressure to donate to church",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YVGZnQ2ZkRzI3eURwMVlYZU0wVVB4WDh0Ym0wUGtFZzdoaHI3alFWYTZvQlh1Tjkyejh6OTlLenlHQ0JxeTFTY3V2UTg2YkRGanlMb3FpLXRQcWFa?oc=5",
+          "publisher": "BBC",
+          "date": "Fri, 23 Jan 2026 08:00:00 GMT",
           "section": "Christian world"
         }
       ],
@@ -219,7 +272,7 @@
       "title": "Papal Charity ACN launches latest report on Christian Persecution",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR19peW1SdGx4WkpCM1VwTWlHZTlLUUN6b2d2M3g1WlZ0cmk2MldkQThSdVBEaUczUzlGWS1mOThFcjVoeVZ4RmYzN2pIbDRQMU5kS2Z5YjlVVkk4TkFwWnJsQUw2bnhwX0MwVHFVV2hNblh2VXl6alJGMXdXYy1raXowaEF3eHdqTzhFMA?oc=5",
       "publisher": "Catholic News",
-      "date": "Wed, 18 Nov 2026 17:27:48 GMT",
+      "date": "Wed, 18 Nov 2026 08:00:00 GMT",
       "section": "Christian world",
       "sections": [
         "Christian world"
@@ -229,7 +282,7 @@
           "title": "Papal Charity ACN launches latest report on Christian Persecution",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR19peW1SdGx4WkpCM1VwTWlHZTlLUUN6b2d2M3g1WlZ0cmk2MldkQThSdVBEaUczUzlGWS1mOThFcjVoeVZ4RmYzN2pIbDRQMU5kS2Z5YjlVVkk4TkFwWnJsQUw2bnhwX0MwVHFVV2hNblh2VXl6alJGMXdXYy1raXowaEF3eHdqTzhFMA?oc=5",
           "publisher": "Catholic News",
-          "date": "Wed, 18 Nov 2026 17:27:48 GMT",
+          "date": "Wed, 18 Nov 2026 08:00:00 GMT",
           "section": "Christian world"
         }
       ],
@@ -259,9 +312,9 @@
   "pendingStories": [
     {
       "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxdEQ1aHdnYThITzZJdjVZSlhvSzZKeVk5ZmhvQTM5SVBqNjB6T1FpM3p0LW1MWHZGTTNsdmxXUkxpdllHa1lHSldYaGhtTWpvaU5VdlpsanQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EdnVWME9LU1hIZVBqdUs5NHUtLUc2VUU4ckl2UkhnZUJVRHdVbEZSOFpLRlhGb1pXalNCcHg0MjI0OVZ5c2sySWZSc2tXUDNBUElTSU9yYXk2QjFSRlE?oc=5",
       "publisher": "BBC",
-      "date": "Sat, 28 Nov 2026 17:26:29 GMT",
+      "date": "Sat, 28 Nov 2026 16:25:44 GMT",
       "section": "UK",
       "sections": [
         "UK"
@@ -269,69 +322,9 @@
       "sources": [
         {
           "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxdEQ1aHdnYThITzZJdjVZSlhvSzZKeVk5ZmhvQTM5SVBqNjB6T1FpM3p0LW1MWHZGTTNsdmxXUkxpdllHa1lHSldYaGhtTWpvaU5VdlpsanQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EdnVWME9LU1hIZVBqdUs5NHUtLUc2VUU4ckl2UkhnZUJVRHdVbEZSOFpLRlhGb1pXalNCcHg0MjI0OVZ5c2sySWZSc2tXUDNBUElTSU9yYXk2QjFSRlE?oc=5",
           "publisher": "BBC",
-          "date": "Sat, 28 Nov 2026 17:26:29 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "Department for Work and Pensions confirms cyber-attack on its systems",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYlFOMDgxd2lDNkc1aE1JTFEwbGNBOEVZdlVMV2NJSUl2Y0MxZHg0S3JlMmVEN3h2S1BaeTMyME0zSUpmM0JmcFg3SEx2dU9BUVhCNE90SU5GRUNpVDdkQXpqUkZOeVhVMnVIWU56MF82T1FQdnBIMUF1ZjJiWTAzSl8zcHBOT1kyYXlGWjBpQXZhMk1oX2VwNzVxRlJkMTZybVpDbHhSd2h2QUZvVm9oQjdZMldIblp5dEJZcms0bw?oc=5",
-      "publisher": "The Guardian",
-      "date": "Sat, 28 Nov 2026 16:46:00 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "Department for Work and Pensions confirms cyber-attack on its systems",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYlFOMDgxd2lDNkc1aE1JTFEwbGNBOEVZdlVMV2NJSUl2Y0MxZHg0S3JlMmVEN3h2S1BaeTMyME0zSUpmM0JmcFg3SEx2dU9BUVhCNE90SU5GRUNpVDdkQXpqUkZOeVhVMnVIWU56MF82T1FQdnBIMUF1ZjJiWTAzSl8zcHBOT1kyYXlGWjBpQXZhMk1oX2VwNzVxRlJkMTZybVpDbHhSd2h2QUZvVm9oQjdZMldIblp5dEJZcms0bw?oc=5",
-          "publisher": "The Guardian",
-          "date": "Sat, 28 Nov 2026 16:46:00 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "DWP latest to be hit in string of cyber attacks raising alarm across US and Europe",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGY1dnZjd0drM3NwTTlsQ3l0bG56VlVIVUY3NHl3NFlmZmY0NVA3Y1VjZUhmMWNKc1ItbjNwVFd3ZVA4czhUUml4bkJyeU9ReDdFa1J0OEgyZFVBaGNuYTh5UGFadENRVHZsaHI1NWNLWkRnUENkdXJkVEdaLVY4dEptbnNBSjhaY0JUWFNJTEVtX2ZUa09tbVVoRDhxREdzTUxsdy13?oc=5",
-      "publisher": "The Independent",
-      "date": "Sat, 28 Nov 2026 16:42:00 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "DWP latest to be hit in string of cyber attacks raising alarm across US and Europe",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGY1dnZjd0drM3NwTTlsQ3l0bG56VlVIVUY3NHl3NFlmZmY0NVA3Y1VjZUhmMWNKc1ItbjNwVFd3ZVA4czhUUml4bkJyeU9ReDdFa1J0OEgyZFVBaGNuYTh5UGFadENRVHZsaHI1NWNLWkRnUENkdXJkVEdaLVY4dEptbnNBSjhaY0JUWFNJTEVtX2ZUa09tbVVoRDhxREdzTUxsdy13?oc=5",
-          "publisher": "The Independent",
-          "date": "Sat, 28 Nov 2026 16:42:00 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "Unpaid TV licence or cycling on pavement could bar people from settling in UK",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWnNSNDQ2SDRxVlVncXNCdTFBN2xqOVBoUDgyRHp3djZ6R2lMX0daQ2VsaVV5Zmw5aFl0WVE0OFdPbWdtN0JTYllYd0tqb1AxMFNJZjdBWDRfcWtPLWxMYnEtNEdVMUktNWpUdkhYTWVoYnFodjVQSmFuN24xMndreWpRcHNVSy1CSnpKeklnUndRc28xZnBjcXp6MGhxdm81TFNRbGd2Z0FZcUpTM1RhZjhGV1c1T2IxNVlhUk1fcDJuN0k?oc=5",
-      "publisher": "The Guardian",
-      "date": "Sat, 28 Nov 2026 08:00:00 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "Unpaid TV licence or cycling on pavement could bar people from settling in UK",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWnNSNDQ2SDRxVlVncXNCdTFBN2xqOVBoUDgyRHp3djZ6R2lMX0daQ2VsaVV5Zmw5aFl0WVE0OFdPbWdtN0JTYllYd0tqb1AxMFNJZjdBWDRfcWtPLWxMYnEtNEdVMUktNWpUdkhYTWVoYnFodjVQSmFuN24xMndreWpRcHNVSy1CSnpKeklnUndRc28xZnBjcXp6MGhxdm81TFNRbGd2Z0FZcUpTM1RhZjhGV1c1T2IxNVlhUk1fcDJuN0k?oc=5",
-          "publisher": "The Guardian",
-          "date": "Sat, 28 Nov 2026 08:00:00 GMT",
+          "date": "Sat, 28 Nov 2026 16:25:44 GMT",
           "section": "UK"
         }
       ],
@@ -358,6 +351,66 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
+      "title": "Unpaid TV licence or cycling on pavement could bar people from settling in UK",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWnNSNDQ2SDRxVlVncXNCdTFBN2xqOVBoUDgyRHp3djZ6R2lMX0daQ2VsaVV5Zmw5aFl0WVE0OFdPbWdtN0JTYllYd0tqb1AxMFNJZjdBWDRfcWtPLWxMYnEtNEdVMUktNWpUdkhYTWVoYnFodjVQSmFuN24xMndreWpRcHNVSy1CSnpKeklnUndRc28xZnBjcXp6MGhxdm81TFNRbGd2Z0FZcUpTM1RhZjhGV1c1T2IxNVlhUk1fcDJuN0k?oc=5",
+      "publisher": "The Guardian",
+      "date": "Sat, 28 Nov 2026 08:00:00 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "Unpaid TV licence or cycling on pavement could bar people from settling in UK",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWnNSNDQ2SDRxVlVncXNCdTFBN2xqOVBoUDgyRHp3djZ6R2lMX0daQ2VsaVV5Zmw5aFl0WVE0OFdPbWdtN0JTYllYd0tqb1AxMFNJZjdBWDRfcWtPLWxMYnEtNEdVMUktNWpUdkhYTWVoYnFodjVQSmFuN24xMndreWpRcHNVSy1CSnpKeklnUndRc28xZnBjcXp6MGhxdm81TFNRbGd2Z0FZcUpTM1RhZjhGV1c1T2IxNVlhUk1fcDJuN0k?oc=5",
+          "publisher": "The Guardian",
+          "date": "Sat, 28 Nov 2026 08:00:00 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pRE00dnVWTUxzcndCWGh5Wi12MmhFVmNycWZNckxZa0pzc3NiS1hxVEJwbXNYa0ZmYVlRTXVBd09xUGJpQkRxSS1BMmRKRnJvcXpuay10cmI2dmxnUGc?oc=5",
+      "publisher": "BBC",
+      "date": "Sat, 28 Nov 2026 12:15:45 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "Argentina's bid to stop Falklands oil drilling rejected",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pRE00dnVWTUxzcndCWGh5Wi12MmhFVmNycWZNckxZa0pzc3NiS1hxVEJwbXNYa0ZmYVlRTXVBd09xUGJpQkRxSS1BMmRKRnJvcXpuay10cmI2dmxnUGc?oc=5",
+          "publisher": "BBC",
+          "date": "Sat, 28 Nov 2026 12:15:45 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGYldwYk80M0s5M0hVTDd3YnByTTI5LTRoS1piUHBxbENLVXlCTjQyNl9fSU1sRW5wT2lrTEVKQXVINWxrdkxSTldhWEZIcjlZbEFsckE4Vm9rcG5ENnc?oc=5",
+      "publisher": "BBC",
+      "date": "Sat, 28 Nov 2026 21:06:28 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGYldwYk80M0s5M0hVTDd3YnByTTI5LTRoS1piUHBxbENLVXlCTjQyNl9fSU1sRW5wT2lrTEVKQXVINWxrdkxSTldhWEZIcjlZbEFsckE4Vm9rcG5ENnc?oc=5",
+          "publisher": "BBC",
+          "date": "Sat, 28 Nov 2026 21:06:28 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
       "title": "UK flu vaccine: Who should get it this winter and why?",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtWTZZcDNlWS13QWRZbWNybVdMOUJsVDVhX1o0VUd5bzAyMTFWeXVaY2dMeVNyTzNScXBfdE1LWTRiZndTUUJOM3NWUTZMWUlxRGhWVGV6MmFuNl8tVFE?oc=5",
       "publisher": "BBC",
@@ -378,20 +431,40 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "Town's last butcher closes after 46 years and says he 'can't compete' with online",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORDUyUFotVVpCY0xNUExpODBHN3k1Y0YxaURhUHJXLUdMUVdpQkY4TzMzZkVhWXotM3pvVE8yb05zLUNHbWs0RkdpNlpPTHFLTDlDMlJjN3dZX2o3S0JTcEVocTZZMGtndlhLM0xNZTlvd19PT053WnY5VDBtZmRRaXZaUWxWN0NaV1JTZHVfUHg?oc=5",
-      "publisher": "The Argus",
-      "date": "Sat, 28 Nov 2026 17:00:00 GMT",
+      "title": "F1 LIVE: Qatar Grand Prix 2026 qualifying UK time, start time, grid, radio & updates",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpekI1djBKNmwycWJ1UVJ0dVRsMk1OTVlRODRuQkVtX2dyOGVnNHplTzhHYUNuUk0xWXNfUWdod2tDWlpiVEJCNE1UY3dmRnAzeFNQbjI4cWpmWUh2M1VvckNPek0?oc=5",
+      "publisher": "BBC",
+      "date": "Sat, 28 Nov 2026 18:52:04 GMT",
       "section": "UK",
       "sections": [
         "UK"
       ],
       "sources": [
         {
-          "title": "Town's last butcher closes after 46 years and says he 'can't compete' with online",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORDUyUFotVVpCY0xNUExpODBHN3k1Y0YxaURhUHJXLUdMUVdpQkY4TzMzZkVhWXotM3pvVE8yb05zLUNHbWs0RkdpNlpPTHFLTDlDMlJjN3dZX2o3S0JTcEVocTZZMGtndlhLM0xNZTlvd19PT053WnY5VDBtZmRRaXZaUWxWN0NaV1JTZHVfUHg?oc=5",
-          "publisher": "The Argus",
-          "date": "Sat, 28 Nov 2026 17:00:00 GMT",
+          "title": "F1 LIVE: Qatar Grand Prix 2026 qualifying UK time, start time, grid, radio & updates",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpekI1djBKNmwycWJ1UVJ0dVRsMk1OTVlRODRuQkVtX2dyOGVnNHplTzhHYUNuUk0xWXNfUWdod2tDWlpiVEJCNE1UY3dmRnAzeFNQbjI4cWpmWUh2M1VvckNPek0?oc=5",
+          "publisher": "BBC",
+          "date": "Sat, 28 Nov 2026 18:52:04 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "Black barrister tells of racist abuse after Rupert Lowe viral tweet",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNmhlbkRBVlE5bkhvOWh3Qkd2aW1qUTdVaGFiZEVhM3VySU90bG9zOWp6TThLOVpEODBOUmJJQW1IQjFoRGVTalMzZUtOUHM1ektrSjBlT2k0SEUtLXBLdE1fa1NIVXBac3VjcTZJaU1pQkVBdUJqMC1mX2hhbld6cXk3cXBQSzJQclZuZTVIQU5NS0h2Rld0cHZscExNUUZuRnlVY2gxU3J3ZWRLTFNQWQ?oc=5",
+      "publisher": "The Guardian",
+      "date": "Sat, 28 Nov 2026 19:12:00 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "Black barrister tells of racist abuse after Rupert Lowe viral tweet",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNmhlbkRBVlE5bkhvOWh3Qkd2aW1qUTdVaGFiZEVhM3VySU90bG9zOWp6TThLOVpEODBOUmJJQW1IQjFoRGVTalMzZUtOUHM1ektrSjBlT2k0SEUtLXBLdE1fa1NIVXBac3VjcTZJaU1pQkVBdUJqMC1mX2hhbld6cXk3cXBQSzJQclZuZTVIQU5NS0h2Rld0cHZscExNUUZuRnlVY2gxU3J3ZWRLTFNQWQ?oc=5",
+          "publisher": "The Guardian",
+          "date": "Sat, 28 Nov 2026 19:12:00 GMT",
           "section": "UK"
         }
       ],
@@ -412,26 +485,6 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yOGdKUUZTbVkwOVBMR2hFU0ptNFQxYy1hejVPb2dRUFlqVG9zc2w1bUR2dTRGZjVvU0NuSjBTQUhOZW93Q1FuSko5R2dXVmtjQ1ZON01HZ3RnSzVQaEpCemhUc2ZvcEx6Nmc?oc=5",
           "publisher": "BBC",
           "date": "Sat, 28 Nov 2026 19:05:30 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "F1 LIVE: Qatar Grand Prix 2026 qualifying UK time, start time, grid, radio & updates",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpekI1djBKNmwycWJ1UVJ0dVRsMk1OTVlRODRuQkVtX2dyOGVnNHplTzhHYUNuUk0xWXNfUWdod2tDWlpiVEJCNE1UY3dmRnAzeFNQbjI4cWpmWUh2M1VvckNPek0?oc=5",
-      "publisher": "BBC",
-      "date": "Sat, 28 Nov 2026 18:52:04 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "F1 LIVE: Qatar Grand Prix 2026 qualifying UK time, start time, grid, radio & updates",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpekI1djBKNmwycWJ1UVJ0dVRsMk1OTVlRODRuQkVtX2dyOGVnNHplTzhHYUNuUk0xWXNfUWdod2tDWlpiVEJCNE1UY3dmRnAzeFNQbjI4cWpmWUh2M1VvckNPek0?oc=5",
-          "publisher": "BBC",
-          "date": "Sat, 28 Nov 2026 18:52:04 GMT",
           "section": "UK"
         }
       ],
@@ -518,60 +571,20 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "Letter: Food pantry grateful for Interfaith Food Drive donations",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOC12WVoweUZXQTZWRGx5dWI5dnR0Y1U4dy1nVF93eWVTcXJwN1VZY3k1RTRKSnEzSmgxZ1Q0dE0tUGpIdGZma0xPQVkzZm13LTVUMnRwNk9SMnVIM0pobG1TRDFnSU5tYWlJSGdaQUNrc29oRnV5WUNzTElOYlJjM2N0UmhmU0piNXdHNmhxZjAtS3ZaUkZvOXBZbjE0dG1jaVdz?oc=5",
-      "publisher": "State-Journal",
-      "date": "Fri, 27 Nov 2026 04:05:41 GMT",
+      "title": "Christian charity offers £20k for to support befriending projects",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWUtfOGFFS1NCZlVqMDNRMWVUQmJyMWNyYUpra1Qzemp4RDZzck1CdnVwRHVnMHR3Rll4QVRReFhrcXV0eFN5RHRnUUhlaDZjQW5fa3FOVHRlRXhWVklkWWk5bFBnY3l6M0c0WTF1S1JXY0ZsT3JiczVXX2VxTE1MY2tRQS1DbnNUN1F6WGx4bzVlcDFKLW1EejRXOXNOcGhSbzl5RGFxRm52bTd3ZV9PVzhMSGx5SldFdThIeWlGZ3MzaV83ODRV?oc=5",
+      "publisher": "The Church Times",
+      "date": "Fri, 01 Sep 2023 07:00:00 GMT",
       "section": "Christian world",
       "sections": [
         "Christian world"
       ],
       "sources": [
         {
-          "title": "Letter: Food pantry grateful for Interfaith Food Drive donations",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOC12WVoweUZXQTZWRGx5dWI5dnR0Y1U4dy1nVF93eWVTcXJwN1VZY3k1RTRKSnEzSmgxZ1Q0dE0tUGpIdGZma0xPQVkzZm13LTVUMnRwNk9SMnVIM0pobG1TRDFnSU5tYWlJSGdaQUNrc29oRnV5WUNzTElOYlJjM2N0UmhmU0piNXdHNmhxZjAtS3ZaUkZvOXBZbjE0dG1jaVdz?oc=5",
-          "publisher": "State-Journal",
-          "date": "Fri, 27 Nov 2026 04:05:41 GMT",
-          "section": "Christian world"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "Sikh charity seeks end to church-only rule",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYNmFmeGdDMDBRbDNZRnRGeHhHRmpFOFN2QlBkSG03MW9YUnZrZnQ1UTF4cmJscGRqUi1ETnJJMXRKMzJYdEtUbktJTlFiWVppNmM3R2ltUjJGdmpUMXc?oc=5",
-      "publisher": "BBC",
-      "date": "Tue, 15 Sep 2026 07:00:00 GMT",
-      "section": "Christian world",
-      "sections": [
-        "Christian world"
-      ],
-      "sources": [
-        {
-          "title": "Sikh charity seeks end to church-only rule",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYNmFmeGdDMDBRbDNZRnRGeHhHRmpFOFN2QlBkSG03MW9YUnZrZnQ1UTF4cmJscGRqUi1ETnJJMXRKMzJYdEtUbktJTlFiWVppNmM3R2ltUjJGdmpUMXc?oc=5",
-          "publisher": "BBC",
-          "date": "Tue, 15 Sep 2026 07:00:00 GMT",
-          "section": "Christian world"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "Christian charity highlights religious freedom concerns among World Cup nations",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWW1aUEdRNjlWOGhHVjhDZnJ1Tmc0eWROTzczSDNNWTVNdEE0d1IyQmJ4LU1YQklOSXNEN29FQlhYOHpYOVJJSjBYMFIzcC1CekRuOHlBcTYzbmJoMGw4d0RGWnBYeHJteVY2Z0I3WXZlaGc5Q2hVVE8weDlxT0xzRTN6b3V3elYtQllYQ1ZZbjhaejV4aDFOUENxT0h4Y0ZURFBidnk3alRwZmZBMVo4OC1sUkw0QQ?oc=5",
-      "publisher": "www.christiantoday.com",
-      "date": "Sat, 20 Jun 2026 07:00:00 GMT",
-      "section": "Christian world",
-      "sections": [
-        "Christian world"
-      ],
-      "sources": [
-        {
-          "title": "Christian charity highlights religious freedom concerns among World Cup nations",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWW1aUEdRNjlWOGhHVjhDZnJ1Tmc0eWROTzczSDNNWTVNdEE0d1IyQmJ4LU1YQklOSXNEN29FQlhYOHpYOVJJSjBYMFIzcC1CekRuOHlBcTYzbmJoMGw4d0RGWnBYeHJteVY2Z0I3WXZlaGc5Q2hVVE8weDlxT0xzRTN6b3V3elYtQllYQ1ZZbjhaejV4aDFOUENxT0h4Y0ZURFBidnk3alRwZmZBMVo4OC1sUkw0QQ?oc=5",
-          "publisher": "www.christiantoday.com",
-          "date": "Sat, 20 Jun 2026 07:00:00 GMT",
+          "title": "Christian charity offers £20k for to support befriending projects",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWUtfOGFFS1NCZlVqMDNRMWVUQmJyMWNyYUpra1Qzemp4RDZzck1CdnVwRHVnMHR3Rll4QVRReFhrcXV0eFN5RHRnUUhlaDZjQW5fa3FOVHRlRXhWVklkWWk5bFBnY3l6M0c0WTF1S1JXY0ZsT3JiczVXX2VxTE1MY2tRQS1DbnNUN1F6WGx4bzVlcDFKLW1EejRXOXNOcGhSbzl5RGFxRm52bTd3ZV9PVzhMSGx5SldFdThIeWlGZ3MzaV83ODRV?oc=5",
+          "publisher": "The Church Times",
+          "date": "Fri, 01 Sep 2023 07:00:00 GMT",
           "section": "Christian world"
         }
       ],
@@ -699,10 +712,10 @@
     }
   ],
   "coverage": {
-    "total": 34,
-    "published": 12,
-    "pending": 22,
+    "total": 35,
+    "published": 15,
+    "pending": 20,
     "individuallyReviewed": 0,
-    "topicGuidance": 12
+    "topicGuidance": 15
   }
 }
