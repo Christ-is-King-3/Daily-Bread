@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T07:48:25.677237+00:00",
+  "updated": "2026-11-30T13:33:06.309132+00:00",
   "items": [
     {
       "title": "UN warns of worsening humanitarian crisis for displaced families in Yemen",
@@ -16,26 +16,6 @@
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb0wyUzg1M3dScTVZeEM3bDFhQVI3bEljWmJyVVMxUnctam9OWlZqV2l4cjdMcElYWVBFaDJoeE5Ua0NINWdmdmhOVWppTWJNaVloci1FTU9GYllOeWd0NGZFc1JvYTdiR0NwWXliMTFjejYwMFZxbExURDBlVmotSXlkR0VjUEF5VTI4cFh2MFp4RjZEUHpldlVLUzZrRWtqaEdVbkx6TXZhN3F4bG9N?oc=5",
           "publisher": "A News",
           "date": "Sun, 29 Nov 2026 18:19:38 GMT",
-          "section": "World"
-        }
-      ],
-      "reflectionStatus": "topic-guidance"
-    },
-    {
-      "title": "Crisis in Gaza: What to know and how to help",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XSXl4OU5zMkZoRkpWTHlwQnNRV3VsUU9USU5sWEVTMmV5SXo4SnNUaGMteHBTSjhWRW9ENjM5M1F1VW10c2l1QmQzUHllaHpmMnppT1dIYmUyWHJ1UkZPT3dRWjZzM05iZE9RZUVHR1NORVk?oc=5",
-      "publisher": "International Rescue Committee",
-      "date": "Tue, 10 Nov 2026 08:00:00 GMT",
-      "section": "World",
-      "sections": [
-        "World"
-      ],
-      "sources": [
-        {
-          "title": "Crisis in Gaza: What to know and how to help",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XSXl4OU5zMkZoRkpWTHlwQnNRV3VsUU9USU5sWEVTMmV5SXo4SnNUaGMteHBTSjhWRW9ENjM5M1F1VW10c2l1QmQzUHllaHpmMnppT1dIYmUyWHJ1UkZPT3dRWjZzM05iZE9RZUVHR1NORVk?oc=5",
-          "publisher": "International Rescue Committee",
-          "date": "Tue, 10 Nov 2026 08:00:00 GMT",
           "section": "World"
         }
       ],
@@ -63,6 +43,26 @@
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUTkotM0VSdEg4d04zVDBOLWxGaDJTYURiS3VTNVljZXJDTXBKNXlxcUE0OGlrY2ZubEFINkxWU3hoeHlQeFpkd0JYc2lfRUI2eFNIb2NmejRyNkpoSEVV?oc=5",
           "publisher": "Welcome to the United Nations",
           "date": "Wed, 19 Aug 2026 07:00:00 GMT",
+          "section": "World"
+        }
+      ],
+      "reflectionStatus": "topic-guidance"
+    },
+    {
+      "title": "Crisis in Gaza: What to know and how to help",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XSXl4OU5zMkZoRkpWTHlwQnNRV3VsUU9USU5sWEVTMmV5SXo4SnNUaGMteHBTSjhWRW9ENjM5M1F1VW10c2l1QmQzUHllaHpmMnppT1dIYmUyWHJ1UkZPT3dRWjZzM05iZE9RZUVHR1NORVk?oc=5",
+      "publisher": "International Rescue Committee",
+      "date": "Tue, 10 Nov 2026 08:00:00 GMT",
+      "section": "World",
+      "sections": [
+        "World"
+      ],
+      "sources": [
+        {
+          "title": "Crisis in Gaza: What to know and how to help",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XSXl4OU5zMkZoRkpWTHlwQnNRV3VsUU9USU5sWEVTMmV5SXo4SnNUaGMteHBTSjhWRW9ENjM5M1F1VW10c2l1QmQzUHllaHpmMnppT1dIYmUyWHJ1UkZPT3dRWjZzM05iZE9RZUVHR1NORVk?oc=5",
+          "publisher": "International Rescue Committee",
+          "date": "Tue, 10 Nov 2026 08:00:00 GMT",
           "section": "World"
         }
       ],
@@ -271,6 +271,113 @@
   ],
   "pendingStories": [
     {
+      "title": "Poundland sale risks being torpedoed by row over Dealz chain",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX0RzOWhmbmVXc0xwUmljdFo4b19nZUxKN1VFTkRLUlJFQjlLMXVSWFBPMkFHVWpuTFJnQTdZZVVjSDZQOVBTOEJUU0ZLQVN0QkYxVHQyd0NUb3ZCNjRsZDZkNy1kVkNFWUdxNGdqZEI2RG9pYXdzYlJ3MmZWbmdIYUYtVWFpYVVpWFcyN0RGazFSWF9tRjcxM1hwaHg?oc=5",
+      "publisher": "Sky News",
+      "date": "Mon, 30 Nov 2026 10:58:54 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "Poundland sale risks being torpedoed by row over Dealz chain",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX0RzOWhmbmVXc0xwUmljdFo4b19nZUxKN1VFTkRLUlJFQjlLMXVSWFBPMkFHVWpuTFJnQTdZZVVjSDZQOVBTOEJUU0ZLQVN0QkYxVHQyd0NUb3ZCNjRsZDZkNy1kVkNFWUdxNGdqZEI2RG9pYXdzYlJ3MmZWbmdIYUYtVWFpYVVpWFcyN0RGazFSWF9tRjcxM1hwaHg?oc=5",
+          "publisher": "Sky News",
+          "date": "Mon, 30 Nov 2026 10:58:54 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "Army's Ajax armoured vehicle had serious safety concerns, review finds - as further £2.2bn committed",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLTJzVnBxOWZBVVdVc3JvZmNPMVhOTmJjdE8zX1UxMnFlZzBqUVFvVlExTDV4bzVKc2pQc05jdGdFLVA5cXlabnhhNUhvNm1qTHYwVTBUdThDMm5Qdko2ZHk2ZVpsTHBqM0dKQXpFTzFxd05LaUV5bEw2RHNqTUthbVU5REdRYnBzcERtU0JnQkVidWhlMzlBbjZOQTF2dGZJa1lXaEw5WFV4M3RNRDV1R24tMWVrUF9SNjFScG15b2s3dVYzdUVxdGdfUQ?oc=5",
+      "publisher": "Sky News",
+      "date": "Mon, 30 Nov 2026 12:25:50 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "Army's Ajax armoured vehicle had serious safety concerns, review finds - as further £2.2bn committed",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLTJzVnBxOWZBVVdVc3JvZmNPMVhOTmJjdE8zX1UxMnFlZzBqUVFvVlExTDV4bzVKc2pQc05jdGdFLVA5cXlabnhhNUhvNm1qTHYwVTBUdThDMm5Qdko2ZHk2ZVpsTHBqM0dKQXpFTzFxd05LaUV5bEw2RHNqTUthbVU5REdRYnBzcERtU0JnQkVidWhlMzlBbjZOQTF2dGZJa1lXaEw5WFV4M3RNRDV1R24tMWVrUF9SNjFScG15b2s3dVYzdUVxdGdfUQ?oc=5",
+          "publisher": "Sky News",
+          "date": "Mon, 30 Nov 2026 12:25:50 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "Spain election live: Pedro Sánchez resigns as Socialist Party leader",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JTmY4Y0FIZmVlcUU5cVNuUVV5NzY2ajNYQVlRYmkyVUdoUGpkMlV4d0NYSXRKMWE0N1NxWF94LWNNa2FBS1lSS1ljTkZRbWNSN0J0UkxiTDY?oc=5",
+      "publisher": "BBC",
+      "date": "Mon, 30 Nov 2026 12:30:59 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "Spain election live: Pedro Sánchez resigns as Socialist Party leader",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JTmY4Y0FIZmVlcUU5cVNuUVV5NzY2ajNYQVlRYmkyVUdoUGpkMlV4d0NYSXRKMWE0N1NxWF94LWNNa2FBS1lSS1ljTkZRbWNSN0J0UkxiTDY?oc=5",
+          "publisher": "BBC",
+          "date": "Mon, 30 Nov 2026 12:30:59 GMT",
+          "section": "UK"
+        },
+        {
+          "title": "Spanish election results: Pedro Sanchez resigns as socialist party leader after defeat",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTzMxYzVBWHF6NmxaZERNZW1obWJ4NFM4cEVEb1ljdDZqLU1lYjZGSWZFbGpDdHF4dHBKTnNqLTdmLWZaaFEtdm1XRENWTTRkbnNCQkt2NE9aRlRyUk9jZGFLVm1wRVVleWNEVGFXU3d6VjdYbXlVWmhIQnVfMW5Nb3hSZDBadG1qUGk5bW1ncmx5ZTJ2cjctYnNubVVORndobTY3THdhN3pLdzV4a21VcUR6T0dsV2NDMnRSSEpST1pydjV6bEFzSFNkaw?oc=5",
+          "publisher": "Sky News",
+          "date": "Mon, 30 Nov 2026 11:24:49 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "Train delays and cancellations expected as heavy rain warnings issued across UK",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRkFud0Q2bGViUGZxNjlxLWJKTWhPR24zQ3VfU0UwRTB5cXJnSXpuUmhCZm94Y0I2bTBUWWF5ZGxwWHk2XzRxVkZTRTdTRWxtb3NtWmdEWVFacHl5Tm5iVWdLUmFTbjFkZW5zUHg4VUlDb3R5STZ6WDFKckpvMkNnYnZzcVNONmxrdlBzRHVwZThrTWRIX0dQTEk1WHFwU0pOT0NOdEdJSzZZOTc0d0U4bHNWb2ZVek1GTFFn?oc=5",
+      "publisher": "The Guardian",
+      "date": "Mon, 30 Nov 2026 12:10:00 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "Train delays and cancellations expected as heavy rain warnings issued across UK",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRkFud0Q2bGViUGZxNjlxLWJKTWhPR24zQ3VfU0UwRTB5cXJnSXpuUmhCZm94Y0I2bTBUWWF5ZGxwWHk2XzRxVkZTRTdTRWxtb3NtWmdEWVFacHl5Tm5iVWdLUmFTbjFkZW5zUHg4VUlDb3R5STZ6WDFKckpvMkNnYnZzcVNONmxrdlBzRHVwZThrTWRIX0dQTEk1WHFwU0pOT0NOdEdJSzZZOTc0d0U4bHNWb2ZVek1GTFFn?oc=5",
+          "publisher": "The Guardian",
+          "date": "Mon, 30 Nov 2026 12:10:00 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "UK weather: Met Office issues yellow warnings as November ends with heavy rain",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GOVJiSHJOcVFpUXk5X01id0hLOTMya0RyQXpSQk1IVGFJbHpEUGNVZzhmSmZWcUlaaERDcmcxdVR0VW9LQTZIWXlXWGlEWE5HZmdXU2pWZXZHMlE5RC1F?oc=5",
+      "publisher": "BBC",
+      "date": "Sun, 29 Nov 2026 00:54:39 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "UK weather: Met Office issues yellow warnings as November ends with heavy rain",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GOVJiSHJOcVFpUXk5X01id0hLOTMya0RyQXpSQk1IVGFJbHpEUGNVZzhmSmZWcUlaaERDcmcxdVR0VW9LQTZIWXlXWGlEWE5HZmdXU2pWZXZHMlE5RC1F?oc=5",
+          "publisher": "BBC",
+          "date": "Sun, 29 Nov 2026 00:54:39 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
       "title": "More than 6 million UK adults would refuse vaccinations, study suggests",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMGk5VnN6WXY1M0Z5eXFBc0w0bFByVzB3RmdrenBab08wUllJaS1ZTTkwU0VBa0stU1VSczNoazM0YzI3SWNtSk5nV0ZYWUlYLXRBb014aUJGdml2cUJEbUVtQlZ6ZEM3ejJTTjNQZDFud3BSTzQ2d3UzOG1SaGtmNjVneG4zbkZtZ3FmT2JUb0dVbjdTQl80bENhOHJOVDRPN0hOSEUzZkJkdlZmSVRn?oc=5",
       "publisher": "The Guardian",
@@ -311,46 +418,6 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "UK weather: Met Office issues yellow warnings as November ends with heavy rain",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GOVJiSHJOcVFpUXk5X01id0hLOTMya0RyQXpSQk1IVGFJbHpEUGNVZzhmSmZWcUlaaERDcmcxdVR0VW9LQTZIWXlXWGlEWE5HZmdXU2pWZXZHMlE5RC1F?oc=5",
-      "publisher": "BBC",
-      "date": "Sun, 29 Nov 2026 00:54:39 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "UK weather: Met Office issues yellow warnings as November ends with heavy rain",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GOVJiSHJOcVFpUXk5X01id0hLOTMya0RyQXpSQk1IVGFJbHpEUGNVZzhmSmZWcUlaaERDcmcxdVR0VW9LQTZIWXlXWGlEWE5HZmdXU2pWZXZHMlE5RC1F?oc=5",
-          "publisher": "BBC",
-          "date": "Sun, 29 Nov 2026 00:54:39 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "GTA 6 crashes into top end of music chart after its record launch",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5idGlkc0t4ZDhKR3ktVHJDMFJnbWpzQnRlbURtSmNRa09jXzlIMERtU1dqekxwSllNUnowOWlkZWxxcXlvX1pDc1BVNzBNdVFvdWo3cFFHOUt5dE9YeHc?oc=5",
-      "publisher": "BBC",
-      "date": "Fri, 27 Nov 2026 16:18:18 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "GTA 6 crashes into top end of music chart after its record launch",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5idGlkc0t4ZDhKR3ktVHJDMFJnbWpzQnRlbURtSmNRa09jXzlIMERtU1dqekxwSllNUnowOWlkZWxxcXlvX1pDc1BVNzBNdVFvdWo3cFFHOUt5dE9YeHc?oc=5",
-          "publisher": "BBC",
-          "date": "Fri, 27 Nov 2026 16:18:18 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
       "title": "No 10 says it still intends to bring in law to strip Peter Mandelson of peerage",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRkd3RExNZFNFWEFoR2VTbTUyd1EzTXpuM1g4NTRiNGxEV0NINE5lS3VQYVBESGhDUmZxbEhzN3RQQVdsMEFfTE5CLTVfNGZ6a3ZxWHdaQkpQTHUyTnF6SGgtMk1fa2Nzc1ZvcnBUVm9SbnRsX2pfTmJ2SW5kczJoa1dKN0dIakw3RnFWNUY0dnR6dWM?oc=5",
       "publisher": "The Guardian",
@@ -365,86 +432,6 @@
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRkd3RExNZFNFWEFoR2VTbTUyd1EzTXpuM1g4NTRiNGxEV0NINE5lS3VQYVBESGhDUmZxbEhzN3RQQVdsMEFfTE5CLTVfNGZ6a3ZxWHdaQkpQTHUyTnF6SGgtMk1fa2Nzc1ZvcnBUVm9SbnRsX2pfTmJ2SW5kczJoa1dKN0dIakw3RnFWNUY0dnR6dWM?oc=5",
           "publisher": "The Guardian",
           "date": "Sun, 29 Nov 2026 17:55:00 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "Man City denied last-gasp penalty in huge VAR controversy in pulsating Arsenal draw",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTQwN3puZ0FCTlpHOHo2dkZRMnMtMC1zR3FJbDZCa1NmR29XZ0tqTlpWT2ZNME9GZHhDSUszWlVMTDVwMlNBUE1adi1kdm5ta3VjaG5jVjVHOXNtajY2YkpIUllzU0dvam9yVUdZa1pZcDZBOXVzZW9kdW1rR3V3dnBYZ3dnaUFjMzM4?oc=5",
-      "publisher": "The Mirror",
-      "date": "Sun, 29 Nov 2026 18:35:43 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "Man City denied last-gasp penalty in huge VAR controversy in pulsating Arsenal draw",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTQwN3puZ0FCTlpHOHo2dkZRMnMtMC1zR3FJbDZCa1NmR29XZ0tqTlpWT2ZNME9GZHhDSUszWlVMTDVwMlNBUE1adi1kdm5ta3VjaG5jVjVHOXNtajY2YkpIUllzU0dvam9yVUdZa1pZcDZBOXVzZW9kdW1rR3V3dnBYZ3dnaUFjMzM4?oc=5",
-          "publisher": "The Mirror",
-          "date": "Sun, 29 Nov 2026 18:35:43 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "Benjamin Netanyahu holds talks with Gadi Eisenkot after offer to relinquish power temporarily",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVDhxTVFuRWkzbUhlMXZqOFZCelVjZmZpWHRuMDhRamc3bHNRWFZfWE1kMFBaRnJMaV9EM0tTZzJCcXRhMGVoR05vbXF1bF94Wk0yNzlBcTF4VjBtd1dlTTZ0ZXVTUVBhb0k0bHhKVjExOTlvZXlOZVQ2dFIzdmpvc3dGcU5seXk2MXJBT1cxZmJYWFl4dUZUUQ?oc=5",
-      "publisher": "Sky News",
-      "date": "Sun, 29 Nov 2026 13:47:43 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "Benjamin Netanyahu holds talks with Gadi Eisenkot after offer to relinquish power temporarily",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVDhxTVFuRWkzbUhlMXZqOFZCelVjZmZpWHRuMDhRamc3bHNRWFZfWE1kMFBaRnJMaV9EM0tTZzJCcXRhMGVoR05vbXF1bF94Wk0yNzlBcTF4VjBtd1dlTTZ0ZXVTUVBhb0k0bHhKVjExOTlvZXlOZVQ2dFIzdmpvc3dGcU5seXk2MXJBT1cxZmJYWFl4dUZUUQ?oc=5",
-          "publisher": "Sky News",
-          "date": "Sun, 29 Nov 2026 13:47:43 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "Unpaid TV licence or cycling on pavement could bar people from settling in UK",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWnNSNDQ2SDRxVlVncXNCdTFBN2xqOVBoUDgyRHp3djZ6R2lMX0daQ2VsaVV5Zmw5aFl0WVE0OFdPbWdtN0JTYllYd0tqb1AxMFNJZjdBWDRfcWtPLWxMYnEtNEdVMUktNWpUdkhYTWVoYnFodjVQSmFuN24xMndreWpRcHNVSy1CSnpKeklnUndRc28xZnBjcXp6MGhxdm81TFNRbGd2Z0FZcUpTM1RhZjhGV1c1T2IxNVlhUk1fcDJuN0k?oc=5",
-      "publisher": "The Guardian",
-      "date": "Sat, 28 Nov 2026 08:00:00 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "Unpaid TV licence or cycling on pavement could bar people from settling in UK",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWnNSNDQ2SDRxVlVncXNCdTFBN2xqOVBoUDgyRHp3djZ6R2lMX0daQ2VsaVV5Zmw5aFl0WVE0OFdPbWdtN0JTYllYd0tqb1AxMFNJZjdBWDRfcWtPLWxMYnEtNEdVMUktNWpUdkhYTWVoYnFodjVQSmFuN24xMndreWpRcHNVSy1CSnpKeklnUndRc28xZnBjcXp6MGhxdm81TFNRbGd2Z0FZcUpTM1RhZjhGV1c1T2IxNVlhUk1fcDJuN0k?oc=5",
-          "publisher": "The Guardian",
-          "date": "Sat, 28 Nov 2026 08:00:00 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR1duWWxuMkh0cXpLSXVpSDdhcG5vc0ozSWQzSkh1cFFmOGJvbDhHYXJ4a0Qtbl85VnlxSE02WDlueEJHYWdMZG9DdXE4dHAxRWtlcGhBWEZfTWdzUHUzWXpQd3ZjanpaeE51T0w2N1U3TUJOcWJVSkhNdy1PRTRQUUxMcDNxalVZYnI2RUZMSzJiVjhneE8zWlR0eS1wbEU?oc=5",
-      "publisher": "The Guardian",
-      "date": "Sun, 29 Nov 2026 11:15:00 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR1duWWxuMkh0cXpLSXVpSDdhcG5vc0ozSWQzSkh1cFFmOGJvbDhHYXJ4a0Qtbl85VnlxSE02WDlueEJHYWdMZG9DdXE4dHAxRWtlcGhBWEZfTWdzUHUzWXpQd3ZjanpaeE51T0w2N1U3TUJOcWJVSkhNdy1PRTRQUUxMcDNxalVZYnI2RUZMSzJiVjhneE8zWlR0eS1wbEU?oc=5",
-          "publisher": "The Guardian",
-          "date": "Sun, 29 Nov 2026 11:15:00 GMT",
           "section": "UK"
         }
       ],
@@ -712,9 +699,9 @@
     }
   ],
   "coverage": {
-    "total": 35,
+    "total": 34,
     "published": 13,
-    "pending": 22,
+    "pending": 21,
     "individuallyReviewed": 0,
     "topicGuidance": 13
   }
