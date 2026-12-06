@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:25:29.622986+00:00",
+  "updated": "2026-12-06T07:25:32.286207+00:00",
   "items": [
     {
       "title": "What's happening in Gaza? Latest humanitarian update",
@@ -76,26 +76,6 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jSDdQYS1LUDNXUHBxTXI4bnNyMnE1dnB5NUxielZLbGRpbVFoLVRvalFEWkk5VS1mMDF5YzdkMXJLMzg2ZjR3S3lHM3JNeG5kR3JROVZ2eEJ2bzliTHVaM3RiRWlLYUpDQW9F?oc=5",
           "publisher": "BORGEN Magazine",
           "date": "Tue, 01 Dec 2026 11:00:20 GMT",
-          "section": "World"
-        }
-      ],
-      "reflectionStatus": "topic-guidance"
-    },
-    {
-      "title": "Lewis Hamilton calls for action on Gaza crisis: 'World needs to step up'",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeFB1cG9IN2ZkYTlvbmJIa1NqU3ZnZ29SQzdPNm11OHF5eExYZmFnYnlCNko1MHB2Y0ZPUTlHNmUyNjV4ZUFiMWt6ZF9zZXBReVFSTzhpaml2S2lyTFhHUjAyQkh6dTNzODRlNjlyVjFzdXNSdGhiQnk4S3JaOV90Qk9xRGJ3S00?oc=5",
-      "publisher": "Yahoo",
-      "date": "Thu, 03 Dec 2026 21:28:06 GMT",
-      "section": "World",
-      "sections": [
-        "World"
-      ],
-      "sources": [
-        {
-          "title": "Lewis Hamilton calls for action on Gaza crisis: 'World needs to step up'",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeFB1cG9IN2ZkYTlvbmJIa1NqU3ZnZ29SQzdPNm11OHF5eExYZmFnYnlCNko1MHB2Y0ZPUTlHNmUyNjV4ZUFiMWt6ZF9zZXBReVFSTzhpaml2S2lyTFhHUjAyQkh6dTNzODRlNjlyVjFzdXNSdGhiQnk4S3JaOV90Qk9xRGJ3S00?oc=5",
-          "publisher": "Yahoo",
-          "date": "Thu, 03 Dec 2026 21:28:06 GMT",
           "section": "World"
         }
       ],
@@ -244,40 +224,20 @@
   ],
   "pendingStories": [
     {
-      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare | AI (artificial intelligence)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdDNjcHFqQTZMRW5BM2ZpZ01yby01aXdGTmZaelhrSV9IZzVyOHpYVGZxV1RCTlV3U1dwM3hlX19pX3FpRlB5OTdFLXpjZlAybXhHc1hyaDFXbWoweHdNQ2QxVUpYZWM0QjlyRzd0V1BrTmtSVmh4eEs2TnhhV3pJbC1tRVpFbGpUNWtxVEl3V1RIdWxfS3FIa3lvQlE?oc=5",
+      "title": "British businessman released after 18 years’ imprisonment in Dubai",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTUM5U1hlUkRCRHZIT2M4VlNKV1UzdFo3OXZWU0xpbmZCUGVUU0xnSVQyOVI1eHFPZTVMM1hBbjNxUG4yZTBfSDFBUnJON2hfUEEyY2YxWmdhakNob0hTTTR0T0RYYVlEZTJuVmZIUkFPYlNRX0h4WktIbV92TzYtWUZLcmdTSS1iOG5qUzV4aWV3bXdRQWNqdDRKSnZ4MWxGbWhsaG9KMjNkTXpxUVlmQzJfSTVUMVVZczJNQmJ0cjZvOE0?oc=5",
       "publisher": "The Guardian",
-      "date": "Sat, 05 Dec 2026 11:28:00 GMT",
+      "date": "Sat, 05 Dec 2026 23:56:00 GMT",
       "section": "UK",
       "sections": [
         "UK"
       ],
       "sources": [
         {
-          "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare | AI (artificial intelligence)",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdDNjcHFqQTZMRW5BM2ZpZ01yby01aXdGTmZaelhrSV9IZzVyOHpYVGZxV1RCTlV3U1dwM3hlX19pX3FpRlB5OTdFLXpjZlAybXhHc1hyaDFXbWoweHdNQ2QxVUpYZWM0QjlyRzd0V1BrTmtSVmh4eEs2TnhhV3pJbC1tRVpFbGpUNWtxVEl3V1RIdWxfS3FIa3lvQlE?oc=5",
+          "title": "British businessman released after 18 years’ imprisonment in Dubai",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTUM5U1hlUkRCRHZIT2M4VlNKV1UzdFo3OXZWU0xpbmZCUGVUU0xnSVQyOVI1eHFPZTVMM1hBbjNxUG4yZTBfSDFBUnJON2hfUEEyY2YxWmdhakNob0hTTTR0T0RYYVlEZTJuVmZIUkFPYlNRX0h4WktIbV92TzYtWUZLcmdTSS1iOG5qUzV4aWV3bXdRQWNqdDRKSnZ4MWxGbWhsaG9KMjNkTXpxUVlmQzJfSTVUMVVZczJNQmJ0cjZvOE0?oc=5",
           "publisher": "The Guardian",
-          "date": "Sat, 05 Dec 2026 11:28:00 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "UK Championship 2026: Judd Trump beats Ronnie O'Sullivan to reach semi-finals",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MSnJCcEtGaWRLaDZHdjZiVEZuOXAtNUQxbmZIMDhLS0dzNDYwT2dUVmZ2TkFybS0zQUlFS3Q0bFo5T1pHM2JOdkg5WEh1ck44OGRjT3I1U0oxZ2dlTGRRNmFnNEVhQ3M?oc=5",
-      "publisher": "BBC",
-      "date": "Fri, 04 Dec 2026 17:39:13 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "UK Championship 2026: Judd Trump beats Ronnie O'Sullivan to reach semi-finals",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MSnJCcEtGaWRLaDZHdjZiVEZuOXAtNUQxbmZIMDhLS0dzNDYwT2dUVmZ2TkFybS0zQUlFS3Q0bFo5T1pHM2JOdkg5WEh1ck44OGRjT3I1U0oxZ2dlTGRRNmFnNEVhQ3M?oc=5",
-          "publisher": "BBC",
-          "date": "Fri, 04 Dec 2026 17:39:13 GMT",
+          "date": "Sat, 05 Dec 2026 23:56:00 GMT",
           "section": "UK"
         }
       ],
@@ -304,26 +264,6 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "Russian drone crashes on to Ukrainian children at Christmas gathering",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORnloN0J4RmZWY0ZvTmEwTmJLY2p3N2pDUXFBZXlGZGZqNXBrNVZoRHhBV0lnUzFsWHo5cEZydmRsallYX3VoMHNKNkF0ek5nZllXZzZMQU0zVDFNUlZaWHhYYmF5cGoxeXZ4TTZrT1dpcGI3MzNRME9Gdnk4OXplUVEtZ2xiMTQzUDFZbmN2ZGtjRWZjbmZ4NzY0UkZYRHZOYU5YZWljdU1BYllO?oc=5",
-      "publisher": "The Telegraph",
-      "date": "Sat, 05 Dec 2026 16:51:00 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "Russian drone crashes on to Ukrainian children at Christmas gathering",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORnloN0J4RmZWY0ZvTmEwTmJLY2p3N2pDUXFBZXlGZGZqNXBrNVZoRHhBV0lnUzFsWHo5cEZydmRsallYX3VoMHNKNkF0ek5nZllXZzZMQU0zVDFNUlZaWHhYYmF5cGoxeXZ4TTZrT1dpcGI3MzNRME9Gdnk4OXplUVEtZ2xiMTQzUDFZbmN2ZGtjRWZjbmZ4NzY0UkZYRHZOYU5YZWljdU1BYllO?oc=5",
-          "publisher": "The Telegraph",
-          "date": "Sat, 05 Dec 2026 16:51:00 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
       "title": "Sir Cliff Richard becomes oldest male solo artist to top UK album chart | ITV News",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYW1nV0xjNFZjcmVWMjJWOFZoNDNkdEtnZ2o5SUtHYlhDaUVnQnpXNUxzTnBXWmZfbFRhRmdUb05ucDUwUGM3OUJtNjJWV1RBQU42ZXczQzJaVHh6NFBDbjRRdkFPRHhVb0NkQ2x5SWxuQjZRZ3g2SmJIVFZZQzdlZ3hpOVhGZHRweEp0SFduOUpOSzVPdk5iQk5tSnBKYmpiMG0tMFVtQXYtaHc?oc=5",
       "publisher": "ITVX",
@@ -344,40 +284,40 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEdJRkxSM2w4Y1IwX0dpNGdMNlRyWndMcXFhQksxcTM3ZXpwZ0s4OHNMajRoUjB3b0hrR3RySzdRbFZ3ckd0VzdraWZ1WWhJX0Noa2V3cHZkd080eVM2bDhrWUtfMURDNERsTS1tQVF6amtpb1hzQ0IzQ2FVYkwyaTVwSWRMVmRKT0l3YmlfcGpPMDlMSHZYR09UOA?oc=5",
-      "publisher": "The Guardian",
-      "date": "Sat, 05 Dec 2026 18:45:00 GMT",
+      "title": "Russian drone crashes on to Ukrainian children at Christmas gathering",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORnloN0J4RmZWY0ZvTmEwTmJLY2p3N2pDUXFBZXlGZGZqNXBrNVZoRHhBV0lnUzFsWHo5cEZydmRsallYX3VoMHNKNkF0ek5nZllXZzZMQU0zVDFNUlZaWHhYYmF5cGoxeXZ4TTZrT1dpcGI3MzNRME9Gdnk4OXplUVEtZ2xiMTQzUDFZbmN2ZGtjRWZjbmZ4NzY0UkZYRHZOYU5YZWljdU1BYllO?oc=5",
+      "publisher": "The Telegraph",
+      "date": "Sat, 05 Dec 2026 16:51:00 GMT",
       "section": "UK",
       "sections": [
         "UK"
       ],
       "sources": [
         {
-          "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEdJRkxSM2w4Y1IwX0dpNGdMNlRyWndMcXFhQksxcTM3ZXpwZ0s4OHNMajRoUjB3b0hrR3RySzdRbFZ3ckd0VzdraWZ1WWhJX0Noa2V3cHZkd080eVM2bDhrWUtfMURDNERsTS1tQVF6amtpb1hzQ0IzQ2FVYkwyaTVwSWRMVmRKT0l3YmlfcGpPMDlMSHZYR09UOA?oc=5",
-          "publisher": "The Guardian",
-          "date": "Sat, 05 Dec 2026 18:45:00 GMT",
+          "title": "Russian drone crashes on to Ukrainian children at Christmas gathering",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORnloN0J4RmZWY0ZvTmEwTmJLY2p3N2pDUXFBZXlGZGZqNXBrNVZoRHhBV0lnUzFsWHo5cEZydmRsallYX3VoMHNKNkF0ek5nZllXZzZMQU0zVDFNUlZaWHhYYmF5cGoxeXZ4TTZrT1dpcGI3MzNRME9Gdnk4OXplUVEtZ2xiMTQzUDFZbmN2ZGtjRWZjbmZ4NzY0UkZYRHZOYU5YZWljdU1BYllO?oc=5",
+          "publisher": "The Telegraph",
+          "date": "Sat, 05 Dec 2026 16:51:00 GMT",
           "section": "UK"
         }
       ],
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "British businessman released after 18 years’ imprisonment in Dubai",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTUM5U1hlUkRCRHZIT2M4VlNKV1UzdFo3OXZWU0xpbmZCUGVUU0xnSVQyOVI1eHFPZTVMM1hBbjNxUG4yZTBfSDFBUnJON2hfUEEyY2YxWmdhakNob0hTTTR0T0RYYVlEZTJuVmZIUkFPYlNRX0h4WktIbV92TzYtWUZLcmdTSS1iOG5qUzV4aWV3bXdRQWNqdDRKSnZ4MWxGbWhsaG9KMjNkTXpxUVlmQzJfSTVUMVVZczJNQmJ0cjZvOE0?oc=5",
-      "publisher": "The Guardian",
-      "date": "Sat, 05 Dec 2026 23:56:00 GMT",
+      "title": "Ukraine latest: UK and France ‘vehemently’ deny call in furious joint statement",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNjJpYmh3cjQySHdIM3htR3dTa3M3LWFCUFB1RDBySUxjajZTdUVUNWM5QjU3c3BoTDNkdms0c20tNFV0UTdTSGZ0SkhxZk1XRnNnNjZ5bWEzQ0xOMVFTTHdPYUdETU9sVHNvUkJUNGRIN3VOV2ZDa2dUV2U0RzBZNnBsLU1MN0pYc1NZeGJuNHdjNV9iS3RVeGpuNEdKb2lqOF9sZGFEMTBkYW0tX09lMVg4RnpHTXVm?oc=5",
+      "publisher": "The Independent",
+      "date": "Sat, 05 Dec 2026 08:12:41 GMT",
       "section": "UK",
       "sections": [
         "UK"
       ],
       "sources": [
         {
-          "title": "British businessman released after 18 years’ imprisonment in Dubai",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTUM5U1hlUkRCRHZIT2M4VlNKV1UzdFo3OXZWU0xpbmZCUGVUU0xnSVQyOVI1eHFPZTVMM1hBbjNxUG4yZTBfSDFBUnJON2hfUEEyY2YxWmdhakNob0hTTTR0T0RYYVlEZTJuVmZIUkFPYlNRX0h4WktIbV92TzYtWUZLcmdTSS1iOG5qUzV4aWV3bXdRQWNqdDRKSnZ4MWxGbWhsaG9KMjNkTXpxUVlmQzJfSTVUMVVZczJNQmJ0cjZvOE0?oc=5",
-          "publisher": "The Guardian",
-          "date": "Sat, 05 Dec 2026 23:56:00 GMT",
+          "title": "Ukraine latest: UK and France ‘vehemently’ deny call in furious joint statement",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNjJpYmh3cjQySHdIM3htR3dTa3M3LWFCUFB1RDBySUxjajZTdUVUNWM5QjU3c3BoTDNkdms0c20tNFV0UTdTSGZ0SkhxZk1XRnNnNjZ5bWEzQ0xOMVFTTHdPYUdETU9sVHNvUkJUNGRIN3VOV2ZDa2dUV2U0RzBZNnBsLU1MN0pYc1NZeGJuNHdjNV9iS3RVeGpuNEdKb2lqOF9sZGFEMTBkYW0tX09lMVg4RnpHTXVm?oc=5",
+          "publisher": "The Independent",
+          "date": "Sat, 05 Dec 2026 08:12:41 GMT",
           "section": "UK"
         }
       ],
@@ -404,20 +344,60 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "Woman's body found in woodland shallow grave months after arriving in UK",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdXZ4bnhJR2R6Uy1wNi0zMTFnR3pxZkg4Y3NoQTJfU2xZTFNqQW1sSkNtVWNxM1pjVzVNZkJ4WTlsUFhXR1dDbjNYc0JlLWlJTFJVS2VOd3U1OGNrQXJaMDR2NDRSSGVTX0RZWGFMaWM3b1N0a2V2Zml1Ty1kdUhvcGxvLXFrZllFRUphYW52VFI2M1N0Y0RRaWZUbXlFaFVyOVYzRTV1VkdhQnc?oc=5",
-      "publisher": "Sky News",
-      "date": "Fri, 04 Dec 2026 13:02:25 GMT",
+      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation | AI (artificial intelligence)",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEdJRkxSM2w4Y1IwX0dpNGdMNlRyWndMcXFhQksxcTM3ZXpwZ0s4OHNMajRoUjB3b0hrR3RySzdRbFZ3ckd0VzdraWZ1WWhJX0Noa2V3cHZkd080eVM2bDhrWUtfMURDNERsTS1tQVF6amtpb1hzQ0IzQ2FVYkwyaTVwSWRMVmRKT0l3YmlfcGpPMDlMSHZYR09UOA?oc=5",
+      "publisher": "The Guardian",
+      "date": "Sat, 05 Dec 2026 18:45:00 GMT",
       "section": "UK",
       "sections": [
         "UK"
       ],
       "sources": [
         {
-          "title": "Woman's body found in woodland shallow grave months after arriving in UK",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdXZ4bnhJR2R6Uy1wNi0zMTFnR3pxZkg4Y3NoQTJfU2xZTFNqQW1sSkNtVWNxM1pjVzVNZkJ4WTlsUFhXR1dDbjNYc0JlLWlJTFJVS2VOd3U1OGNrQXJaMDR2NDRSSGVTX0RZWGFMaWM3b1N0a2V2Zml1Ty1kdUhvcGxvLXFrZllFRUphYW52VFI2M1N0Y0RRaWZUbXlFaFVyOVYzRTV1VkdhQnc?oc=5",
-          "publisher": "Sky News",
-          "date": "Fri, 04 Dec 2026 13:02:25 GMT",
+          "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation | AI (artificial intelligence)",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEdJRkxSM2w4Y1IwX0dpNGdMNlRyWndMcXFhQksxcTM3ZXpwZ0s4OHNMajRoUjB3b0hrR3RySzdRbFZ3ckd0VzdraWZ1WWhJX0Noa2V3cHZkd080eVM2bDhrWUtfMURDNERsTS1tQVF6amtpb1hzQ0IzQ2FVYkwyaTVwSWRMVmRKT0l3YmlfcGpPMDlMSHZYR09UOA?oc=5",
+          "publisher": "The Guardian",
+          "date": "Sat, 05 Dec 2026 18:45:00 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare | AI (artificial intelligence)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdDNjcHFqQTZMRW5BM2ZpZ01yby01aXdGTmZaelhrSV9IZzVyOHpYVGZxV1RCTlV3U1dwM3hlX19pX3FpRlB5OTdFLXpjZlAybXhHc1hyaDFXbWoweHdNQ2QxVUpYZWM0QjlyRzd0V1BrTmtSVmh4eEs2TnhhV3pJbC1tRVpFbGpUNWtxVEl3V1RIdWxfS3FIa3lvQlE?oc=5",
+      "publisher": "The Guardian",
+      "date": "Sat, 05 Dec 2026 11:28:00 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare | AI (artificial intelligence)",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdDNjcHFqQTZMRW5BM2ZpZ01yby01aXdGTmZaelhrSV9IZzVyOHpYVGZxV1RCTlV3U1dwM3hlX19pX3FpRlB5OTdFLXpjZlAybXhHc1hyaDFXbWoweHdNQ2QxVUpYZWM0QjlyRzd0V1BrTmtSVmh4eEs2TnhhV3pJbC1tRVpFbGpUNWtxVEl3V1RIdWxfS3FIa3lvQlE?oc=5",
+          "publisher": "The Guardian",
+          "date": "Sat, 05 Dec 2026 11:28:00 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "British people are ‘ready to talk’ about closer EU ties, says Louise Haigh",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMzRreVhvTl9BT3Y4bEl4V1M1ekRjUGROWlNqaHVESWw3dnM0T3VOVEdBN0JleWN6X0FFekpxRzBIZ0k1dEJFQklPWExSQTdCejBOQ2VoYVZRMWstVEkwV29qbGlDYU9PdlZfQTVuNFRXc0JNUy1tTkJxZmdhUWtXNVdGVXk5LXFmazlZdnlwanBsR2VnQzBCNjdIQXRoUDZUNTVIcmlpbDVYSEtqYmRfWm9UTlpDSFVJ?oc=5",
+      "publisher": "The Guardian",
+      "date": "Fri, 04 Dec 2026 17:09:00 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "British people are ‘ready to talk’ about closer EU ties, says Louise Haigh",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMzRreVhvTl9BT3Y4bEl4V1M1ekRjUGROWlNqaHVESWw3dnM0T3VOVEdBN0JleWN6X0FFekpxRzBIZ0k1dEJFQklPWExSQTdCejBOQ2VoYVZRMWstVEkwV29qbGlDYU9PdlZfQTVuNFRXc0JNUy1tTkJxZmdhUWtXNVdGVXk5LXFmazlZdnlwanBsR2VnQzBCNjdIQXRoUDZUNTVIcmlpbDVYSEtqYmRfWm9UTlpDSFVJ?oc=5",
+          "publisher": "The Guardian",
+          "date": "Fri, 04 Dec 2026 17:09:00 GMT",
           "section": "UK"
         }
       ],
@@ -478,6 +458,26 @@
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeE5KcnFQZ0hWYk1LVjJDV2FpZmhrM2p1ZXZnUWZGbkpQOWFRYWxCS0FhclBEcDJsNHBtR0tHamNJOW5QbjFOaHBsZVBhS0lUWG9ReG4wWUlJclh3c2tWc2tFNGZQcjdISVRkcnp3SzJMNnV2RjAyeDFNOEJHQjhRU1A1VnROZm1aVlYyME01bC0yeGlVYklZcE5R?oc=5",
           "publisher": "The Scottish Government",
           "date": "Fri, 28 Aug 2026 07:00:00 GMT",
+          "section": "World"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "UN releases $160 million to save lives in 12 underfunded humanitarian crises",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQUpHNzNKSTJkM2lUMmFQbkNQOTNjVmlNOXVSTWs3ZzJGS3Nra0xtNC1rUE12ZWVvWHlsVVhKRmxPYjlCdXNXdDBFcjFmS3dKM2d3Z0RJUURjZ1NtWV9iYklJb05hazg0bXBIazFpNi1BYzRzX29DUkZLUlRQWE13b01mek5hRU54cnZzMkxkUUszWnBuRUVEOFFTbGpGZw?oc=5",
+      "publisher": "OCHA",
+      "date": "Fri, 02 Oct 2026 07:00:00 GMT",
+      "section": "World",
+      "sections": [
+        "World"
+      ],
+      "sources": [
+        {
+          "title": "UN releases $160 million to save lives in 12 underfunded humanitarian crises",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQUpHNzNKSTJkM2lUMmFQbkNQOTNjVmlNOXVSTWs3ZzJGS3Nra0xtNC1rUE12ZWVvWHlsVVhKRmxPYjlCdXNXdDBFcjFmS3dKM2d3Z0RJUURjZ1NtWV9iYklJb05hazg0bXBIazFpNi1BYzRzX29DUkZLUlRQWE13b01mek5hRU54cnZzMkxkUUszWnBuRUVEOFFTbGpGZw?oc=5",
+          "publisher": "OCHA",
+          "date": "Fri, 02 Oct 2026 07:00:00 GMT",
           "section": "World"
         }
       ],
@@ -704,20 +704,20 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "Taliban Erasure of Women’s Names Highlights Broader Religious Persecution - International Christian Concern",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVlBRbXBFMV82Ymo4UzZGRFJfdG81QWR0LW41anFTaGlQYWVVWHY1V1VJeVRfejBNMVZUN3lUVVhYTG9PQUYxc1BYSVpGa1JWenQ4alc0SENwMEJYNmlEbUw2bVdRdDBjdm5LT3ZMcGk1c0ZYdGY0VE9GTzJpTXg4MVNMOFJ2dTlnbzhqX0tHNWJsVDZlUzRyeDQwd0dkMVUxLUZWVlNLLWFwNTAz?oc=5",
-      "publisher": "International Christian Concern",
-      "date": "Tue, 01 Dec 2026 22:39:32 GMT",
+      "title": "\"Christian faith is under attack in Europe,” Alliance Defending Freedom testifies before Congress",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNWV6WmpNRk5uZ1dOeEdIend5Ml9Sb09pVnBxQmJmcnFVZ3cwTFZSa05BY3JMSjdyeGZRcWJRYkJ5alBjWm5ZazE3UUhHQ0V4VTFxWHp6cFhBclpQR3B1X1V0STFyNnlsaDEwUmktUHFJSHpEdXNHVDBDQUdRdGZnMjRTWGxnaWVxdm9EVW9BTXBGT3RzNkRxWV9QOFZQdlhwRUZkb20zZGJidTFyUzhnUl9RMEdjRGEzckotMGpCSkNrUHZBcnJaTA?oc=5",
+      "publisher": "ADF International",
+      "date": "Wed, 18 Nov 2026 08:00:00 GMT",
       "section": "Christian world",
       "sections": [
         "Christian world"
       ],
       "sources": [
         {
-          "title": "Taliban Erasure of Women’s Names Highlights Broader Religious Persecution - International Christian Concern",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVlBRbXBFMV82Ymo4UzZGRFJfdG81QWR0LW41anFTaGlQYWVVWHY1V1VJeVRfejBNMVZUN3lUVVhYTG9PQUYxc1BYSVpGa1JWenQ4alc0SENwMEJYNmlEbUw2bVdRdDBjdm5LT3ZMcGk1c0ZYdGY0VE9GTzJpTXg4MVNMOFJ2dTlnbzhqX0tHNWJsVDZlUzRyeDQwd0dkMVUxLUZWVlNLLWFwNTAz?oc=5",
-          "publisher": "International Christian Concern",
-          "date": "Tue, 01 Dec 2026 22:39:32 GMT",
+          "title": "\"Christian faith is under attack in Europe,” Alliance Defending Freedom testifies before Congress",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNWV6WmpNRk5uZ1dOeEdIend5Ml9Sb09pVnBxQmJmcnFVZ3cwTFZSa05BY3JMSjdyeGZRcWJRYkJ5alBjWm5ZazE3UUhHQ0V4VTFxWHp6cFhBclpQR3B1X1V0STFyNnlsaDEwUmktUHFJSHpEdXNHVDBDQUdRdGZnMjRTWGxnaWVxdm9EVW9BTXBGT3RzNkRxWV9QOFZQdlhwRUZkb20zZGJidTFyUzhnUl9RMEdjRGEzckotMGpCSkNrUHZBcnJaTA?oc=5",
+          "publisher": "ADF International",
+          "date": "Wed, 18 Nov 2026 08:00:00 GMT",
           "section": "Christian world"
         }
       ],
@@ -726,9 +726,9 @@
   ],
   "coverage": {
     "total": 36,
-    "published": 12,
-    "pending": 24,
+    "published": 11,
+    "pending": 25,
     "individuallyReviewed": 0,
-    "topicGuidance": 12
+    "topicGuidance": 11
   }
 }
