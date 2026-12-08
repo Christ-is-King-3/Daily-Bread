@@ -1,21 +1,41 @@
 {
-  "updated": "2026-12-07T08:09:30.451539+00:00",
+  "updated": "2026-12-08T01:59:06.373982+00:00",
   "items": [
     {
-      "title": "UN Seeks $37 Billion for 2027 as Ebola Outbreak and El Niño Intensify Global Humanitarian Crisis",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVWxkU2lUanBTWFQ2al9EQnFibk9QRFp0c0trRkxSNFYzZUVfZEMxeVBua2pVXzZUdWREQ1NxWk53Q3F3bFpTb3NVNGxTZHlZZXkwN05CVVQtWVVHNVRsb0tvOTByU3ZzTFN6WkV0Rm56c3JQekFwaXItLUFOM2w1TU9VY2U2ZGx0S2FuZGxlN0tNaTBCNzZMbXZXYkxFRF85RzZjQW0tTFVoSUl0ajBvbkluTDVsbktTSnNnUGlndklScHQ4a1V5RkpZUU1nSE0?oc=5",
-      "publisher": "Modern Diplomacy",
-      "date": "Mon, 07 Dec 2026 05:49:14 GMT",
+      "title": "Burnham to make decision on BBC funding within days, sources say | BBC licence fee",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNk1MTklWNFpYcHdvN0JlRkZPN2QzcUpEbGRzSHhaczNUdWpwcGJ0Qkc5NVZWTUJ3anlRc2M3MGlyWXJKSE9qSlIzVG1NYU5xT0dONDlwSmZRRFBtSzFNOTByajB4VDVYcEhFajNjX1RCR3RadFZYYWJfT2x3UnVoODc2dENHODZBNndiemYzdUZkc25sS2poOVl0bjhZWHB2TEJreHlwaw?oc=5",
+      "publisher": "The Guardian",
+      "date": "Sun, 06 Dec 2026 13:26:00 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "Burnham to make decision on BBC funding within days, sources say | BBC licence fee",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNk1MTklWNFpYcHdvN0JlRkZPN2QzcUpEbGRzSHhaczNUdWpwcGJ0Qkc5NVZWTUJ3anlRc2M3MGlyWXJKSE9qSlIzVG1NYU5xT0dONDlwSmZRRFBtSzFNOTByajB4VDVYcEhFajNjX1RCR3RadFZYYWJfT2x3UnVoODc2dENHODZBNndiemYzdUZkc25sS2poOVl0bjhZWHB2TEJreHlwaw?oc=5",
+          "publisher": "The Guardian",
+          "date": "Sun, 06 Dec 2026 13:26:00 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "topic-guidance"
+    },
+    {
+      "title": "Editorial | Gaza's humanitarian crisis will not make Israel safer",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTTBnMDE5RTZaMzY1TnI2REl5V19EOG9fT0JraGtWMldfRE9xd0hoMzZOd1ZpVzlsbkZIdG1ZdldjbjZaVE11NzhDejMzZzVXQmJIRnBmZ05IT3Z5bDNwc0RCeE1DNnEwdEJSYjhkWmNsMmRUbUNZbndGbGtjdnlCaXR1ZjJISmdFSlo5LS1jUEE1WktZdlhpYjdRSWVFd0JIUF9tQlFobzZDTVpieVlZak1VWVFzclFCR1ZDR2NUa0FCYkFNdkp3QW9GbTBYYXJrVmxjY3hTWkVwOUc0aXZ3YUxrd0NkZGk1ZlpHazlEdnZEOTA?oc=5",
+      "publisher": "Haaretz",
+      "date": "Tue, 08 Dec 2026 00:11:00 GMT",
       "section": "World",
       "sections": [
         "World"
       ],
       "sources": [
         {
-          "title": "UN Seeks $37 Billion for 2027 as Ebola Outbreak and El Niño Intensify Global Humanitarian Crisis",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVWxkU2lUanBTWFQ2al9EQnFibk9QRFp0c0trRkxSNFYzZUVfZEMxeVBua2pVXzZUdWREQ1NxWk53Q3F3bFpTb3NVNGxTZHlZZXkwN05CVVQtWVVHNVRsb0tvOTByU3ZzTFN6WkV0Rm56c3JQekFwaXItLUFOM2w1TU9VY2U2ZGx0S2FuZGxlN0tNaTBCNzZMbXZXYkxFRF85RzZjQW0tTFVoSUl0ajBvbkluTDVsbktTSnNnUGlndklScHQ4a1V5RkpZUU1nSE0?oc=5",
-          "publisher": "Modern Diplomacy",
-          "date": "Mon, 07 Dec 2026 05:49:14 GMT",
+          "title": "Editorial | Gaza's humanitarian crisis will not make Israel safer",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTTBnMDE5RTZaMzY1TnI2REl5V19EOG9fT0JraGtWMldfRE9xd0hoMzZOd1ZpVzlsbkZIdG1ZdldjbjZaVE11NzhDejMzZzVXQmJIRnBmZ05IT3Z5bDNwc0RCeE1DNnEwdEJSYjhkWmNsMmRUbUNZbndGbGtjdnlCaXR1ZjJISmdFSlo5LS1jUEE1WktZdlhpYjdRSWVFd0JIUF9tQlFobzZDTVpieVlZak1VWVFzclFCR1ZDR2NUa0FCYkFNdkp3QW9GbTBYYXJrVmxjY3hTWkVwOUc0aXZ3YUxrd0NkZGk1ZlpHazlEdnZEOTA?oc=5",
+          "publisher": "Haaretz",
+          "date": "Tue, 08 Dec 2026 00:11:00 GMT",
           "section": "World"
         }
       ],
@@ -62,6 +82,53 @@
       "reflectionStatus": "topic-guidance"
     },
     {
+      "title": "UN Appeals for $37 Billion to Tackle Humanitarian Crises in Middle East, Sudan and Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeTZibThUUllKZE9ELVVsanZYQlAtLXRmRmpKZ21FZUgxYm5ncmFzZFpwMkN6ZTB1X3BuOGw3d2lRV2RYdkFGeXJKX3gxUk5sb3JsblVKMFUyTEdBbjc5MVF2clNpVGZHOGVfQS1qLThTY3hVQlM5T0RzYXpHWFhqMzlUM1BTWG1ncG1jeEJwWEZRZFNSaUZ2cEFuWmJNUGtOQUk2MnpnQjI0TnpFSkg5UkNLRUhZajRUTlZKblpqSVl2eDZ6VDR4ZS1Ob3g2ZUNGaTZMX2dB?oc=5",
+      "publisher": "U.S. News & World Report",
+      "date": "Mon, 07 Dec 2026 16:22:00 GMT",
+      "section": "World",
+      "sections": [
+        "World"
+      ],
+      "sources": [
+        {
+          "title": "UN Appeals for $37 Billion to Tackle Humanitarian Crises in Middle East, Sudan and Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeTZibThUUllKZE9ELVVsanZYQlAtLXRmRmpKZ21FZUgxYm5ncmFzZFpwMkN6ZTB1X3BuOGw3d2lRV2RYdkFGeXJKX3gxUk5sb3JsblVKMFUyTEdBbjc5MVF2clNpVGZHOGVfQS1qLThTY3hVQlM5T0RzYXpHWFhqMzlUM1BTWG1ncG1jeEJwWEZRZFNSaUZ2cEFuWmJNUGtOQUk2MnpnQjI0TnpFSkg5UkNLRUhZajRUTlZKblpqSVl2eDZ6VDR4ZS1Ob3g2ZUNGaTZMX2dB?oc=5",
+          "publisher": "U.S. News & World Report",
+          "date": "Mon, 07 Dec 2026 16:22:00 GMT",
+          "section": "World"
+        },
+        {
+          "title": "UN appeals for $37 billion to tackle humanitarian crises in Middle East, Sudan and Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOYkxxZ1ktYnVJWklaekc4ZHBuMXhYM2RmTWQyYkY5RWJQNWhWMzVKUWdyenVmazBha0JNNXN5SWdJZWJPdkFFSFVYelVJQnAxSmxaVS1tTldjRlRUa0o4OGFUMHRUb1Z6X0pKb01ESmFhMkc5YmJRUFJCMF94LTUzV3JGbmkzZzRnbFJ3MUN3bDJmZ2Y2NVhRMG5GZEdxanZiX1oxUDB5bXd4Q3Jzc2lOdzhndHpxbGY4YkFmQ2lYcXlqMnJhSkZfWmRJVWVKNlZyY19vb2pyNkFmZ0hDZFlmUnRibVhOdW5BaldhdDhFUXRsQ210VG9BQzduY3Q2aW5UOWJtendwblM?oc=5",
+          "publisher": "The Batesville Daily Guard",
+          "date": "Mon, 07 Dec 2026 16:22:39 GMT",
+          "section": "World"
+        }
+      ],
+      "reflectionStatus": "topic-guidance"
+    },
+    {
+      "title": "Nearly 10 million South Sudanese need humanitarian aid, World Vision warns",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDhMYnZGOTFBVjY5X3loUnZJajhLc2U1TXduZUFBdlFUbTdnTmtBeUh6aFpmRGNEMzBsRFMxS0JSa2Jta2xGZ0RHaEJhS3doTGwtYy1CcG1oUlVHdGNWaTNSVi12dVpNaGxUaVc3TWdVSW5zdVBZaEJ4OTVXeEprQXk1a3JxdHBGMGs4dER0UUpCcUF3am02WWFSejB2WVRFc1M0?oc=5",
+      "publisher": "Sudans Post",
+      "date": "Mon, 07 Dec 2026 14:33:58 GMT",
+      "section": "World",
+      "sections": [
+        "World"
+      ],
+      "sources": [
+        {
+          "title": "Nearly 10 million South Sudanese need humanitarian aid, World Vision warns",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDhMYnZGOTFBVjY5X3loUnZJajhLc2U1TXduZUFBdlFUbTdnTmtBeUh6aFpmRGNEMzBsRFMxS0JSa2Jta2xGZ0RHaEJhS3doTGwtYy1CcG1oUlVHdGNWaTNSVi12dVpNaGxUaVc3TWdVSW5zdVBZaEJ4OTVXeEprQXk1a3JxdHBGMGs4dER0UUpCcUF3am02WWFSejB2WVRFc1M0?oc=5",
+          "publisher": "Sudans Post",
+          "date": "Mon, 07 Dec 2026 14:33:58 GMT",
+          "section": "World"
+        }
+      ],
+      "reflectionStatus": "topic-guidance"
+    },
+    {
       "title": "Crisis in Gaza: What to know and how to help",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XSXl4OU5zMkZoRkpWTHlwQnNRV3VsUU9USU5sWEVTMmV5SXo4SnNUaGMteHBTSjhWRW9ENjM5M1F1VW10c2l1QmQzUHllaHpmMnppT1dIYmUyWHJ1UkZPT3dRWjZzM05iZE9RZUVHR1NORVk?oc=5",
       "publisher": "International Rescue Committee",
@@ -76,26 +143,6 @@
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XSXl4OU5zMkZoRkpWTHlwQnNRV3VsUU9USU5sWEVTMmV5SXo4SnNUaGMteHBTSjhWRW9ENjM5M1F1VW10c2l1QmQzUHllaHpmMnppT1dIYmUyWHJ1UkZPT3dRWjZzM05iZE9RZUVHR1NORVk?oc=5",
           "publisher": "International Rescue Committee",
           "date": "Tue, 10 Nov 2026 08:00:00 GMT",
-          "section": "World"
-        }
-      ],
-      "reflectionStatus": "topic-guidance"
-    },
-    {
-      "title": "Sudan Faces Deepening Humanitarian Crisis as 19.5M Experience Acute Food Insecurity",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVVA5ZWxrclN5ZFR6ZGZiaE8tc3FFRVB4VXNGaTl4ZlRHSlEtS0g1REtuTmxSNGRHUk84aXJRSmlacF9pdklQOEpaOU55ak9XeGRFR1d2U3BBcmxRM3BzSU0ydy1RRVBZZVNzWFB4V2lzYmp3N1g1MUxPY3hnSUc5NW43WTFNVW92SFZyYXZ2ZWdoc2U2ZFplcG1EWGI5Vks4SWZEYWRYdkNseUl3WHl4NUNqc3BYSjhtVVdVOTlCVGc4c1BjaTlkRDJpb0YweHZQ?oc=5",
-      "publisher": "ShiaWaves",
-      "date": "Thu, 03 Dec 2026 19:00:16 GMT",
-      "section": "World",
-      "sections": [
-        "World"
-      ],
-      "sources": [
-        {
-          "title": "Sudan Faces Deepening Humanitarian Crisis as 19.5M Experience Acute Food Insecurity",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVVA5ZWxrclN5ZFR6ZGZiaE8tc3FFRVB4VXNGaTl4ZlRHSlEtS0g1REtuTmxSNGRHUk84aXJRSmlacF9pdklQOEpaOU55ak9XeGRFR1d2U3BBcmxRM3BzSU0ydy1RRVBZZVNzWFB4V2lzYmp3N1g1MUxPY3hnSUc5NW43WTFNVW92SFZyYXZ2ZWdoc2U2ZFplcG1EWGI5Vks4SWZEYWRYdkNseUl3WHl4NUNqc3BYSjhtVVdVOTlCVGc4c1BjaTlkRDJpb0YweHZQ?oc=5",
-          "publisher": "ShiaWaves",
-          "date": "Thu, 03 Dec 2026 19:00:16 GMT",
           "section": "World"
         }
       ],
@@ -224,60 +271,80 @@
   ],
   "pendingStories": [
     {
-      "title": "‘Hugely troubling’ decline in England’s health sadly comes as no surprise",
+      "title": "‘My new friend invited me to Christmas dinner, then put a gun to my head and took over my home’",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdnA2X3hhYzRVb2RNMTl6elQwOVlKY0d4V3B5RndFbGViX2QyR3A3aEFBOHEtTzhLZVBIVFh0dXhLMDNuZFY2RUFxV0RkVkdYdE1hTERhZ3dhUV9rR1hZM01wcFB0SGJwemFRVExjUjVadXQybS1wT2Y2TzNOX2Z0bUVBM2xZV2Z5MXY4ZUlvbFpMV1hhbTV5RnhtblMtMEk?oc=5",
+      "publisher": "The Independent",
+      "date": "Tue, 08 Dec 2026 00:01:00 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "‘My new friend invited me to Christmas dinner, then put a gun to my head and took over my home’",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdnA2X3hhYzRVb2RNMTl6elQwOVlKY0d4V3B5RndFbGViX2QyR3A3aEFBOHEtTzhLZVBIVFh0dXhLMDNuZFY2RUFxV0RkVkdYdE1hTERhZ3dhUV9rR1hZM01wcFB0SGJwemFRVExjUjVadXQybS1wT2Y2TzNOX2Z0bUVBM2xZV2Z5MXY4ZUlvbFpMV1hhbTV5RnhtblMtMEk?oc=5",
+          "publisher": "The Independent",
+          "date": "Tue, 08 Dec 2026 00:01:00 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "‘Hugely troubling’ decline in England’s health comes as no surprise",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdnoyMEtWS3lQM2F0WkZRbFpTU2p1Z3ZMN3BieVZySlFDcW1BRVFQYWhGbnZxS0xrV3ExYndwTlM1dDl2ODk5VlBtS3p4UEJYNEwxd1NFQTFVX08xbUJJVWZJWXd4dlZZUmJkMnRiU21CT19zejhCY0oybHN5SmZuMVJvSnBRQTJwOTIwaHVkRE41TEFSOWtkTGRn?oc=5",
       "publisher": "The Guardian",
-      "date": "Mon, 07 Dec 2026 05:10:00 GMT",
+      "date": "Mon, 07 Dec 2026 16:26:00 GMT",
       "section": "UK",
       "sections": [
         "UK"
       ],
       "sources": [
         {
-          "title": "‘Hugely troubling’ decline in England’s health sadly comes as no surprise",
+          "title": "‘Hugely troubling’ decline in England’s health comes as no surprise",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdnoyMEtWS3lQM2F0WkZRbFpTU2p1Z3ZMN3BieVZySlFDcW1BRVFQYWhGbnZxS0xrV3ExYndwTlM1dDl2ODk5VlBtS3p4UEJYNEwxd1NFQTFVX08xbUJJVWZJWXd4dlZZUmJkMnRiU21CT19zejhCY0oybHN5SmZuMVJvSnBRQTJwOTIwaHVkRE41TEFSOWtkTGRn?oc=5",
           "publisher": "The Guardian",
-          "date": "Mon, 07 Dec 2026 05:10:00 GMT",
+          "date": "Mon, 07 Dec 2026 16:26:00 GMT",
           "section": "UK"
         }
       ],
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "Israel latest: Netanyahu's rival Gadi Eisenkot says he's ready to form 'emergency government' in Israel",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbDJIQzJ1cTd1ay1vN1pBOF9rOG5tYV81RkhYR2FOZ0wwNDh6ckVPelhIeFE3bGkzZmxfLUVlbFl1N0JKUnBOZG5Gc3c4RVVWSGZnNzFZNTNXWk9MRUpIb3hHOENKRzJWZHZRd1BLLVA1WG1BNUZndjR1cUVTVDBRNFNqTzMyVGxCMW02Q1FmTGdrbUIzYmtZeWVaX2NVTEFLWDNz?oc=5",
+      "title": "Under-fire boss of Poundland owner steps aside as retail charity ambassador",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMm1XWGlxU1l4U3BwVUw0cEVhSzFhTmllU3JnVlpta0hibmlyUVNvb1o4VkxzTS1ENllmVXVHT3YzUTllVktkU1B3QjFHSXZjTnlHWlZ1VUZnUXNvLXpuM3g0OThBR3M4a2sxYmxFZDVtU1JNSjZDUG5QOEh3WGpWZG9WUXYyZU9NUHhjYXFyb0NhZVFvcUJLMEh1cnFkbjJGeGY4Nw?oc=5",
       "publisher": "Sky News",
-      "date": "Sun, 06 Dec 2026 19:23:38 GMT",
+      "date": "Mon, 07 Dec 2026 14:10:44 GMT",
       "section": "UK",
       "sections": [
         "UK"
       ],
       "sources": [
         {
-          "title": "Israel latest: Netanyahu's rival Gadi Eisenkot says he's ready to form 'emergency government' in Israel",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbDJIQzJ1cTd1ay1vN1pBOF9rOG5tYV81RkhYR2FOZ0wwNDh6ckVPelhIeFE3bGkzZmxfLUVlbFl1N0JKUnBOZG5Gc3c4RVVWSGZnNzFZNTNXWk9MRUpIb3hHOENKRzJWZHZRd1BLLVA1WG1BNUZndjR1cUVTVDBRNFNqTzMyVGxCMW02Q1FmTGdrbUIzYmtZeWVaX2NVTEFLWDNz?oc=5",
+          "title": "Under-fire boss of Poundland owner steps aside as retail charity ambassador",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMm1XWGlxU1l4U3BwVUw0cEVhSzFhTmllU3JnVlpta0hibmlyUVNvb1o4VkxzTS1ENllmVXVHT3YzUTllVktkU1B3QjFHSXZjTnlHWlZ1VUZnUXNvLXpuM3g0OThBR3M4a2sxYmxFZDVtU1JNSjZDUG5QOEh3WGpWZG9WUXYyZU9NUHhjYXFyb0NhZVFvcUJLMEh1cnFkbjJGeGY4Nw?oc=5",
           "publisher": "Sky News",
-          "date": "Sun, 06 Dec 2026 19:23:38 GMT",
+          "date": "Mon, 07 Dec 2026 14:10:44 GMT",
           "section": "UK"
         }
       ],
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "Lucy Letby: Police probe doctor’s key evidence used to convict nurse",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc0tiOEMwVjYyanVLbHFLTVlwZlRwY2FkSGV4RW81XzRjQXZaYXhtcjUyWjRnTzNvUmk3NnJaSUtESm1hSkMwOG9LLUlwdW83MGJkNFd1dGp1MVJSb3J4SDd1Vlg3QTZ0WVBvZWtEZXNOMnBjN1hJdi1xRUFMVUZOSk5wQ0tkOVZ1Tmw3UDduUUE5UVNVbVFDcm1wdUY0TVFo?oc=5",
-      "publisher": "The Independent",
-      "date": "Sun, 06 Dec 2026 19:22:00 GMT",
+      "title": "Family of British table football champion held by ICE criticise lack of support from UK",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUtwM09XNG8yZnhONDFHQmRKZFBLQlUxQmp3R2Rxb0tVTVJla0d0eUNaSEJJUDZXTnFaZTVCNlpwWXhMOEdxemhXMU1PUl9HVDZvRTVFN01obWNiRnlFemRtZEV3OU1MWk1WUmM4N3djWFp0SmZhUkhWX3pZX20ydWdQZU5ZbHRMY1FPaXhtdjBfUVNQVkYwd0VzelRWQUVoRlhjYVhLSFM?oc=5",
+      "publisher": "The Guardian",
+      "date": "Mon, 07 Dec 2026 19:50:00 GMT",
       "section": "UK",
       "sections": [
         "UK"
       ],
       "sources": [
         {
-          "title": "Lucy Letby: Police probe doctor’s key evidence used to convict nurse",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc0tiOEMwVjYyanVLbHFLTVlwZlRwY2FkSGV4RW81XzRjQXZaYXhtcjUyWjRnTzNvUmk3NnJaSUtESm1hSkMwOG9LLUlwdW83MGJkNFd1dGp1MVJSb3J4SDd1Vlg3QTZ0WVBvZWtEZXNOMnBjN1hJdi1xRUFMVUZOSk5wQ0tkOVZ1Tmw3UDduUUE5UVNVbVFDcm1wdUY0TVFo?oc=5",
-          "publisher": "The Independent",
-          "date": "Sun, 06 Dec 2026 19:22:00 GMT",
+          "title": "Family of British table football champion held by ICE criticise lack of support from UK",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUtwM09XNG8yZnhONDFHQmRKZFBLQlUxQmp3R2Rxb0tVTVJla0d0eUNaSEJJUDZXTnFaZTVCNlpwWXhMOEdxemhXMU1PUl9HVDZvRTVFN01obWNiRnlFemRtZEV3OU1MWk1WUmM4N3djWFp0SmZhUkhWX3pZX20ydWdQZU5ZbHRMY1FPaXhtdjBfUVNQVkYwd0VzelRWQUVoRlhjYVhLSFM?oc=5",
+          "publisher": "The Guardian",
+          "date": "Mon, 07 Dec 2026 19:50:00 GMT",
           "section": "UK"
         }
       ],
@@ -304,6 +371,26 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
+      "title": "England goalkeeper Jordan Pickford fined £87,000 for careless driving",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmNzTldjYzIyZVptcHI3Nmk2TXZiREJWOFJPSFFacHVJWjIxMmVyUWROUXBQZVlvaFRDZ3A4NGxiT1JsOFM3b1gyZGZILXk0b2VubzlMckFlNlFWSE1IWXJyS0JiOXo0UHBYNHpxa3dDTVdwdEFtSU9OeWl2Q1NkWlZNaVdYMC1kbnhNU25XMXp6M2tnU052SkNlZ3lTeGNzOExJTXhQMmNvUGs3N1E?oc=5",
+      "publisher": "The Guardian",
+      "date": "Mon, 07 Dec 2026 14:39:00 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "England goalkeeper Jordan Pickford fined £87,000 for careless driving",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmNzTldjYzIyZVptcHI3Nmk2TXZiREJWOFJPSFFacHVJWjIxMmVyUWROUXBQZVlvaFRDZ3A4NGxiT1JsOFM3b1gyZGZILXk0b2VubzlMckFlNlFWSE1IWXJyS0JiOXo0UHBYNHpxa3dDTVdwdEFtSU9OeWl2Q1NkWlZNaVdYMC1kbnhNU25XMXp6M2tnU052SkNlZ3lTeGNzOExJTXhQMmNvUGs3N1E?oc=5",
+          "publisher": "The Guardian",
+          "date": "Mon, 07 Dec 2026 14:39:00 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
       "title": "Father of man who died from apricot kernel poisoning calls for ban in UK",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWlVuMDU0UkY4NmItZ3o2MzhpSWhHOFY4dURackdlM0Z6dnZVbk1vZktvQ3dGZ2tPMk5vcFo4TEtBTFF4WTd2Y0pZakl3T1Mxb0FHLTFwYzI2YVh1OWtDU0J5cC14ZHNxemNrc0lkQTItcDRNWU4yeEtjUkI2VDh6aGd1My0zU2FIUHpHckQ3Z0NDanZSUENKc1QtaWdsODczNTJJ?oc=5",
       "publisher": "The Guardian",
@@ -318,26 +405,6 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWlVuMDU0UkY4NmItZ3o2MzhpSWhHOFY4dURackdlM0Z6dnZVbk1vZktvQ3dGZ2tPMk5vcFo4TEtBTFF4WTd2Y0pZakl3T1Mxb0FHLTFwYzI2YVh1OWtDU0J5cC14ZHNxemNrc0lkQTItcDRNWU4yeEtjUkI2VDh6aGd1My0zU2FIUHpHckQ3Z0NDanZSUENKc1QtaWdsODczNTJJ?oc=5",
           "publisher": "The Guardian",
           "date": "Sun, 06 Dec 2026 13:30:00 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "UK business secretary rejects calls for new law to regulate AI",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGZNT0xWU3V2Y2M1bGZ5SWJocmJGX3ZkT2ctdGNwSmFzMllOWHZzTkZ4T1MtMDRkSHN3dGJKQVJZLTdfUHA2U29leDJOaV94M2hMU1BHTWdmLWI2cVI4T19IaTd3S1UycUZmMnVka2c1ejVpMlNYR1R0ZnJMRzk2RlFWdFJVSTdoTGZnbjB5MjRldVJ3N0syV2pUUDdwWXRSaklQQkJHbHpfZUVBVmtDMF84em1uMXJ5NXBpYjg2dlVaZw?oc=5",
-      "publisher": "The Guardian",
-      "date": "Sun, 06 Dec 2026 20:31:00 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "UK business secretary rejects calls for new law to regulate AI",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGZNT0xWU3V2Y2M1bGZ5SWJocmJGX3ZkT2ctdGNwSmFzMllOWHZzTkZ4T1MtMDRkSHN3dGJKQVJZLTdfUHA2U29leDJOaV94M2hMU1BHTWdmLWI2cVI4T19IaTd3S1UycUZmMnVka2c1ejVpMlNYR1R0ZnJMRzk2RlFWdFJVSTdoTGZnbjB5MjRldVJ3N0syV2pUUDdwWXRSaklQQkJHbHpfZUVBVmtDMF84em1uMXJ5NXBpYjg2dlVaZw?oc=5",
-          "publisher": "The Guardian",
-          "date": "Sun, 06 Dec 2026 20:31:00 GMT",
           "section": "UK"
         }
       ],
@@ -364,46 +431,6 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "British businessman released after 18 years’ imprisonment in Dubai",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTUM5U1hlUkRCRHZIT2M4VlNKV1UzdFo3OXZWU0xpbmZCUGVUU0xnSVQyOVI1eHFPZTVMM1hBbjNxUG4yZTBfSDFBUnJON2hfUEEyY2YxWmdhakNob0hTTTR0T0RYYVlEZTJuVmZIUkFPYlNRX0h4WktIbV92TzYtWUZLcmdTSS1iOG5qUzV4aWV3bXdRQWNqdDRKSnZ4MWxGbWhsaG9KMjNkTXpxUVlmQzJfSTVUMVVZczJNQmJ0cjZvOE0?oc=5",
-      "publisher": "The Guardian",
-      "date": "Sat, 05 Dec 2026 23:34:00 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "British businessman released after 18 years’ imprisonment in Dubai",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTUM5U1hlUkRCRHZIT2M4VlNKV1UzdFo3OXZWU0xpbmZCUGVUU0xnSVQyOVI1eHFPZTVMM1hBbjNxUG4yZTBfSDFBUnJON2hfUEEyY2YxWmdhakNob0hTTTR0T0RYYVlEZTJuVmZIUkFPYlNRX0h4WktIbV92TzYtWUZLcmdTSS1iOG5qUzV4aWV3bXdRQWNqdDRKSnZ4MWxGbWhsaG9KMjNkTXpxUVlmQzJfSTVUMVVZczJNQmJ0cjZvOE0?oc=5",
-          "publisher": "The Guardian",
-          "date": "Sat, 05 Dec 2026 23:34:00 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "UK’s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbFJUbm9TUFdhQk5HU3NGVWZsMWFqcXhLUGVaeUJXd2sxYmwyTXY1dzVyOXg5VEE0a250MTlXOUhHRGMwZkx1dTlScW1oWkdNU084SC1hdHRDeHN5N3RBUm4yQ0lXZU1TdFJ1dkozb0JyU3VkUHVwcS0ySTFnQVo1aDNRdm01NDdObURUS3hXN25TWldncDBDLVRIaDhJZnB4a3JLRnBuVU90MVdQcTkwSm00WEFFdGc?oc=5",
-      "publisher": "The Guardian",
-      "date": "Sun, 06 Dec 2026 11:05:00 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "UK’s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbFJUbm9TUFdhQk5HU3NGVWZsMWFqcXhLUGVaeUJXd2sxYmwyTXY1dzVyOXg5VEE0a250MTlXOUhHRGMwZkx1dTlScW1oWkdNU084SC1hdHRDeHN5N3RBUm4yQ0lXZU1TdFJ1dkozb0JyU3VkUHVwcS0ySTFnQVo1aDNRdm01NDdObURUS3hXN25TWldncDBDLVRIaDhJZnB4a3JLRnBuVU90MVdQcTkwSm00WEFFdGc?oc=5",
-          "publisher": "The Guardian",
-          "date": "Sun, 06 Dec 2026 11:05:00 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
       "title": "World Vision looks back at 2026’s most devastating humanitarian crises",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVi0zZUFYckN5aWl0MHlvUjctdkppbVoxMkVKcnd5azlRVWZIVE9DV054WlZjOVgtVnAteHhqa3dBaEpIQllWZFl2YTRMNWo0S0pEX3dKZ0s4bHhYVjh6UmVCM3JjLVl4SGJES3czRDcxWGhjcnlJUlY0cEhrQkU4Vl9LS3FyNzJ3UGE1T1FTRXNLVnNaQ1dpd0RvUVRIWW51SVpWcm5tQVpfMlRsWFY2U0EyU211T0kycThV?oc=5",
       "publisher": "World Vision",
@@ -424,60 +451,20 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "Executive Summary - Humanitarian Emergency Fund: annual report 2025-2026",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeE5KcnFQZ0hWYk1LVjJDV2FpZmhrM2p1ZXZnUWZGbkpQOWFRYWxCS0FhclBEcDJsNHBtR0tHamNJOW5QbjFOaHBsZVBhS0lUWG9ReG4wWUlJclh3c2tWc2tFNGZQcjdISVRkcnp3SzJMNnV2RjAyeDFNOEJHQjhRU1A1VnROZm1aVlYyME01bC0yeGlVYklZcE5R?oc=5",
-      "publisher": "The Scottish Government",
-      "date": "Fri, 28 Aug 2026 07:00:00 GMT",
+      "title": "UN seeks Sh4.8 trillion to support 148 million people facing humanitarian crises in 2027",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWjR3YndodmNma2RBc1dlMzF4WjhrSmFGQjRiRVNvQkFVVHoxZUlCbVRScmM5am9IeDJDX2o4eHQyWVljenBfSjVibEFZakxvV05CQU5nNmh3YlZJNnpjZENneFJ3MVN3T0RJeHpObkV4OXRRVF9xZHVJOUVOMGVncGNnR1FaTFhyeFlHUlZ1X0hpc2E0UUFXZ1VpRl9PZFpfQVRDQTNTdG5XLTlqcVpNNHMyZlB1ZTZfaEpBZmFBSlhXa19qZXk4?oc=5",
+      "publisher": "The Eastleigh Voice",
+      "date": "Mon, 07 Dec 2026 15:29:44 GMT",
       "section": "World",
       "sections": [
         "World"
       ],
       "sources": [
         {
-          "title": "Executive Summary - Humanitarian Emergency Fund: annual report 2025-2026",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeE5KcnFQZ0hWYk1LVjJDV2FpZmhrM2p1ZXZnUWZGbkpQOWFRYWxCS0FhclBEcDJsNHBtR0tHamNJOW5QbjFOaHBsZVBhS0lUWG9ReG4wWUlJclh3c2tWc2tFNGZQcjdISVRkcnp3SzJMNnV2RjAyeDFNOEJHQjhRU1A1VnROZm1aVlYyME01bC0yeGlVYklZcE5R?oc=5",
-          "publisher": "The Scottish Government",
-          "date": "Fri, 28 Aug 2026 07:00:00 GMT",
-          "section": "World"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "UN releases $160 million to save lives in 12 underfunded humanitarian crises",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQUpHNzNKSTJkM2lUMmFQbkNQOTNjVmlNOXVSTWs3ZzJGS3Nra0xtNC1rUE12ZWVvWHlsVVhKRmxPYjlCdXNXdDBFcjFmS3dKM2d3Z0RJUURjZ1NtWV9iYklJb05hazg0bXBIazFpNi1BYzRzX29DUkZLUlRQWE13b01mek5hRU54cnZzMkxkUUszWnBuRUVEOFFTbGpGZw?oc=5",
-      "publisher": "OCHA",
-      "date": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "section": "World",
-      "sections": [
-        "World"
-      ],
-      "sources": [
-        {
-          "title": "UN releases $160 million to save lives in 12 underfunded humanitarian crises",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQUpHNzNKSTJkM2lUMmFQbkNQOTNjVmlNOXVSTWs3ZzJGS3Nra0xtNC1rUE12ZWVvWHlsVVhKRmxPYjlCdXNXdDBFcjFmS3dKM2d3Z0RJUURjZ1NtWV9iYklJb05hazg0bXBIazFpNi1BYzRzX29DUkZLUlRQWE13b01mek5hRU54cnZzMkxkUUszWnBuRUVEOFFTbGpGZw?oc=5",
-          "publisher": "OCHA",
-          "date": "Fri, 02 Oct 2026 07:00:00 GMT",
-          "section": "World"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "UN expert highlights exclusion of LGBT persons amid global humanitarian crises",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSnVuRzREMk1BaHoyNVZ1NmxLS3ZLa2hsUllIYnByUTJwaFdkNGpZejAtU1dqT2I4U3pYa2h0dGRBOWFtN1JjZW1fRnA4b1pjTmxnbkF5NU5qRzRuSGt1ZGNCMi1oc01GLTB3RkVBLWpwWWxMaDRpTkFyYlM2TjYwM3YzMGFVRWtqYUFSTng3V21YVkxlZ1JnZFhpT19xeTMyR2paSVN0WTctcjU2QkZteUhfNVIzbFZyYVM1T1otVHM?oc=5",
-      "publisher": "ohchr",
-      "date": "Fri, 16 Oct 2026 07:00:00 GMT",
-      "section": "World",
-      "sections": [
-        "World"
-      ],
-      "sources": [
-        {
-          "title": "UN expert highlights exclusion of LGBT persons amid global humanitarian crises",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSnVuRzREMk1BaHoyNVZ1NmxLS3ZLa2hsUllIYnByUTJwaFdkNGpZejAtU1dqT2I4U3pYa2h0dGRBOWFtN1JjZW1fRnA4b1pjTmxnbkF5NU5qRzRuSGt1ZGNCMi1oc01GLTB3RkVBLWpwWWxMaDRpTkFyYlM2TjYwM3YzMGFVRWtqYUFSTng3V21YVkxlZ1JnZFhpT19xeTMyR2paSVN0WTctcjU2QkZteUhfNVIzbFZyYVM1T1otVHM?oc=5",
-          "publisher": "ohchr",
-          "date": "Fri, 16 Oct 2026 07:00:00 GMT",
+          "title": "UN seeks Sh4.8 trillion to support 148 million people facing humanitarian crises in 2027",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWjR3YndodmNma2RBc1dlMzF4WjhrSmFGQjRiRVNvQkFVVHoxZUlCbVRScmM5am9IeDJDX2o4eHQyWVljenBfSjVibEFZakxvV05CQU5nNmh3YlZJNnpjZENneFJ3MVN3T0RJeHpObkV4OXRRVF9xZHVJOUVOMGVncGNnR1FaTFhyeFlHUlZ1X0hpc2E0UUFXZ1VpRl9PZFpfQVRDQTNTdG5XLTlqcVpNNHMyZlB1ZTZfaEpBZmFBSlhXa19qZXk4?oc=5",
+          "publisher": "The Eastleigh Voice",
+          "date": "Mon, 07 Dec 2026 15:29:44 GMT",
           "section": "World"
         }
       ],
@@ -487,7 +474,7 @@
       "title": "Pope to Algerian community: Prayer, charity, unity are essential to Christian presence",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc2M1ZHJVSVEzb2QzVXI2Z19Ud3FyY2JkaWRwRzIwcFBHZ2pYNGxsWXdEaFlLSnhOVEdvbXJUQ25McXBaSDlYcDhBVlpwNmx3VWtlbm5sbGRmbkFjYVRpU3RfdGo2TnFic296UnlVemNVNmtVb0h1aVg4aFQyZVV0ZXFqR1V0Um9EQncyOV9rT0NwSy1QZXdBUDdOWmtMVzc4a2tmZ3Zn?oc=5",
       "publisher": "Vatican News",
-      "date": "Sun, 12 Apr 2026 07:00:00 GMT",
+      "date": "Mon, 13 Apr 2026 07:00:00 GMT",
       "section": "Christian world",
       "sections": [
         "Christian world"
@@ -497,7 +484,7 @@
           "title": "Pope to Algerian community: Prayer, charity, unity are essential to Christian presence",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc2M1ZHJVSVEzb2QzVXI2Z19Ud3FyY2JkaWRwRzIwcFBHZ2pYNGxsWXdEaFlLSnhOVEdvbXJUQ25McXBaSDlYcDhBVlpwNmx3VWtlbm5sbGRmbkFjYVRpU3RfdGo2TnFic296UnlVemNVNmtVb0h1aVg4aFQyZVV0ZXFqR1V0Um9EQncyOV9rT0NwSy1QZXdBUDdOWmtMVzc4a2tmZ3Zn?oc=5",
           "publisher": "Vatican News",
-          "date": "Sun, 12 Apr 2026 07:00:00 GMT",
+          "date": "Mon, 13 Apr 2026 07:00:00 GMT",
           "section": "Christian world"
         }
       ],
@@ -584,26 +571,6 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "Sweden’s new Foreign Minister puts Christian persecution and Sayfo Genocide recognition on her agenda",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdS1yZ05xT0hWUkZENDZKOVRFR0Zta3owU3RrU1B6c0ZjTXdNajBmNGxZWGFSNEZnRHpUUmpfVGZxZ0JDQnlHejRCaXBxV1JaUTdha3RJQWtjU01aeDY1VUxvcWhiMmF0ek5fRVdtUGpURkFCRldNSGJOdmtCdXdpM3lZUWk0X0FKRWpJRldtSHJHVFFPS1c4bEw5aUpCWEU2cHc1aHEzSjBkcC04aHVhYXJIdU9Ia2RqOWdDOUVPN0lKcnQ5OXpFd1Z6cUNBeWViV2lodFMtY0c?oc=5",
-      "publisher": "SyriacPress",
-      "date": "Sun, 06 Dec 2026 19:51:32 GMT",
-      "section": "Christian world",
-      "sections": [
-        "Christian world"
-      ],
-      "sources": [
-        {
-          "title": "Sweden’s new Foreign Minister puts Christian persecution and Sayfo Genocide recognition on her agenda",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdS1yZ05xT0hWUkZENDZKOVRFR0Zta3owU3RrU1B6c0ZjTXdNajBmNGxZWGFSNEZnRHpUUmpfVGZxZ0JDQnlHejRCaXBxV1JaUTdha3RJQWtjU01aeDY1VUxvcWhiMmF0ek5fRVdtUGpURkFCRldNSGJOdmtCdXdpM3lZUWk0X0FKRWpJRldtSHJHVFFPS1c4bEw5aUpCWEU2cHc1aHEzSjBkcC04aHVhYXJIdU9Ia2RqOWdDOUVPN0lKcnQ5OXpFd1Z6cUNBeWViV2lodFMtY0c?oc=5",
-          "publisher": "SyriacPress",
-          "date": "Sun, 06 Dec 2026 19:51:32 GMT",
-          "section": "Christian world"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
       "title": "Why Christians must not grow numb to religious persecution",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVEpVRjl3LWE5QjZzRGZWQW1raWtZdnF2QnphbUlOeHRmRTFmb1p6azFUX1p3R05QcGVGZ1ZldTEzREduOGlTQ29qVW43VVRnQ3N5Ul95Y0JtRTFIejVoeUkwMTVFYlBZd3FTbGE4a2FxNFZ2VEEteUpUNGkzcFktSzVzUGFSMjM5aDYzS1lPR0VreU0tR2xDUEpIaVIzX1RWaFMzSHNB?oc=5",
       "publisher": "Denison Forum",
@@ -618,6 +585,26 @@
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVEpVRjl3LWE5QjZzRGZWQW1raWtZdnF2QnphbUlOeHRmRTFmb1p6azFUX1p3R05QcGVGZ1ZldTEzREduOGlTQ29qVW43VVRnQ3N5Ul95Y0JtRTFIejVoeUkwMTVFYlBZd3FTbGE4a2FxNFZ2VEEteUpUNGkzcFktSzVzUGFSMjM5aDYzS1lPR0VreU0tR2xDUEpIaVIzX1RWaFMzSHNB?oc=5",
           "publisher": "Denison Forum",
           "date": "Thu, 03 Dec 2026 21:08:02 GMT",
+          "section": "Christian world"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "Sweden’s new Foreign Minister puts Christian persecution and Sayfo Genocide recognition on her agenda",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdS1yZ05xT0hWUkZENDZKOVRFR0Zta3owU3RrU1B6c0ZjTXdNajBmNGxZWGFSNEZnRHpUUmpfVGZxZ0JDQnlHejRCaXBxV1JaUTdha3RJQWtjU01aeDY1VUxvcWhiMmF0ek5fRVdtUGpURkFCRldNSGJOdmtCdXdpM3lZUWk0X0FKRWpJRldtSHJHVFFPS1c4bEw5aUpCWEU2cHc1aHEzSjBkcC04aHVhYXJIdU9Ia2RqOWdDOUVPN0lKcnQ5OXpFd1Z6cUNBeWViV2lodFMtY0c?oc=5",
+      "publisher": "SyriacPress",
+      "date": "Sun, 06 Dec 2026 19:51:32 GMT",
+      "section": "Christian world",
+      "sections": [
+        "Christian world"
+      ],
+      "sources": [
+        {
+          "title": "Sweden’s new Foreign Minister puts Christian persecution and Sayfo Genocide recognition on her agenda",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdS1yZ05xT0hWUkZENDZKOVRFR0Zta3owU3RrU1B6c0ZjTXdNajBmNGxZWGFSNEZnRHpUUmpfVGZxZ0JDQnlHejRCaXBxV1JaUTdha3RJQWtjU01aeDY1VUxvcWhiMmF0ek5fRVdtUGpURkFCRldNSGJOdmtCdXdpM3lZUWk0X0FKRWpJRldtSHJHVFFPS1c4bEw5aUpCWEU2cHc1aHEzSjBkcC04aHVhYXJIdU9Ia2RqOWdDOUVPN0lKcnQ5OXpFd1Z6cUNBeWViV2lodFMtY0c?oc=5",
+          "publisher": "SyriacPress",
+          "date": "Sun, 06 Dec 2026 19:51:32 GMT",
           "section": "Christian world"
         }
       ],
@@ -725,10 +712,10 @@
     }
   ],
   "coverage": {
-    "total": 36,
-    "published": 11,
-    "pending": 25,
+    "total": 35,
+    "published": 13,
+    "pending": 22,
     "individuallyReviewed": 0,
-    "topicGuidance": 11
+    "topicGuidance": 13
   }
 }
