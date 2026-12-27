@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:49:29.736136+00:00",
+  "updated": "2026-12-27T05:44:00.954516+00:00",
   "items": [
     {
       "title": "Flood warnings announced after one of UK’s warmest Christmas Days on record",
@@ -42,26 +42,6 @@
       "reflectionStatus": "topic-guidance"
     },
     {
-      "title": "Sudan crisis response",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1eG9WNG1zajVsSHhVNU55Wnp2eWM3R2drazhUeXZEVk5XZFdSS0pMNkxhR0RUMzVCYUZNU2xOeFpLN1BVbURjRXpVRzRiWlVwUDdBNFlyV1IxUmJGOXkySjhYa0YwRnBON0Zyb3RTcENzVmFU?oc=5",
-      "publisher": "Doctors Without Borders - USA",
-      "date": "Mon, 21 Dec 2026 08:00:00 GMT",
-      "section": "World",
-      "sections": [
-        "World"
-      ],
-      "sources": [
-        {
-          "title": "Sudan crisis response",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1eG9WNG1zajVsSHhVNU55Wnp2eWM3R2drazhUeXZEVk5XZFdSS0pMNkxhR0RUMzVCYUZNU2xOeFpLN1BVbURjRXpVRzRiWlVwUDdBNFlyV1IxUmJGOXkySjhYa0YwRnBON0Zyb3RTcENzVmFU?oc=5",
-          "publisher": "Doctors Without Borders - USA",
-          "date": "Mon, 21 Dec 2026 08:00:00 GMT",
-          "section": "World"
-        }
-      ],
-      "reflectionStatus": "topic-guidance"
-    },
-    {
       "title": "Humanitarian emergency in Sudan",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3QXlOMXdmdTBVOG0zN1l5YlJ0VWVVQS05Q1d2ODhTbURvRHRtQ0pvQWE3aXhOV2lLWm5OemRISGVWUGpGRlpCUWpZVG9PekdGUFN6elY2ay1VYzZvaUJjOUxabzN5cVVCblZsYUpB?oc=5",
       "publisher": "La France aux États-Unis",
@@ -96,6 +76,46 @@
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYkNtM3Y3bHFEYWtTak5vNkJKRDB5TGNvenM4WFpGazVsMjQ3Mk5wUE9UazdfTDlFZHZlb09JaGRRdWdwRUxpZGRkdllaU3NtU0xoMkZVSTlXdlZyNHc1LVRMMTAyNnc4V3FBbGhZVVpWYllQelpLMnRZVkZXWUoxVHNkZEt4bkt0aUhZeF9EOEdTMVl2Qi1FcEtFZnpxQS1oYXlRMWp0R1NnZ9IBrwFBVV95cUxQei1tQ0ZCcHlMdGlmWTIwemlXeUltcUdtS2FKOHBwMU5WVmJTa2U5eUZDUTl4UmFfemE5ZVhiRGphVEY0WExIb3BobHRxSEV5MHI5UDExZXZDajhCOHl2UlM0Zm9GbmxrM0lQeDNWUUx5T3FrWmhQYk1Qd0hJRDZtUWp6amplTlYzMDYxS3NSVWlncEhfQVp2UUQ5bmlXRVZiOWVfdkJKQUxuMUVVaFNn?oc=5",
           "publisher": "Daily Sabah",
           "date": "Tue, 15 Dec 2026 08:00:00 GMT",
+          "section": "World"
+        }
+      ],
+      "reflectionStatus": "topic-guidance"
+    },
+    {
+      "title": "Sudan crisis response",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1eG9WNG1zajVsSHhVNU55Wnp2eWM3R2drazhUeXZEVk5XZFdSS0pMNkxhR0RUMzVCYUZNU2xOeFpLN1BVbURjRXpVRzRiWlVwUDdBNFlyV1IxUmJGOXkySjhYa0YwRnBON0Zyb3RTcENzVmFU?oc=5",
+      "publisher": "Doctors Without Borders - USA",
+      "date": "Mon, 21 Dec 2026 08:00:00 GMT",
+      "section": "World",
+      "sections": [
+        "World"
+      ],
+      "sources": [
+        {
+          "title": "Sudan crisis response",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1eG9WNG1zajVsSHhVNU55Wnp2eWM3R2drazhUeXZEVk5XZFdSS0pMNkxhR0RUMzVCYUZNU2xOeFpLN1BVbURjRXpVRzRiWlVwUDdBNFlyV1IxUmJGOXkySjhYa0YwRnBON0Zyb3RTcENzVmFU?oc=5",
+          "publisher": "Doctors Without Borders - USA",
+          "date": "Mon, 21 Dec 2026 08:00:00 GMT",
+          "section": "World"
+        }
+      ],
+      "reflectionStatus": "topic-guidance"
+    },
+    {
+      "title": "Sudan tops IRC list of countries most at risk of worsening humanitarian crises for fourth year straight as new era of ‘forever wars’ takes hold",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRXQxci1uMVZ5bG43YThBTVNkZGZxX0o5OF9KMVhKY01uLTVscnk5UFI4WEJ3NHJuVWs3RzJQME92Qlk3UURGYkU3MmtLZW5YWVU1a2NYZklLWDgxUW8xWDBrYUZ6eXNaUm1wYUR3Tmkya04tMUVJeFVyb3NJTGg1UlZiY1IzT3JZV3ZCd2FaWVRkRlZEQ29QakxtV09nT29NUnVBTHRaUWpTS3ZqVkQxWG5iMVNtVlVsUUUwMWFn?oc=5",
+      "publisher": "International Rescue Committee",
+      "date": "Tue, 15 Dec 2026 17:05:02 GMT",
+      "section": "World",
+      "sections": [
+        "World"
+      ],
+      "sources": [
+        {
+          "title": "Sudan tops IRC list of countries most at risk of worsening humanitarian crises for fourth year straight as new era of ‘forever wars’ takes hold",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRXQxci1uMVZ5bG43YThBTVNkZGZxX0o5OF9KMVhKY01uLTVscnk5UFI4WEJ3NHJuVWs3RzJQME92Qlk3UURGYkU3MmtLZW5YWVU1a2NYZklLWDgxUW8xWDBrYUZ6eXNaUm1wYUR3Tmkya04tMUVJeFVyb3NJTGg1UlZiY1IzT3JZV3ZCd2FaWVRkRlZEQ29QakxtV09nT29NUnVBTHRaUWpTS3ZqVkQxWG5iMVNtVlVsUUUwMWFn?oc=5",
+          "publisher": "International Rescue Committee",
+          "date": "Tue, 15 Dec 2026 17:05:02 GMT",
           "section": "World"
         }
       ],
@@ -164,25 +184,12 @@
           "publisher": "Stuff",
           "date": "Mon, 21 Sep 2026 07:00:00 GMT",
           "section": "Christian world"
-        }
-      ],
-      "reflectionStatus": "topic-guidance"
-    },
-    {
-      "title": "Nepal floods: Communities face difficult decisions over rebuilding, Christian charity says",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPR1FJdzJJdWVCZ3RjT1RDcjRkNl9TM0cteHkyZWMtcFBJZHNlc24wRlBqN01qNmVuN2lGX1lBNjVDYU5HYlR1OXE5T1pQanZTQTNuNnVITWhVcEJnZGMtbXFtc2Z1SklCVFdvN3d1V25YUlVDZXE0anNTNnR6NVFVVnQyYmlRMmNjX0NsVENfNmdSM0JCRXVwYmdLcDdTdVZPamZzUDMycURKVklrbW1jYVl5TG1MaHd5aVE4VVBlUGFXZUZnODV0QThpTkpLclU?oc=5",
-      "publisher": "Premier Christian News",
-      "date": "Sun, 08 Nov 2026 08:00:00 GMT",
-      "section": "Christian world",
-      "sections": [
-        "Christian world"
-      ],
-      "sources": [
+        },
         {
-          "title": "Nepal floods: Communities face difficult decisions over rebuilding, Christian charity says",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPR1FJdzJJdWVCZ3RjT1RDcjRkNl9TM0cteHkyZWMtcFBJZHNlc24wRlBqN01qNmVuN2lGX1lBNjVDYU5HYlR1OXE5T1pQanZTQTNuNnVITWhVcEJnZGMtbXFtc2Z1SklCVFdvN3d1V25YUlVDZXE0anNTNnR6NVFVVnQyYmlRMmNjX0NsVENfNmdSM0JCRXVwYmdLcDdTdVZPamZzUDMycURKVklrbW1jYVl5TG1MaHd5aVE4VVBlUGFXZUZnODV0QThpTkpLclU?oc=5",
-          "publisher": "Premier Christian News",
-          "date": "Sun, 08 Nov 2026 08:00:00 GMT",
+          "title": "Gloriavale's Christian Church Community Trust loses charity status",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQUdxMUgyR252THNCX3MwU3dENGNZY1BKMlRiSFk0eXB6RGdUU3RaVlNUMFRjQmNuOTBIeWFWZEp1bWp4X1FFNVVPc1hrTHNUUFk5aVNQREtaRVI0YW91cC1HVzVTSHgxbHdZWUhNeUFacmRkV0h6SURvdGg4aDJ2RkRoYkxZeS1RVjJzNGN1Q3ZoQUVMRDJfN2JZVlhtdTFHQkhDUEJodVRjNW1QaTBIQw?oc=5",
+          "publisher": "RNZ",
+          "date": "Tue, 22 Sep 2026 07:00:00 GMT",
           "section": "Christian world"
         }
       ],
@@ -351,20 +358,20 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "Traffic grinds to halt on major motorway near airport after multi-car crash",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYjZrZmVmM2lsMlZHZUZteU4yVzFxNFZTNVp3OXZXNExMQXdFMjdHc0o3cjZnaERzQ1RuWjNRWngzWDVOVndGaE1sRmR1bkN2SmlhRk1Wbm5nMnMtbzhVLTJkUUxyNnZJcTRiRHdsRXBkY19sSGxvQjJaNDhQRnZLbFJ1Z09xcXZEU3pLMWx3bw?oc=5",
+      "title": "UK council hit by cyber attack as residents told to stay ‘vigilant’ after names and mobile numbers accessed",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNakhmazdvOVRlZHE4RTZzcFRxZTV1R0RHSzBoUVZDbkRsZ3BZYnIxUlBYcDNRLUZaVXZ4Z0p2X0NjbG5ib2xWTXM1eHdvS1Zpam1mWFZVbXBvR01NZUJCXzN5c2dpTVF6Y1NzZW43TllZSEJGQ09USGNhZ3pfbTRxMXdYNzZuS2R6?oc=5",
       "publisher": "The Sun",
-      "date": "Sat, 26 Dec 2026 19:30:00 GMT",
+      "date": "Sat, 26 Dec 2026 11:24:00 GMT",
       "section": "UK",
       "sections": [
         "UK"
       ],
       "sources": [
         {
-          "title": "Traffic grinds to halt on major motorway near airport after multi-car crash",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYjZrZmVmM2lsMlZHZUZteU4yVzFxNFZTNVp3OXZXNExMQXdFMjdHc0o3cjZnaERzQ1RuWjNRWngzWDVOVndGaE1sRmR1bkN2SmlhRk1Wbm5nMnMtbzhVLTJkUUxyNnZJcTRiRHdsRXBkY19sSGxvQjJaNDhQRnZLbFJ1Z09xcXZEU3pLMWx3bw?oc=5",
+          "title": "UK council hit by cyber attack as residents told to stay ‘vigilant’ after names and mobile numbers accessed",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNakhmazdvOVRlZHE4RTZzcFRxZTV1R0RHSzBoUVZDbkRsZ3BZYnIxUlBYcDNRLUZaVXZ4Z0p2X0NjbG5ib2xWTXM1eHdvS1Zpam1mWFZVbXBvR01NZUJCXzN5c2dpTVF6Y1NzZW43TllZSEJGQ09USGNhZ3pfbTRxMXdYNzZuS2R6?oc=5",
           "publisher": "The Sun",
-          "date": "Sat, 26 Dec 2026 19:30:00 GMT",
+          "date": "Sat, 26 Dec 2026 11:24:00 GMT",
           "section": "UK"
         }
       ],
@@ -431,6 +438,46 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
+      "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYWttR3Z6d1ZPWl8ybTJqR3d1V1UycmplaC13VzIwOFNjMW4wekQ5VDdWVE5EMElyUFh0S1YtZXowZUczT3ZpenZsaTNrcG11VDJ5cHBJd1hBQmtoSE5lRXlCUUZTemljaFZEODBiRDJUem9JeWhjUGhaN0VqQW1LZjltUFBOQmViVGJxeHZ2ZEgzU1RWU2hOYk5JdVFCMHlDR2lyUnBpWTBtcEFESHpGNGItdUpEMkhsU0FSTFpFSXo0UWJmWWFwSXlQWVBJZ3FMd2FzS09oQlYzTzByUzdoV2VnSmNTb3dzMWVUY1Z4VW5meGluQk5YTg?oc=5",
+      "publisher": "The Guardian",
+      "date": "Sat, 26 Dec 2026 02:30:00 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYWttR3Z6d1ZPWl8ybTJqR3d1V1UycmplaC13VzIwOFNjMW4wekQ5VDdWVE5EMElyUFh0S1YtZXowZUczT3ZpenZsaTNrcG11VDJ5cHBJd1hBQmtoSE5lRXlCUUZTemljaFZEODBiRDJUem9JeWhjUGhaN0VqQW1LZjltUFBOQmViVGJxeHZ2ZEgzU1RWU2hOYk5JdVFCMHlDR2lyUnBpWTBtcEFESHpGNGItdUpEMkhsU0FSTFpFSXo0UWJmWWFwSXlQWVBJZ3FMd2FzS09oQlYzTzByUzdoV2VnSmNTb3dzMWVUY1Z4VW5meGluQk5YTg?oc=5",
+          "publisher": "The Guardian",
+          "date": "Sat, 26 Dec 2026 02:30:00 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "Central African Republic: how we are supporting communities amid a humanitarian crisis that the world has forgotten",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRGZyQWNibm15T05sR3djRWg5WjZnM256c3VMaWJLNVNwb0E0Wnd1dEF3QTY1MzZ1RldPVlFsZVo3b3pRaVZDU2dVOGVwZmIwMzFzVjB2M2FfWG9XNUlwaVRVQlhnZTYzaGNSMW1GMW5CTERkMkNEXzZHYk1ZQ1VZT3h4a01hRC1POUZyY0toUjhEeUNYcTBrSG5qeTBLWEx4MmZQaWNqbTN2MGthekMzbFRQdWxyYVZJeUdQYmpfSTdXN1U?oc=5",
+      "publisher": "https://www.concern.org.uk/",
+      "date": "Fri, 25 Dec 2026 08:19:29 GMT",
+      "section": "World",
+      "sections": [
+        "World"
+      ],
+      "sources": [
+        {
+          "title": "Central African Republic: how we are supporting communities amid a humanitarian crisis that the world has forgotten",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRGZyQWNibm15T05sR3djRWg5WjZnM256c3VMaWJLNVNwb0E0Wnd1dEF3QTY1MzZ1RldPVlFsZVo3b3pRaVZDU2dVOGVwZmIwMzFzVjB2M2FfWG9XNUlwaVRVQlhnZTYzaGNSMW1GMW5CTERkMkNEXzZHYk1ZQ1VZT3h4a01hRC1POUZyY0toUjhEeUNYcTBrSG5qeTBLWEx4MmZQaWNqbTN2MGthekMzbFRQdWxyYVZJeUdQYmpfSTdXN1U?oc=5",
+          "publisher": "https://www.concern.org.uk/",
+          "date": "Fri, 25 Dec 2026 08:19:29 GMT",
+          "section": "World"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
       "title": "Top 10 humanitarian crises the world can’t ignore in 2027",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rSUpxTEZjTUxISkdkdFBRTENxWEhRMC11a3B5N3dwc1ZhNmU2NmdkWklXeFV3dWxZSGc2dXA1QV9xZjIySVJaMnZTQnduZ2N5U3dV?oc=5",
       "publisher": "International Rescue Committee",
@@ -471,26 +518,6 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "Central African Republic: how we are supporting communities amid a humanitarian crisis that the world has forgotten",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ0pJYTZJazZjNFRjUU5IUzF1SVliYUxHUFU0QXRkbm9QTFdiZFBWNWhHSTNvaWNYa1JDTkZWcXA0REhVcW1MN2dZY0xHcnJZTmZrZ1V3RHZVZHllNTZvUlpOVVNWeHM4NWd0eXNQcHVHeDlvczdPX1lyZ3pRdXQzZUhkRDVOSS15MzhIeGxGb0Yxb0hjT0I2WF9pQVF0WUZnR0FlbnYzaDM1cXp5VHoyU1BmWTdmUmgwcTExMHdtRQ?oc=5",
-      "publisher": "Concern Worldwide",
-      "date": "Thu, 17 Dec 2026 12:07:19 GMT",
-      "section": "World",
-      "sections": [
-        "World"
-      ],
-      "sources": [
-        {
-          "title": "Central African Republic: how we are supporting communities amid a humanitarian crisis that the world has forgotten",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ0pJYTZJazZjNFRjUU5IUzF1SVliYUxHUFU0QXRkbm9QTFdiZFBWNWhHSTNvaWNYa1JDTkZWcXA0REhVcW1MN2dZY0xHcnJZTmZrZ1V3RHZVZHllNTZvUlpOVVNWeHM4NWd0eXNQcHVHeDlvczdPX1lyZ3pRdXQzZUhkRDVOSS15MzhIeGxGb0Yxb0hjT0I2WF9pQVF0WUZnR0FlbnYzaDM1cXp5VHoyU1BmWTdmUmgwcTExMHdtRQ?oc=5",
-          "publisher": "Concern Worldwide",
-          "date": "Thu, 17 Dec 2026 12:07:19 GMT",
-          "section": "World"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
       "title": "Development emergency unfolding in the world’s crisis-affected countries, UN Development Programme warns",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORUFxSV9WTHZpdFRmN0lzVVQ4V2hfLURXblpNa2J0UHVrUmxMWHFfRDNiSmlVZ245SV82U0MwMlNFZkpYM0I5dkM1LUN6WnR0c2VjR29RN2xnMUNtNzJ3QUl1ZHJXcjhGazBxd3NSMFdUUXFHdDNqQnZnTzVPYTN2QWV0bF81XzJXbEN5WGtEX1hxUS1GalBkbWdYdVc5ekttUUd4N1hEOWotYTRQMWNMdFFlRDJkRWVpNDM2MXBYZGhFdTBYdnRTVWw3UQ?oc=5",
       "publisher": "United Nations Development Programme",
@@ -505,26 +532,6 @@
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORUFxSV9WTHZpdFRmN0lzVVQ4V2hfLURXblpNa2J0UHVrUmxMWHFfRDNiSmlVZ245SV82U0MwMlNFZkpYM0I5dkM1LUN6WnR0c2VjR29RN2xnMUNtNzJ3QUl1ZHJXcjhGazBxd3NSMFdUUXFHdDNqQnZnTzVPYTN2QWV0bF81XzJXbEN5WGtEX1hxUS1GalBkbWdYdVc5ekttUUd4N1hEOWotYTRQMWNMdFFlRDJkRWVpNDM2MXBYZGhFdTBYdnRTVWw3UQ?oc=5",
           "publisher": "United Nations Development Programme",
           "date": "Fri, 18 Dec 2026 09:22:54 GMT",
-          "section": "World"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "In Christmas Message, Pope Leo Urges World to Wake Up to Africa’s Humanitarian Crisis, Global Conflicts",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcU5MTjVCamZvZ2ZGckloeWJuRmMtUjZTMHRrY1FWMUc2NE1yVnpGMVZWeUp3LXh6dXY5NHJjdkhBX3VGbXFVNXpGWWVzbVhOY1llVWUxc3hlb2pDTGlsaXA1RWhFVTRMZjRRYkZTa2NJRnROUHlpRnlSN0lKYXBnTkNmN0tpMDFlLTZqd3QwVFgzWUJSdkMtVjVRT09hckx2ZG5oQkt6Nmh5N3V5amF2UDdHbDZWOGw0WDFiUzdBZ3lQSTFmOGdUN05URDBYU3dJaXk3dGlDRQ?oc=5",
-      "publisher": "THISDAYLIVE",
-      "date": "Sat, 26 Dec 2026 03:18:00 GMT",
-      "section": "World",
-      "sections": [
-        "World"
-      ],
-      "sources": [
-        {
-          "title": "In Christmas Message, Pope Leo Urges World to Wake Up to Africa’s Humanitarian Crisis, Global Conflicts",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcU5MTjVCamZvZ2ZGckloeWJuRmMtUjZTMHRrY1FWMUc2NE1yVnpGMVZWeUp3LXh6dXY5NHJjdkhBX3VGbXFVNXpGWWVzbVhOY1llVWUxc3hlb2pDTGlsaXA1RWhFVTRMZjRRYkZTa2NJRnROUHlpRnlSN0lKYXBnTkNmN0tpMDFlLTZqd3QwVFgzWUJSdkMtVjVRT09hckx2ZG5oQkt6Nmh5N3V5amF2UDdHbDZWOGw0WDFiUzdBZ3lQSTFmOGdUN05URDBYU3dJaXk3dGlDRQ?oc=5",
-          "publisher": "THISDAYLIVE",
-          "date": "Sat, 26 Dec 2026 03:18:00 GMT",
           "section": "World"
         }
       ],
@@ -631,26 +638,6 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "U.S. Senate confirms Cissie Graham Lynch as international religious freedom ambassador",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYW1MaENxUGtkY3pWZVpSVG5aMGgwWWdmcTVtcWZ3blR5ZU1YR1VyVk5IS1h1bUQ4S2hjbnA3ODV3VTRmalAzTVdBaXlhMkhOczZZYXB3Ynp2YW5aMUhqbjB1dTczWEtTRERhbHNwUzA5VFhoaFdfaVJZN1RHbHZBTmVwT0JiQmhqeVRLZXkyU2d4MnRqdTN1Tk1Ka0REcnBKRGRacU1QQjF3U2x4VDR6R3dvcXlsM3Jjd2Jr?oc=5",
-      "publisher": "EWTN News",
-      "date": "Tue, 22 Dec 2026 21:13:00 GMT",
-      "section": "Christian world",
-      "sections": [
-        "Christian world"
-      ],
-      "sources": [
-        {
-          "title": "U.S. Senate confirms Cissie Graham Lynch as international religious freedom ambassador",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYW1MaENxUGtkY3pWZVpSVG5aMGgwWWdmcTVtcWZ3blR5ZU1YR1VyVk5IS1h1bUQ4S2hjbnA3ODV3VTRmalAzTVdBaXlhMkhOczZZYXB3Ynp2YW5aMUhqbjB1dTczWEtTRERhbHNwUzA5VFhoaFdfaVJZN1RHbHZBTmVwT0JiQmhqeVRLZXkyU2d4MnRqdTN1Tk1Ka0REcnBKRGRacU1QQjF3U2x4VDR6R3dvcXlsM3Jjd2Jr?oc=5",
-          "publisher": "EWTN News",
-          "date": "Tue, 22 Dec 2026 21:13:00 GMT",
-          "section": "Christian world"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
       "title": "The European Parliament Condemns the Systematic Persecution of Christians in Pakistan...",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS1FHODZFbDhkR0ZXWWpWWnpQVHNORUk3dERlT2NNRHdYdU5LNE04Wmxvb2RzdThqLUt4RDhTT2FoS2FjWTZyVmJSN0ZtdElQdkxJY0sxQ1Q1cnZ5VHg3eTJ5bE9UYW5EOVVEdWRBbFFWS2haOWFuajBORm50NG5ITFIzQnQ2Tk5RSktvVXpZcmI3N25ob2J2cUxIcV82Z29OODV3cE54dXQzSFFSTVlIVDY4THU1VmxUS0ZFZnNjemFnZw?oc=5",
       "publisher": "European Centre for Law and Justice | ECLJ",
@@ -685,6 +672,26 @@
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iME9xdXFIWk1GQTZEMW15Z1pjWTVXeG9rVFF0b3lOdE1uQW1NT0t1U0lVbDF0bjhjWF85VVhhLWpZZW9zU2RyNktaeVUxbnc3ejNUTEJCR3Rfa2c?oc=5",
           "publisher": "BBC",
           "date": "Tue, 24 Nov 2026 08:00:00 GMT",
+          "section": "Christian world"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "Why Persecuted Christians Refuse to Give Up Their Faith | John Pontifex",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaDA1UExSNXduakk3UzlVYTY3UGF2cXJmdTNmVi1PNGJWLTdJN2NXYTh4TURfdjFTWmFqZ3ZVLW1xRjlveEh1T1BZTVF6UnNORndjdE1qN283TDBiR1BfSW00QVZkQzREY0hDblNXOGxNM0xSalJDRXlsVHpOb1hGNGpwV2FCODBMc0pPZ2xJUUVpbUJWY0F6X3pxOEc?oc=5",
+      "publisher": "EWTN Great Britain",
+      "date": "Fri, 06 Nov 2026 20:05:26 GMT",
+      "section": "Christian world",
+      "sections": [
+        "Christian world"
+      ],
+      "sources": [
+        {
+          "title": "Why Persecuted Christians Refuse to Give Up Their Faith | John Pontifex",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaDA1UExSNXduakk3UzlVYTY3UGF2cXJmdTNmVi1PNGJWLTdJN2NXYTh4TURfdjFTWmFqZ3ZVLW1xRjlveEh1T1BZTVF6UnNORndjdE1qN283TDBiR1BfSW00QVZkQzREY0hDblNXOGxNM0xSalJDRXlsVHpOb1hGNGpwV2FCODBMc0pPZ2xJUUVpbUJWY0F6X3pxOEc?oc=5",
+          "publisher": "EWTN Great Britain",
+          "date": "Fri, 06 Nov 2026 20:05:26 GMT",
           "section": "Christian world"
         }
       ],
