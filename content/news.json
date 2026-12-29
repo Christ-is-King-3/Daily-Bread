@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T22:27:27.136251+00:00",
+  "updated": "2026-12-29T07:05:55.929519+00:00",
   "items": [
     {
       "title": "EU allocates €93 million in humanitarian aid for Yemen in 2027",
@@ -96,26 +96,6 @@
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObVAyemxUcFNLVXN4Qi1YU3QwejVqeXVFVWs1V25fMFlFdWhmSkxEb2ZWMTN5MGxFZHNDYnUySXZfbzFnMk9nNnVnVGxpSk12VzdQT3BBWUloRTVnZkFqODVTdHNFTEpqS1BjWmVScHhESXNMZF9nV2ZfNmR0TWMtRUVSVVBBMEhNTThPQ2NnQk03aWZndERISVl5Tml0dWFxdzdrN2hQS2E3VmEyN0Y1aVJmSWhNZw?oc=5",
           "publisher": "OCHA",
           "date": "Mon, 07 Dec 2026 08:00:00 GMT",
-          "section": "World"
-        }
-      ],
-      "reflectionStatus": "topic-guidance"
-    },
-    {
-      "title": "Sudan crisis response",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1eG9WNG1zajVsSHhVNU55Wnp2eWM3R2drazhUeXZEVk5XZFdSS0pMNkxhR0RUMzVCYUZNU2xOeFpLN1BVbURjRXpVRzRiWlVwUDdBNFlyV1IxUmJGOXkySjhYa0YwRnBON0Zyb3RTcENzVmFU?oc=5",
-      "publisher": "Doctors Without Borders - USA",
-      "date": "Mon, 21 Dec 2026 08:00:00 GMT",
-      "section": "World",
-      "sections": [
-        "World"
-      ],
-      "sources": [
-        {
-          "title": "Sudan crisis response",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1eG9WNG1zajVsSHhVNU55Wnp2eWM3R2drazhUeXZEVk5XZFdSS0pMNkxhR0RUMzVCYUZNU2xOeFpLN1BVbURjRXpVRzRiWlVwUDdBNFlyV1IxUmJGOXkySjhYa0YwRnBON0Zyb3RTcENzVmFU?oc=5",
-          "publisher": "Doctors Without Borders - USA",
-          "date": "Mon, 21 Dec 2026 08:00:00 GMT",
           "section": "World"
         }
       ],
@@ -304,10 +284,70 @@
   ],
   "pendingStories": [
     {
+      "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOem9yd1ZibG9wcEczaXNGX3NWVDEtVlprTEZjMEhPX0h1S01ZY3NkVVhJYU1oUjhxajUwTU1zdjNNNGZ2NnNrb1ZZdDZOTEFPS2R4d1pkYURrTFczdklrS2dRX0tKanliRzgyVjBXVGs0TzUtdGU2QVdFYlZMVTZkSUlXNF9Qbi1Uc21nR0EwdGtpTzFNWHpFTG5zMkh6bVhXRUtRTWJFMGpZZFM4UE1KNmRYR2JzbEVObmVuOFVucHg5MTA?oc=5",
+      "publisher": "The Guardian",
+      "date": "Tue, 29 Dec 2026 05:00:00 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOem9yd1ZibG9wcEczaXNGX3NWVDEtVlprTEZjMEhPX0h1S01ZY3NkVVhJYU1oUjhxajUwTU1zdjNNNGZ2NnNrb1ZZdDZOTEFPS2R4d1pkYURrTFczdklrS2dRX0tKanliRzgyVjBXVGs0TzUtdGU2QVdFYlZMVTZkSUlXNF9Qbi1Uc21nR0EwdGtpTzFNWHpFTG5zMkh6bVhXRUtRTWJFMGpZZFM4UE1KNmRYR2JzbEVObmVuOFVucHg5MTA?oc=5",
+          "publisher": "The Guardian",
+          "date": "Tue, 29 Dec 2026 05:00:00 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "Cuba latest: Trump warns he may go 'all the way' in Cuba after US strikes",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcThQcjJIU2twdTlXMHVKenpCUk1EejRjUjlndVRndEg0UGxyRVVwZmdlOVg1Q2UwY0ZZbFBhRzB2cWRXTGRBeVQta1hUNGE4ZHdVdlB2LTNYa1ZHMVFPVWZDWVBqNzZiSlkycmRnckNyOWloNEtLVW91LU1wNlk0YllBejA2aENkUi1tQXFCMFlQY01rSWE2OHZPdzdHbm1OaW9RTkxlekxhSEU?oc=5",
+      "publisher": "Sky News",
+      "date": "Mon, 28 Dec 2026 14:50:24 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "Cuba latest: Trump warns he may go 'all the way' in Cuba after US strikes",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcThQcjJIU2twdTlXMHVKenpCUk1EejRjUjlndVRndEg0UGxyRVVwZmdlOVg1Q2UwY0ZZbFBhRzB2cWRXTGRBeVQta1hUNGE4ZHdVdlB2LTNYa1ZHMVFPVWZDWVBqNzZiSlkycmRnckNyOWloNEtLVW91LU1wNlk0YllBejA2aENkUi1tQXFCMFlQY01rSWE2OHZPdzdHbm1OaW9RTkxlekxhSEU?oc=5",
+          "publisher": "Sky News",
+          "date": "Mon, 28 Dec 2026 14:50:24 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "Hot weather brings surge in migrant butterflies",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZTRyWFhKcmgtamZhbkdGSHA5WjhORm1iOUt6bmdRZW8tTVoxeHNoRlM5SHV3Z2cwRG95aVB6Q24xQjR6RUJaUWZjMGV5SWh4T2hTUG1HX0Z4MzVueGc0dkN5cGktamtaWlZQeVR5UktQR2FLZmgyQjVwdXNwbUlYbEdwNkVvemVtZ3VJSTVrdEVKQXJBcVNn?oc=5",
+      "publisher": "The Telegraph",
+      "date": "Mon, 28 Dec 2026 06:15:00 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "Hot weather brings surge in migrant butterflies",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZTRyWFhKcmgtamZhbkdGSHA5WjhORm1iOUt6bmdRZW8tTVoxeHNoRlM5SHV3Z2cwRG95aVB6Q24xQjR6RUJaUWZjMGV5SWh4T2hTUG1HX0Z4MzVueGc0dkN5cGktamtaWlZQeVR5UktQR2FLZmgyQjVwdXNwbUlYbEdwNkVvemVtZ3VJSTVrdEVKQXJBcVNn?oc=5",
+          "publisher": "The Telegraph",
+          "date": "Mon, 28 Dec 2026 06:15:00 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
       "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbGQtUVlNcER6N3Z1ZFR5M2RRZDVqa29CVjYza2UzbFU0d3N0dkdSM3J6Z0FyZDcwZHI3UXlWQTgtMU42Sk9HVG5CWmxLMDgtQWd4aVNCYTgtZm95R0N4ZDNxUm9BVHNlNk5hbVZIeDlhR2VOUVEtckc5QW9ZMl96MGM3Y0pHdXZQYkhCT1RSWWlJZzVOVEQ4U1ZpNmc2Y1hTSG1Z?oc=5",
       "publisher": "The Guardian",
-      "date": "Mon, 28 Dec 2026 19:30:00 GMT",
+      "date": "Mon, 28 Dec 2026 13:41:00 GMT",
       "section": "UK",
       "sections": [
         "UK"
@@ -317,107 +357,7 @@
           "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbGQtUVlNcER6N3Z1ZFR5M2RRZDVqa29CVjYza2UzbFU0d3N0dkdSM3J6Z0FyZDcwZHI3UXlWQTgtMU42Sk9HVG5CWmxLMDgtQWd4aVNCYTgtZm95R0N4ZDNxUm9BVHNlNk5hbVZIeDlhR2VOUVEtckc5QW9ZMl96MGM3Y0pHdXZQYkhCT1RSWWlJZzVOVEQ4U1ZpNmc2Y1hTSG1Z?oc=5",
           "publisher": "The Guardian",
-          "date": "Mon, 28 Dec 2026 19:30:00 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "Thirty best pictures of the year",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xV29lS1RGSTVhUVI5LUdMNVRVV0l6dlhndlo2WmtTVWpUQnVjR2w3R1RWblJLZ1F2U1NrdmRVYXRUVGRGc2NiZEtlRHo2U2tLWlRjLWZSNlVBYWVBMkZKbjJ6dnUwbTRiblNEUzdxNlBIcW1nLXM0?oc=5",
-      "publisher": "Sky News",
-      "date": "Mon, 28 Dec 2026 11:57:46 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "Thirty best pictures of the year",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xV29lS1RGSTVhUVI5LUdMNVRVV0l6dlhndlo2WmtTVWpUQnVjR2w3R1RWblJLZ1F2U1NrdmRVYXRUVGRGc2NiZEtlRHo2U2tLWlRjLWZSNlVBYWVBMkZKbjJ6dnUwbTRiblNEUzdxNlBIcW1nLXM0?oc=5",
-          "publisher": "Sky News",
-          "date": "Mon, 28 Dec 2026 11:57:46 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "Cuba strikes live updates: Trump says ‘we’re not finished’ but poll shows Americans have had enough",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQalowUGRtM1Axc0g5RzZMREp3N0VzaTVlaTRubmVPeG94a1pVYkxZZEZkX1NmakZnTlA5bGRKVWNaczYwclpsSjF0cEk4S0RhMWpfRmtZSDNIYzVJVEV4OFF0Mks3ZzNBdXFsRkhrYUhJWWo2MWsweF90d1JiY08tcHlXVTJENVVkYV9SZERjcmp1NlNlYXNTT29zSnQ3NGs?oc=5",
-      "publisher": "The Independent",
-      "date": "Mon, 28 Dec 2026 21:41:00 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "Cuba strikes live updates: Trump says ‘we’re not finished’ but poll shows Americans have had enough",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQalowUGRtM1Axc0g5RzZMREp3N0VzaTVlaTRubmVPeG94a1pVYkxZZEZkX1NmakZnTlA5bGRKVWNaczYwclpsSjF0cEk4S0RhMWpfRmtZSDNIYzVJVEV4OFF0Mks3ZzNBdXFsRkhrYUhJWWo2MWsweF90d1JiY08tcHlXVTJENVVkYV9SZERjcmp1NlNlYXNTT29zSnQ3NGs?oc=5",
-          "publisher": "The Independent",
-          "date": "Mon, 28 Dec 2026 21:41:00 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "Carving victims' faces and £7million heists - Britain's 'last gangster' showed me London's REAL mob villain underworld",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1haGN4WWpRZzNiUUdIRTBPRkIyMXp1dGlHZWM0dGNEdmtSengzMzVWWWkzOHczUnhuTUUyd3oxX3Z3MXhiVXoxRVFnUml6ZGQ3dW5HQlpydXBQaVgwUnA5ZjJVVC1PdEpTcjh2YnRUSQ?oc=5",
-      "publisher": "The Sun",
-      "date": "Mon, 28 Dec 2026 16:11:00 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "Carving victims' faces and £7million heists - Britain's 'last gangster' showed me London's REAL mob villain underworld",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1haGN4WWpRZzNiUUdIRTBPRkIyMXp1dGlHZWM0dGNEdmtSengzMzVWWWkzOHczUnhuTUUyd3oxX3Z3MXhiVXoxRVFnUml6ZGQ3dW5HQlpydXBQaVgwUnA5ZjJVVC1PdEpTcjh2YnRUSQ?oc=5",
-          "publisher": "The Sun",
-          "date": "Mon, 28 Dec 2026 16:11:00 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "Trump vows to find out who is arming Cuba – live updates",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM2hQRHN3ZGVDUVY5WUFHT0hURVlGQ1RYT0dGc1NkUHNVREVPR0l2MVNqc1lmOTRXVXJmNEVzZ2RBaTNhbXMwWlcySmdaLVR1Q1pmTGdiT1huZ0RpUHpab0hUcXU2ZGxlWC1lWUtnZWJtNURLUzkzYVgxWC12VlJIQkhlNmRUTEFGTHhJZ2ZHQQ?oc=5",
-      "publisher": "The Telegraph",
-      "date": "Mon, 28 Dec 2026 15:02:24 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "Trump vows to find out who is arming Cuba – live updates",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM2hQRHN3ZGVDUVY5WUFHT0hURVlGQ1RYT0dGc1NkUHNVREVPR0l2MVNqc1lmOTRXVXJmNEVzZ2RBaTNhbXMwWlcySmdaLVR1Q1pmTGdiT1huZ0RpUHpab0hUcXU2ZGxlWC1lWUtnZWJtNURLUzkzYVgxWC12VlJIQkhlNmRUTEFGTHhJZ2ZHQQ?oc=5",
-          "publisher": "The Telegraph",
-          "date": "Mon, 28 Dec 2026 15:02:24 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNejYyeEdmYWhkWmlqel93cWlRRUxaS3dFa2RYTnp2cXp4U3puTVFMMk53NnJrOV9BWVFyQVNfNDc5UVlsUHpMbzRNTEJ3V2ZSVUFMaU5QRTdha25ad2FnNXNPdThyN0xmZU1MYUR0M1N5a0hhemU0OG1fWnp0U2xTMk9BQWxCSGc?oc=5",
-      "publisher": "The Guardian",
-      "date": "Mon, 28 Dec 2026 11:45:00 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNejYyeEdmYWhkWmlqel93cWlRRUxaS3dFa2RYTnp2cXp4U3puTVFMMk53NnJrOV9BWVFyQVNfNDc5UVlsUHpMbzRNTEJ3V2ZSVUFMaU5QRTdha25ad2FnNXNPdThyN0xmZU1MYUR0M1N5a0hhemU0OG1fWnp0U2xTMk9BQWxCSGc?oc=5",
-          "publisher": "The Guardian",
-          "date": "Mon, 28 Dec 2026 11:45:00 GMT",
+          "date": "Mon, 28 Dec 2026 13:41:00 GMT",
           "section": "UK"
         }
       ],
@@ -444,20 +384,20 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "Help under-16s adapt to social media ban with family activities, says children’s commissioner",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLUlSalM1NE1uOHdjLXRFOGlnbFVCQUI3elozNWlfV2ttTzZsY0F3a1l5cHlldEwwUTFIR0s0RWZUUHd6cFNGRkVWQW9jOUFpcDV1anJINUtyWTFCM0RGUUJoeTM5NnhiY0FyeFZVWnhLQWI3OThHY19XeUZjUGkteVpRSklocXhvTDR2bGFDQ1FVR0lZRm1kY0tNMlZYNDE2U2RHRw?oc=5",
-      "publisher": "The Guardian",
-      "date": "Mon, 28 Dec 2026 20:05:00 GMT",
+      "title": "Carving victims & £7m heists…UK's 'last gangster' showed me REAL mob underworld",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1haGN4WWpRZzNiUUdIRTBPRkIyMXp1dGlHZWM0dGNEdmtSengzMzVWWWkzOHczUnhuTUUyd3oxX3Z3MXhiVXoxRVFnUml6ZGQ3dW5HQlpydXBQaVgwUnA5ZjJVVC1PdEpTcjh2YnRUSQ?oc=5",
+      "publisher": "The Sun",
+      "date": "Mon, 28 Dec 2026 16:11:00 GMT",
       "section": "UK",
       "sections": [
         "UK"
       ],
       "sources": [
         {
-          "title": "Help under-16s adapt to social media ban with family activities, says children’s commissioner",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLUlSalM1NE1uOHdjLXRFOGlnbFVCQUI3elozNWlfV2ttTzZsY0F3a1l5cHlldEwwUTFIR0s0RWZUUHd6cFNGRkVWQW9jOUFpcDV1anJINUtyWTFCM0RGUUJoeTM5NnhiY0FyeFZVWnhLQWI3OThHY19XeUZjUGkteVpRSklocXhvTDR2bGFDQ1FVR0lZRm1kY0tNMlZYNDE2U2RHRw?oc=5",
-          "publisher": "The Guardian",
-          "date": "Mon, 28 Dec 2026 20:05:00 GMT",
+          "title": "Carving victims & £7m heists…UK's 'last gangster' showed me REAL mob underworld",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1haGN4WWpRZzNiUUdIRTBPRkIyMXp1dGlHZWM0dGNEdmtSengzMzVWWWkzOHczUnhuTUUyd3oxX3Z3MXhiVXoxRVFnUml6ZGQ3dW5HQlpydXBQaVgwUnA5ZjJVVC1PdEpTcjh2YnRUSQ?oc=5",
+          "publisher": "The Sun",
+          "date": "Mon, 28 Dec 2026 16:11:00 GMT",
           "section": "UK"
         }
       ],
@@ -478,6 +418,46 @@
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZzBaTkVnVnV2YVhlTUplUlZuQlhuS2tUMFlCcWdIcVVxSmZvT3ItckxfMWNqQ1B0WEhCZC1GNWlNc1hEdXlmMUlEU2cwNzVUUTNiZkwxdzdoT0RaZEF6cUF4THQ5bUpSX2NlaDU5dHpBZTFyb3JvbkYwY2ZTSU9uQ1JBejdhVGVLQzBGNkpqbEI4b3A3cnctNTVDSGM4QlloazRJVGJ1SU9nQQ?oc=5",
           "publisher": "The Guardian",
           "date": "Mon, 28 Dec 2026 05:07:00 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNejYyeEdmYWhkWmlqel93cWlRRUxaS3dFa2RYTnp2cXp4U3puTVFMMk53NnJrOV9BWVFyQVNfNDc5UVlsUHpMbzRNTEJ3V2ZSVUFMaU5QRTdha25ad2FnNXNPdThyN0xmZU1MYUR0M1N5a0hhemU0OG1fWnp0U2xTMk9BQWxCSGc?oc=5",
+      "publisher": "The Guardian",
+      "date": "Mon, 28 Dec 2026 11:45:00 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNejYyeEdmYWhkWmlqel93cWlRRUxaS3dFa2RYTnp2cXp4U3puTVFMMk53NnJrOV9BWVFyQVNfNDc5UVlsUHpMbzRNTEJ3V2ZSVUFMaU5QRTdha25ad2FnNXNPdThyN0xmZU1MYUR0M1N5a0hhemU0OG1fWnp0U2xTMk9BQWxCSGc?oc=5",
+          "publisher": "The Guardian",
+          "date": "Mon, 28 Dec 2026 11:45:00 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "Thirty best pictures of the year",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xV29lS1RGSTVhUVI5LUdMNVRVV0l6dlhndlo2WmtTVWpUQnVjR2w3R1RWblJLZ1F2U1NrdmRVYXRUVGRGc2NiZEtlRHo2U2tLWlRjLWZSNlVBYWVBMkZKbjJ6dnUwbTRiblNEUzdxNlBIcW1nLXM0?oc=5",
+      "publisher": "Sky News",
+      "date": "Mon, 28 Dec 2026 11:57:46 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "Thirty best pictures of the year",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xV29lS1RGSTVhUVI5LUdMNVRVV0l6dlhndlo2WmtTVWpUQnVjR2w3R1RWblJLZ1F2U1NrdmRVYXRUVGRGc2NiZEtlRHo2U2tLWlRjLWZSNlVBYWVBMkZKbjJ6dnUwbTRiblNEUzdxNlBIcW1nLXM0?oc=5",
+          "publisher": "Sky News",
+          "date": "Mon, 28 Dec 2026 11:57:46 GMT",
           "section": "UK"
         }
       ],
@@ -538,6 +518,26 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbHhNMzBPcklUNGswQncxYmZfSjE1UDlQVV9KWlc4b2lMN25PRXBSYWRnSF9aaWdublhGT3djQTB5dzJlS21DbldFLS1EMXBqazZldkF4c3M5MWZJeVY4SFIxczJ1UldlaE5EQjB5aFRtQmR0T29EeFplcWFXSWZOemU5cWR4MEIzTFZSZHVabmhiN25zRXdaWERWLW9aSEpyTlVYRzZIYzVNZHdPLTRMMm4wWnRnV1M3R0HSAb8BQVVfeXFMTk9BTC0wMzNIUjdneU1JOEtjS1NoU2tGTGQyNzRtVjM2MWd5bkRWTDV3YXpTNDBYVlItSjQ5N2tUaTR5amN2eUk3WGcxOXVqalRLYWxTT2VEVENmbGVoZHU5cnlUSDFvS2RUbl90eU5PdXI1Yk93VzNOT2NvcVdRRkpEWGJvTjRjYmFDR0w0U1ZwM0pJSDE5R0t5MF94WVRJMWRMc1NDc2RvUUE3Y1h5TkJERlZMY2hJVnRQdjc1eDA?oc=5",
           "publisher": "upi",
           "date": "Mon, 28 Dec 2026 14:42:52 GMT",
+          "section": "World"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "Urbi et Orbi: Pope Leo XIV Condemns \"grave violations of international humanitarian law\"",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUFRkeV82emZCd0YxSDhJUEJYNmJBSE5GckdReXh3MXhlSE4yZkpmN1pJWlBkR0xxQU5GR0dtMzFfZ0NRNzRZV0hHTVMtaG1oQTZORHU0QzV5ZmtPdGRGTm11cExVT0E4c29TMTREV0I2UkZtLWVzRm9sb2E1OUdIZERQbVd5WmVsZEpxT2I3R21pb0xxb1VLU0xiT2RKTEpNbVkxQ2tMdTBXRGdSV1Y2VlFzM092TUQ2LVFCNEtka9IBxAFBVV95cUxQajFqbkx0SzE4dXBBMTltTFRvbGxZWU9lcy1iN0FST1c4bTdCNXl1bENlTHEzSnpUSlNQQ3dCb254Nlg4dGRPSmw0VDIza2l4WENXTFgtWnROVzZyQ0Y3S1ZxZEExaEM5M0NoZFFtQ2I1Z21WZlBjNVZkVTZhdFRobktKYWZ6OEE2bWdQU2dNNnctNWFNVUdydUJfOWV0a0Y2N0dpcHpIQjgzTDYteWJMc1puSEpDNXlkWEp6N3doRkJiVnA4?oc=5",
+      "publisher": "ACI Africa",
+      "date": "Sat, 26 Dec 2026 06:22:01 GMT",
+      "section": "World",
+      "sections": [
+        "World"
+      ],
+      "sources": [
+        {
+          "title": "Urbi et Orbi: Pope Leo XIV Condemns \"grave violations of international humanitarian law\"",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUFRkeV82emZCd0YxSDhJUEJYNmJBSE5GckdReXh3MXhlSE4yZkpmN1pJWlBkR0xxQU5GR0dtMzFfZ0NRNzRZV0hHTVMtaG1oQTZORHU0QzV5ZmtPdGRGTm11cExVT0E4c29TMTREV0I2UkZtLWVzRm9sb2E1OUdIZERQbVd5WmVsZEpxT2I3R21pb0xxb1VLU0xiT2RKTEpNbVkxQ2tMdTBXRGdSV1Y2VlFzM092TUQ2LVFCNEtka9IBxAFBVV95cUxQajFqbkx0SzE4dXBBMTltTFRvbGxZWU9lcy1iN0FST1c4bTdCNXl1bENlTHEzSnpUSlNQQ3dCb254Nlg4dGRPSmw0VDIza2l4WENXTFgtWnROVzZyQ0Y3S1ZxZEExaEM5M0NoZFFtQ2I1Z21WZlBjNVZkVTZhdFRobktKYWZ6OEE2bWdQU2dNNnctNWFNVUdydUJfOWV0a0Y2N0dpcHpIQjgzTDYteWJMc1puSEpDNXlkWEp6N3doRkJiVnA4?oc=5",
+          "publisher": "ACI Africa",
+          "date": "Sat, 26 Dec 2026 06:22:01 GMT",
           "section": "World"
         }
       ],
@@ -726,9 +726,9 @@
   ],
   "coverage": {
     "total": 36,
-    "published": 15,
-    "pending": 21,
+    "published": 14,
+    "pending": 22,
     "individuallyReviewed": 0,
-    "topicGuidance": 15
+    "topicGuidance": 14
   }
 }
