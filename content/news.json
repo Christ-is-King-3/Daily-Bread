@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T19:50:12.630701+00:00",
+  "updated": "2027-01-01T06:53:25.078226+00:00",
   "items": [
     {
       "title": "Cold health alert across England as Storm Eric to bring snow and high winds to UK | UK weather",
@@ -16,6 +16,26 @@
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZVZxeUlFOFR3REZfNG16anVDbjRWN1RYWWxhTFJTUXEwMHhQQXpjSU1ORE9aM1hBSktTbWNUR25hODFJaUpmSnd0TEFESXgwbGNkVEVOc0c3TUJIQ3MwYnV6cjlzN1A0X0NPdFYxd0NZem5TZzY3M1I2REh6YXZRbms1U1piUm9Xc1E1Vm5IcTk5MllrLVd6S3dDdE92VTgxRzRrTVZ6OEUzYlpxNFJSU2RDOGVaNG1fbGJKRktKd0k?oc=5",
           "publisher": "The Guardian",
           "date": "Thu, 31 Dec 2026 08:11:00 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "topic-guidance"
+    },
+    {
+      "title": "Storm Eric latest: Weather warnings in place across France and the UK",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNC1yTVMyUzlCWThOWEF2WnpsUGVMQ1pod1pPcThvaENXbk5XNExiQkFPMkVtUHZvSWt0UjRWemZtSEpvc3lBSS1YTGNsZ2VqTndjM3BUcktocnJ4ZFdXV01BTG54UXhHeHI0ZzVFYVpmSXp3UFFpem5lNmFqX2M1UEFPd0R3cGhnaU5UOTl6Rk9wMzU3T0NzaGZMYlQzVXgyX3Vva2RVVlp5U3hvWHE3VA?oc=5",
+      "publisher": "Sky News",
+      "date": "Fri, 01 Jan 2027 03:06:54 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "Storm Eric latest: Weather warnings in place across France and the UK",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNC1yTVMyUzlCWThOWEF2WnpsUGVMQ1pod1pPcThvaENXbk5XNExiQkFPMkVtUHZvSWt0UjRWemZtSEpvc3lBSS1YTGNsZ2VqTndjM3BUcktocnJ4ZFdXV01BTG54UXhHeHI0ZzVFYVpmSXp3UFFpem5lNmFqX2M1UEFPd0R3cGhnaU5UOTl6Rk9wMzU3T0NzaGZMYlQzVXgyX3Vva2RVVlp5U3hvWHE3VA?oc=5",
+          "publisher": "Sky News",
+          "date": "Fri, 01 Jan 2027 03:06:54 GMT",
           "section": "UK"
         }
       ],
@@ -62,6 +82,26 @@
       "reflectionStatus": "topic-guidance"
     },
     {
+      "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2FRQjR1WGZWNklyNFVhSm5RWTRXVk5RQkU2a0JNMkM0OGRGXzZIQ1QzLTVFdk1MazZzenlGZHc2Rzk1bDhUN0RKZm1pd0pJNW51OW9od09DdFlSWExmYU9laTR1MVNmd1c2TF9NOFRYUG56R083S1NfVFFqeUJNR3BUQkdDZVlsQllfc3pwZzRWVGNpT0NWWkVlMU1KaERaUVFpM9IBqgFBVV95cUxPZ1FNOFFSWllEaWgzUy16VnlLSFhwQUlidVBnNl82Q1JFbmdCcnZPbmkta1U1aTFja3R0TzJtQ0U2QUw5M2E0VGdBXzRyZGpuSmdUQjB0SmE3M0lXckZuSDRKcWNwWC1lTDY0c1ptU1hoTUdqYndEU3JRaGV5TzFGWnZpT1l2TDA2SGd2WHFmcVB1bV9kRnE2SXB6NUdCN0dEN255YWVLWjZJQQ?oc=5",
+      "publisher": "Al Jazeera",
+      "date": "Wed, 30 Dec 2026 05:48:36 GMT",
+      "section": "World",
+      "sections": [
+        "World"
+      ],
+      "sources": [
+        {
+          "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2FRQjR1WGZWNklyNFVhSm5RWTRXVk5RQkU2a0JNMkM0OGRGXzZIQ1QzLTVFdk1MazZzenlGZHc2Rzk1bDhUN0RKZm1pd0pJNW51OW9od09DdFlSWExmYU9laTR1MVNmd1c2TF9NOFRYUG56R083S1NfVFFqeUJNR3BUQkdDZVlsQllfc3pwZzRWVGNpT0NWWkVlMU1KaERaUVFpM9IBqgFBVV95cUxPZ1FNOFFSWllEaWgzUy16VnlLSFhwQUlidVBnNl82Q1JFbmdCcnZPbmkta1U1aTFja3R0TzJtQ0U2QUw5M2E0VGdBXzRyZGpuSmdUQjB0SmE3M0lXckZuSDRKcWNwWC1lTDY0c1ptU1hoTUdqYndEU3JRaGV5TzFGWnZpT1l2TDA2SGd2WHFmcVB1bV9kRnE2SXB6NUdCN0dEN255YWVLWjZJQQ?oc=5",
+          "publisher": "Al Jazeera",
+          "date": "Wed, 30 Dec 2026 05:48:36 GMT",
+          "section": "World"
+        }
+      ],
+      "reflectionStatus": "topic-guidance"
+    },
+    {
       "title": "Sudan Ends 2026 in Deepening Humanitarian Crisis: Drone Strikes, Hunger and Displacement",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSlBFOXhfV1E5UnFmSVBYZnBMell1STl2bXNKdl9GVjZkc3BaNWIyVUlVazdXUldKenN4RV9UOUNlQnB0c3hQOVFGYVRPek5sVVRXMXRHajZLaXk2dy03QnVBTjF4WHpxTGowSFNScmxwVEpqNFh2QTlYb1kwaG1ORWlJY0ZiRUxIV19UaFRHbEF0LUE2cDFrS29JY0pnS0VY?oc=5",
       "publisher": "Politics Today",
@@ -76,26 +116,6 @@
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSlBFOXhfV1E5UnFmSVBYZnBMell1STl2bXNKdl9GVjZkc3BaNWIyVUlVazdXUldKenN4RV9UOUNlQnB0c3hQOVFGYVRPek5sVVRXMXRHajZLaXk2dy03QnVBTjF4WHpxTGowSFNScmxwVEpqNFh2QTlYb1kwaG1ORWlJY0ZiRUxIV19UaFRHbEF0LUE2cDFrS29JY0pnS0VY?oc=5",
           "publisher": "Politics Today",
           "date": "Wed, 30 Dec 2026 08:36:00 GMT",
-          "section": "World"
-        }
-      ],
-      "reflectionStatus": "topic-guidance"
-    },
-    {
-      "title": "EU allocates €93 million in humanitarian aid for Yemen in 2027",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMXN4UDFJZzJjRW5RRk9PUVRpNHQyQ1N6dkJDQS0zdmVOY0d4NU44ajNNdURFMWw2d1VudmJHb19ac21pWlQtdmtzY3o2UWwzeTZNOS1sYzdxVGRRaXdqb2N0LVVXeTJWOFJvNmtrcEo2QWNVQURYM3lqWVRtTllSc3lZZGlpaFM2LXFJM0xtdVc0MGtNZDd2WVVCV1o3Z3ZjVVZNYTYwT1ROYWVLdEpWcVNaQWdPa3dCWndhVUlSblpHRVdtZ0RZSVVLSXFYenFsTWpRbTNPSko?oc=5",
-      "publisher": "European Civil Protection and Humanitarian Aid Operations",
-      "date": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "section": "World",
-      "sections": [
-        "World"
-      ],
-      "sources": [
-        {
-          "title": "EU allocates €93 million in humanitarian aid for Yemen in 2027",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMXN4UDFJZzJjRW5RRk9PUVRpNHQyQ1N6dkJDQS0zdmVOY0d4NU44ajNNdURFMWw2d1VudmJHb19ac21pWlQtdmtzY3o2UWwzeTZNOS1sYzdxVGRRaXdqb2N0LVVXeTJWOFJvNmtrcEo2QWNVQURYM3lqWVRtTllSc3lZZGlpaFM2LXFJM0xtdVc0MGtNZDd2WVVCV1o3Z3ZjVVZNYTYwT1ROYWVLdEpWcVNaQWdPa3dCWndhVUlSblpHRVdtZ0RZSVVLSXFYenFsTWpRbTNPSko?oc=5",
-          "publisher": "European Civil Protection and Humanitarian Aid Operations",
-          "date": "Wed, 02 Dec 2026 08:00:00 GMT",
           "section": "World"
         }
       ],
@@ -240,124 +260,104 @@
         }
       ],
       "reflectionStatus": "topic-guidance"
-    },
-    {
-      "title": "PBCC, Business and Political Donations: The Facts",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeTNiMkUwQW1zUzdOVlhtS0UxTGhJZDlsTDJibDZaQUVKUkxpRjJsV1JxMG8tQk81clBlSE1QY0x3YkZpbzJYYk5xWWsyZ1hOOE5yYjJiVlIxcVExRHB3eVhkZkp2VzZZZUNNMGlaamtKV1pHdGZDMU1WMHVudVdpdnpkYlAzb1RQeUdNTzZ4c2l4Q2tYZDl4V0ZsTW56aUFvWVpodnNRTTE?oc=5",
-      "publisher": "Plymouth Brethren Christian Church",
-      "date": "Wed, 15 Apr 2026 13:39:19 GMT",
-      "section": "Christian world",
-      "sections": [
-        "Christian world"
-      ],
-      "sources": [
-        {
-          "title": "PBCC, Business and Political Donations: The Facts",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeTNiMkUwQW1zUzdOVlhtS0UxTGhJZDlsTDJibDZaQUVKUkxpRjJsV1JxMG8tQk81clBlSE1QY0x3YkZpbzJYYk5xWWsyZ1hOOE5yYjJiVlIxcVExRHB3eVhkZkp2VzZZZUNNMGlaamtKV1pHdGZDMU1WMHVudVdpdnpkYlAzb1RQeUdNTzZ4c2l4Q2tYZDl4V0ZsTW56aUFvWVpodnNRTTE?oc=5",
-          "publisher": "Plymouth Brethren Christian Church",
-          "date": "Wed, 15 Apr 2026 13:39:19 GMT",
-          "section": "Christian world"
-        }
-      ],
-      "reflectionStatus": "topic-guidance"
-    },
-    {
-      "title": "EU envoy pledges to raise her voice for Christian persecution | Aid to the Church in Need",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY1R5dGZnY2ZDRDRxbEU4WUx1V1lCWnhFcEdPMHlpQXl1ZnFFcjZ2WWFyV2JMazlYWmxfb0pYWnF1Z19MOS1QWUs4N05lWTRHenUzUVZuX0tyVkxBX2p6aTJGUEY2MGFOeGFTSmZwc1I4aXMzRFJDaUFkRUFuYXVGOVJZVF9QSjFubFhKQ2duSV9oUQ?oc=5",
-      "publisher": "Aid to the Church in Need",
-      "date": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "section": "Christian world",
-      "sections": [
-        "Christian world"
-      ],
-      "sources": [
-        {
-          "title": "EU envoy pledges to raise her voice for Christian persecution | Aid to the Church in Need",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY1R5dGZnY2ZDRDRxbEU4WUx1V1lCWnhFcEdPMHlpQXl1ZnFFcjZ2WWFyV2JMazlYWmxfb0pYWnF1Z19MOS1QWUs4N05lWTRHenUzUVZuX0tyVkxBX2p6aTJGUEY2MGFOeGFTSmZwc1I4aXMzRFJDaUFkRUFuYXVGOVJZVF9QSjFubFhKQ2duSV9oUQ?oc=5",
-          "publisher": "Aid to the Church in Need",
-          "date": "Mon, 23 Nov 2026 08:00:00 GMT",
-          "section": "Christian world"
-        }
-      ],
-      "reflectionStatus": "topic-guidance"
     }
   ],
   "pendingStories": [
     {
-      "title": "Watch New Year's Eve celebrations live as world rings in 2027",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xaWdvVjRpV1Q2M0w3aEtWay1XZ253NDdCVXdwTUtTNkZuNHdhYmo2d0N4M0VKbnBMN3EtT0NZY3NvRmlTYXFGdVNpdUxrWUpBd2RiVl8yUE4?oc=5",
+      "title": "Two arrested after man dies in Slough triple stabbing",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81eUwxWHFNcE9rV2FBMkFvX013QWtjdDhaelJYR3Rzak5XaE1tcFlBNlFBSUtsVlBkTWNrcENodHhma19lcU5GR3g3RHhCWm43cl9kaEhMei1ubGs5M2c?oc=5",
       "publisher": "BBC",
-      "date": "Thu, 31 Dec 2026 19:41:36 GMT",
+      "date": "Fri, 01 Jan 2027 06:07:09 GMT",
       "section": "UK",
       "sections": [
         "UK"
       ],
       "sources": [
         {
-          "title": "Watch New Year's Eve celebrations live as world rings in 2027",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xaWdvVjRpV1Q2M0w3aEtWay1XZ253NDdCVXdwTUtTNkZuNHdhYmo2d0N4M0VKbnBMN3EtT0NZY3NvRmlTYXFGdVNpdUxrWUpBd2RiVl8yUE4?oc=5",
+          "title": "Two arrested after man dies in Slough triple stabbing",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81eUwxWHFNcE9rV2FBMkFvX013QWtjdDhaelJYR3Rzak5XaE1tcFlBNlFBSUtsVlBkTWNrcENodHhma19lcU5GR3g3RHhCWm43cl9kaEhMei1ubGs5M2c?oc=5",
           "publisher": "BBC",
-          "date": "Thu, 31 Dec 2026 19:41:36 GMT",
+          "date": "Fri, 01 Jan 2027 06:07:09 GMT",
           "section": "UK"
         }
       ],
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "New Year's Eve latest: India and Sri Lanka join celebrations after spectacular fireworks across Asia",
+      "title": "New Year latest: UK rings in 2027 - as New York joins the party",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSWtwWmFnTl9zTE9VMnhrT0JVZm1UbXphdE92WXVwQ3I3WklxMFlZOG5CQU5aRWgtdTZDTktBdkx5aWF0R2g5OEtzblJyaHhHY3JTRm9taGhVTWkzQXN6OHFTanJmMXRpR3Q2cDRyWFd1SEc2RUh1Tjh5WTZXQ09wNFNCSURnNnloaVkxWG1seVpMMGhTU1JTaGEtVG5DZHNsNkxuUzNwZUV1N3ZLSkFSS0pHVHYyalc3aGtJZFlMNWhLUVdJZ3ZyQzkwb2hQSkJHZTVqVmdNbkw?oc=5",
       "publisher": "Sky News",
-      "date": "Thu, 31 Dec 2026 07:44:59 GMT",
+      "date": "Fri, 01 Jan 2027 05:36:51 GMT",
       "section": "UK",
       "sections": [
         "UK"
       ],
       "sources": [
         {
-          "title": "New Year's Eve latest: India and Sri Lanka join celebrations after spectacular fireworks across Asia",
+          "title": "New Year latest: UK rings in 2027 - as New York joins the party",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSWtwWmFnTl9zTE9VMnhrT0JVZm1UbXphdE92WXVwQ3I3WklxMFlZOG5CQU5aRWgtdTZDTktBdkx5aWF0R2g5OEtzblJyaHhHY3JTRm9taGhVTWkzQXN6OHFTanJmMXRpR3Q2cDRyWFd1SEc2RUh1Tjh5WTZXQ09wNFNCSURnNnloaVkxWG1seVpMMGhTU1JTaGEtVG5DZHNsNkxuUzNwZUV1N3ZLSkFSS0pHVHYyalc3aGtJZFlMNWhLUVdJZ3ZyQzkwb2hQSkJHZTVqVmdNbkw?oc=5",
           "publisher": "Sky News",
-          "date": "Thu, 31 Dec 2026 07:44:59 GMT",
+          "date": "Fri, 01 Jan 2027 05:36:51 GMT",
           "section": "UK"
         }
       ],
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "US-Cuba strikes latest: Trump warns army ready to defend Guantanamo Bay if Havana attacks",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSmp4Y2pOZ3lKNno2bm51ODlDdzJtZVFwNUQ0RXlrakF5T1BaaEF4QWZHUmRWSFc5RC0zYk5ucEdwOXZxM0E2UTh0OF96S2F3aUp2RW9oZ3VoWHB4dTZVTk5xN0VCUU9pejg0NU1sbkZaN1dRQTZJQ1M2bWFodG0ya0luZ1pocUZVc2R3dWg4OEstOE5KUHlEc294RQ?oc=5",
-      "publisher": "The Independent",
-      "date": "Thu, 31 Dec 2026 18:02:00 GMT",
+      "title": "New York rings in the new year, after fireworks greet 2027 in London and Rio",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xaWdvVjRpV1Q2M0w3aEtWay1XZ253NDdCVXdwTUtTNkZuNHdhYmo2d0N4M0VKbnBMN3EtT0NZY3NvRmlTYXFGdVNpdUxrWUpBd2RiVl8yUE4?oc=5",
+      "publisher": "BBC",
+      "date": "Fri, 01 Jan 2027 06:41:56 GMT",
       "section": "UK",
       "sections": [
         "UK"
       ],
       "sources": [
         {
-          "title": "US-Cuba strikes latest: Trump warns army ready to defend Guantanamo Bay if Havana attacks",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSmp4Y2pOZ3lKNno2bm51ODlDdzJtZVFwNUQ0RXlrakF5T1BaaEF4QWZHUmRWSFc5RC0zYk5ucEdwOXZxM0E2UTh0OF96S2F3aUp2RW9oZ3VoWHB4dTZVTk5xN0VCUU9pejg0NU1sbkZaN1dRQTZJQ1M2bWFodG0ya0luZ1pocUZVc2R3dWg4OEstOE5KUHlEc294RQ?oc=5",
-          "publisher": "The Independent",
-          "date": "Thu, 31 Dec 2026 18:02:00 GMT",
+          "title": "New York rings in the new year, after fireworks greet 2027 in London and Rio",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xaWdvVjRpV1Q2M0w3aEtWay1XZ253NDdCVXdwTUtTNkZuNHdhYmo2d0N4M0VKbnBMN3EtT0NZY3NvRmlTYXFGdVNpdUxrWUpBd2RiVl8yUE4?oc=5",
+          "publisher": "BBC",
+          "date": "Fri, 01 Jan 2027 06:41:56 GMT",
           "section": "UK"
         }
       ],
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "Five-minute task to do before 2027 to save money on energy bills",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeTREcnRVbVRVaUl5SVpka3RKbnFYYkhockFucFJKRjBRdjlNNzl4OW16bVdJbW9vRi01Tl9yMGhhN0cyRk96aWVqUnpDM3VqcXNsMVdZbjZ1c0p4ekdRN05MUnFhZ0dONFRlQU5YVDA1OUFMY2FDS2J6bWwxNnpjTW1tZWlfWEU3clF4RDNacm42WjJyMDQ4MFFqNDRrVGE5b3c?oc=5",
-      "publisher": "Sky News",
-      "date": "Thu, 31 Dec 2026 09:51:09 GMT",
+      "title": "Cuba drones not a threat, CIA tells Trump",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSmZ6YkdxNEVOOUN2T2VySmpFTzhBUzFfWm5QS19hN3FYMUs1bmZIU2stQWhlSDdsR3BldUgtRnl5Z3VTQUNIcUlwajh6SW03WlI4OFNPUFZIcUlqNE5pTG50cS1yMGhmOThiRXplRmJ4X0tsdzZWenppUlFUY25EMXljVnZPVXJtYVNRLVk4T09xS0tBamVUTmhjLXFsczFCUm0welJpcnpiaEE?oc=5",
+      "publisher": "The Telegraph",
+      "date": "Thu, 31 Dec 2026 09:52:00 GMT",
       "section": "UK",
       "sections": [
         "UK"
       ],
       "sources": [
         {
-          "title": "Five-minute task to do before 2027 to save money on energy bills",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeTREcnRVbVRVaUl5SVpka3RKbnFYYkhockFucFJKRjBRdjlNNzl4OW16bVdJbW9vRi01Tl9yMGhhN0cyRk96aWVqUnpDM3VqcXNsMVdZbjZ1c0p4ekdRN05MUnFhZ0dONFRlQU5YVDA1OUFMY2FDS2J6bWwxNnpjTW1tZWlfWEU3clF4RDNacm42WjJyMDQ4MFFqNDRrVGE5b3c?oc=5",
-          "publisher": "Sky News",
-          "date": "Thu, 31 Dec 2026 09:51:09 GMT",
+          "title": "Cuba drones not a threat, CIA tells Trump",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSmZ6YkdxNEVOOUN2T2VySmpFTzhBUzFfWm5QS19hN3FYMUs1bmZIU2stQWhlSDdsR3BldUgtRnl5Z3VTQUNIcUlwajh6SW03WlI4OFNPUFZIcUlqNE5pTG50cS1yMGhmOThiRXplRmJ4X0tsdzZWenppUlFUY25EMXljVnZPVXJtYVNRLVk4T09xS0tBamVUTmhjLXFsczFCUm0welJpcnpiaEE?oc=5",
+          "publisher": "The Telegraph",
+          "date": "Thu, 31 Dec 2026 09:52:00 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "‘There are just no buyers out there’: the homeowners trapped by the stagnant UK housing market",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXZPeHhCeFdwdmNrc0dKMElpY2Y5RmdaMEdXcEVqNnAxOVlGSFZZSTRxd19VSld4djd5YXczemk2S3pHQjRUaUh4Z2RNdzY1V2hsWWtFZ0UyMGlsRmVlZ0NWUVFrNWxERjU0NnoyckpJT2thVGdpellJTFR5T2VicVZMNTRzaGVXZFhNRV9rN09mUQ?oc=5",
+      "publisher": "The Guardian",
+      "date": "Thu, 31 Dec 2026 09:00:00 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "‘There are just no buyers out there’: the homeowners trapped by the stagnant UK housing market",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXZPeHhCeFdwdmNrc0dKMElpY2Y5RmdaMEdXcEVqNnAxOVlGSFZZSTRxd19VSld4djd5YXczemk2S3pHQjRUaUh4Z2RNdzY1V2hsWWtFZ0UyMGlsRmVlZ0NWUVFrNWxERjU0NnoyckpJT2thVGdpellJTFR5T2VicVZMNTRzaGVXZFhNRV9rN09mUQ?oc=5",
+          "publisher": "The Guardian",
+          "date": "Thu, 31 Dec 2026 09:00:00 GMT",
           "section": "UK"
         }
       ],
@@ -398,46 +398,6 @@
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdmJENDI1MGZRMU9VYzZhVldfUzVEUU1COWlRTDJRQzhCVUEwTndPNk85YlJtZU8xUXQ3dDh6a0hWOVd6R3NBSmlDcWU1N1RScldmb08xS3BaLWxHYndRUWhmdjczYnk5U09wY1Fmbjd4OEhoMk5lQTVFenlTTUhLOElEWllzQzFpRHhiZ0pXbG9LLUZD?oc=5",
           "publisher": "Sky News",
           "date": "Thu, 31 Dec 2026 16:05:34 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "‘Abusive patent games’ to delay cheaper drugs cost NHS millions, makers of generics say",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLTF1SjloRUpQX2cyeEszTXdrSVN0enNoeVg4U3NuVDI2b0NzaUVvMEo2U24yLVFreXV4SU9NTTVYODFMckRjVThIQUF2QUlpRnFqUndnbURkT3F4VjNMSDZqV1B0N29nYTVwajl0VHByRTl4LXNRNko1RzZON2FSU0daYkFrZEpvV0NoUlEyZWJyRUNhN2FDU2E2YzBQd2JQclYwUQ?oc=5",
-      "publisher": "The Guardian",
-      "date": "Thu, 31 Dec 2026 13:16:00 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "‘Abusive patent games’ to delay cheaper drugs cost NHS millions, makers of generics say",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLTF1SjloRUpQX2cyeEszTXdrSVN0enNoeVg4U3NuVDI2b0NzaUVvMEo2U24yLVFreXV4SU9NTTVYODFMckRjVThIQUF2QUlpRnFqUndnbURkT3F4VjNMSDZqV1B0N29nYTVwajl0VHByRTl4LXNRNko1RzZON2FSU0daYkFrZEpvV0NoUlEyZWJyRUNhN2FDU2E2YzBQd2JQclYwUQ?oc=5",
-          "publisher": "The Guardian",
-          "date": "Thu, 31 Dec 2026 13:16:00 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbFdKSFhOZElTUHpmVXh1V09TRFIwTWtHclZKaWFIeURabUxVUlN3OFBSWnFLd2F5ajQtVnFTWGtwcy1OYlM4czFmX3BUTk1nRXdQYkNjelF4dzU0WWJ2X1BoX1BYbmtzMDgtTDdYeHZZdEI3NFVkYnljVXRDTHBDZTZHRVo?oc=5",
-      "publisher": "The Guardian",
-      "date": "Thu, 31 Dec 2026 02:30:00 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbFdKSFhOZElTUHpmVXh1V09TRFIwTWtHclZKaWFIeURabUxVUlN3OFBSWnFLd2F5ajQtVnFTWGtwcy1OYlM4czFmX3BUTk1nRXdQYkNjelF4dzU0WWJ2X1BoX1BYbmtzMDgtTDdYeHZZdEI3NFVkYnljVXRDTHBDZTZHRVo?oc=5",
-          "publisher": "The Guardian",
-          "date": "Thu, 31 Dec 2026 02:30:00 GMT",
           "section": "UK"
         }
       ],
@@ -524,6 +484,26 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
+      "title": "Mozambique condemns attacks as Catholic bishop says 34 worshippers beheaded",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RR2lQVTNOYzJaUEhubFRvdHlhM2hEMUJNYXdlRGNRYzhzcEJXTHA4dGd5X2dDSEphNWNQcms1bjR4RGhWLTZxZVdsS2cwMjZmNm9Qc2o3dkY3amc?oc=5",
+      "publisher": "BBC",
+      "date": "Thu, 31 Dec 2026 01:16:09 GMT",
+      "section": "Christian world",
+      "sections": [
+        "Christian world"
+      ],
+      "sources": [
+        {
+          "title": "Mozambique condemns attacks as Catholic bishop says 34 worshippers beheaded",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RR2lQVTNOYzJaUEhubFRvdHlhM2hEMUJNYXdlRGNRYzhzcEJXTHA4dGd5X2dDSEphNWNQcms1bjR4RGhWLTZxZVdsS2cwMjZmNm9Qc2o3dkY3amc?oc=5",
+          "publisher": "BBC",
+          "date": "Thu, 31 Dec 2026 01:16:09 GMT",
+          "section": "Christian world"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
       "title": "Pope to Algerian community: Prayer, charity, unity are essential to Christian presence",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc2M1ZHJVSVEzb2QzVXI2Z19Ud3FyY2JkaWRwRzIwcFBHZ2pYNGxsWXdEaFlLSnhOVEdvbXJUQ25McXBaSDlYcDhBVlpwNmx3VWtlbm5sbGRmbkFjYVRpU3RfdGo2TnFic296UnlVemNVNmtVb0h1aVg4aFQyZVV0ZXFqR1V0Um9EQncyOV9rT0NwSy1QZXdBUDdOWmtMVzc4a2tmZ3Zn?oc=5",
       "publisher": "Vatican News",
@@ -604,6 +584,26 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
+      "title": "In Defense of Christians Year in Review",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRnVwbS1fbUxFb2tjdFVxX2xRVTdUbmp0eVVaTnJ5VjhzWGRoTlVVb0pvOUZnNTBiUHVEa0NOU3MzMW5ibWFNVU1jQjBKTWtZaldaNVptM05KbVNiYmc5VHNWQm9JUnJMNC05eDd1bTAzYUlxTVhKb1F1ZjVfWFI5RU1LbWo?oc=5",
+      "publisher": "Juicy Ecumenism",
+      "date": "Thu, 31 Dec 2026 20:04:05 GMT",
+      "section": "Christian world",
+      "sections": [
+        "Christian world"
+      ],
+      "sources": [
+        {
+          "title": "In Defense of Christians Year in Review",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRnVwbS1fbUxFb2tjdFVxX2xRVTdUbmp0eVVaTnJ5VjhzWGRoTlVVb0pvOUZnNTBiUHVEa0NOU3MzMW5ibWFNVU1jQjBKTWtZaldaNVptM05KbVNiYmc5VHNWQm9JUnJMNC05eDd1bTAzYUlxTVhKb1F1ZjVfWFI5RU1LbWo?oc=5",
+          "publisher": "Juicy Ecumenism",
+          "date": "Thu, 31 Dec 2026 20:04:05 GMT",
+          "section": "Christian world"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
       "title": "Archbishop of Canterbury urges Christians to stand in solidarity with persecuted believers",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb0lYSXQxem10RHNwLUNYVWJCcER4NGJjLW9qWDRxZ3ZVMnhyUXU0LVJvVUIwcldwTDdsT3kyVm1LUFRzNUE2SmppOXJFRHpZM3d1MGh6dHJ6enR5VGpmNzZnNDJnTUJOelRjZExBSmQyVV9CU0drdk5JTUM3THZka1NYeU50UmtON25jeTc4T09JTF9ZU1gtSDZsNlJWTkZqcUlzVzNxcE9iNndCRFRYRzZHT3VZUWNFNEhBVGY4Q1ZKalN0?oc=5",
       "publisher": "www.christiantoday.com",
@@ -618,6 +618,26 @@
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb0lYSXQxem10RHNwLUNYVWJCcER4NGJjLW9qWDRxZ3ZVMnhyUXU0LVJvVUIwcldwTDdsT3kyVm1LUFRzNUE2SmppOXJFRHpZM3d1MGh6dHJ6enR5VGpmNzZnNDJnTUJOelRjZExBSmQyVV9CU0drdk5JTUM3THZka1NYeU50UmtON25jeTc4T09JTF9ZU1gtSDZsNlJWTkZqcUlzVzNxcE9iNndCRFRYRzZHT3VZUWNFNEhBVGY4Q1ZKalN0?oc=5",
           "publisher": "www.christiantoday.com",
           "date": "Thu, 31 Dec 2026 11:02:32 GMT",
+          "section": "Christian world"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "Mozambique Ministry of National Defense condemns ‘religious persecution’ after 34 Catholics beheaded",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZHp5bkEwcFc2dkF0M0Y5NVVNUkhJQ0pwWV9JcTl0MUdxYlMyeTRoQTNuTTltNzl2UXRpWjUzc1JCRWl4MHFnM3I3WVNJZVpOLWoxMDdHZ1l4RUhYdlpSOEZHX2ttQXY1NDVqOHpUSTRWYmdMdUFNbXBkWm9YYUFST0FYeGdjU2E5ZHZYeXpIUDZQeWs1OGVzX3VILVhnc3BOX3JndlFVaXNSZG9ubDNybWRpdng4NmFJaklUZ09MNWlQV1VtVGc?oc=5",
+      "publisher": "EWTN News",
+      "date": "Thu, 31 Dec 2026 22:14:00 GMT",
+      "section": "Christian world",
+      "sections": [
+        "Christian world"
+      ],
+      "sources": [
+        {
+          "title": "Mozambique Ministry of National Defense condemns ‘religious persecution’ after 34 Catholics beheaded",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZHp5bkEwcFc2dkF0M0Y5NVVNUkhJQ0pwWV9JcTl0MUdxYlMyeTRoQTNuTTltNzl2UXRpWjUzc1JCRWl4MHFnM3I3WVNJZVpOLWoxMDdHZ1l4RUhYdlpSOEZHX2ttQXY1NDVqOHpUSTRWYmdMdUFNbXBkWm9YYUFST0FYeGdjU2E5ZHZYeXpIUDZQeWs1OGVzX3VILVhnc3BOX3JndlFVaXNSZG9ubDNybWRpdng4NmFJaklUZ09MNWlQV1VtVGc?oc=5",
+          "publisher": "EWTN News",
+          "date": "Thu, 31 Dec 2026 22:14:00 GMT",
           "section": "Christian world"
         }
       ],
@@ -664,26 +684,6 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "USA: Senate Confirms Ambassador-at-Large for International Religious Freedom",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ2F1cU44YVNVWHpSSHJZLVpLTnJsZWFta1lOMjR5T2NBdlFJZnFtc1FrNmFOQlAwTlJxSm1RbDRvT0REVUEtdVNtMXBqMHdKM1N1WWFLN1RfOTdLMFU5aTVDQy1udThoVFpFRkZkazVxSmdJZmk5YjNBaG02WlE0eDRXeTBHRHowZG92dnU1SExDWURhWHJVa3BXV0JVeEtnQ0FKQzBBTno?oc=5",
-      "publisher": "ZENIT - English",
-      "date": "Tue, 29 Dec 2026 08:00:00 GMT",
-      "section": "Christian world",
-      "sections": [
-        "Christian world"
-      ],
-      "sources": [
-        {
-          "title": "USA: Senate Confirms Ambassador-at-Large for International Religious Freedom",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ2F1cU44YVNVWHpSSHJZLVpLTnJsZWFta1lOMjR5T2NBdlFJZnFtc1FrNmFOQlAwTlJxSm1RbDRvT0REVUEtdVNtMXBqMHdKM1N1WWFLN1RfOTdLMFU5aTVDQy1udThoVFpFRkZkazVxSmdJZmk5YjNBaG02WlE0eDRXeTBHRHowZG92dnU1SExDWURhWHJVa3BXV0JVeEtnQ0FKQzBBTno?oc=5",
-          "publisher": "ZENIT - English",
-          "date": "Tue, 29 Dec 2026 08:00:00 GMT",
-          "section": "Christian world"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
       "title": "We cannot be indifferent to religious persecution, says bishop for Freedom of Religion and Belief",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcy1UTWtkRVRzdFduUHFRYjlMMG5lRWlrZWhuTUFWSFBEc3Q0UnpvQ2hrV2ZzeGZkd3BNdnhYdWVXaGg2MkREc2VwemVHR0pROVRuU014YVpEclNQLVlTSFhfMFRNVDNTMEhLUVBtbVA0cE1sczFsWDI1MnQwZV8tQg?oc=5",
       "publisher": "Catholic Church in England and Wales",
@@ -704,20 +704,20 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "US Senate Introduces Resolution Condemning the Persecution of Christians Worldwide",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUpxQVZCRXlqejhYZFpYZzh0OUV4bHFLT3hCYllRU215NURlbDgwSTZUR0NWS01Uc1NjOTJCSXFaUnRTLVVKOFVvZjVlT0V4VmRVcDlZVjhlV2UzMW9aaWUxZC1zdGlVdDktX3dLTlhXb0J4Z3VSUVZFVUtjenIxeHNKOTFsVlVacUZfdFB0NVlOUU42Sm54cEZvSk5aZ2RjNnVRcl9lUExYS0ZIbHdnQ2RfcjVmSElL?oc=5",
-      "publisher": "ADF International",
-      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "title": "USA: Senate Confirms Ambassador-at-Large for International Religious Freedom",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ2F1cU44YVNVWHpSSHJZLVpLTnJsZWFta1lOMjR5T2NBdlFJZnFtc1FrNmFOQlAwTlJxSm1RbDRvT0REVUEtdVNtMXBqMHdKM1N1WWFLN1RfOTdLMFU5aTVDQy1udThoVFpFRkZkazVxSmdJZmk5YjNBaG02WlE0eDRXeTBHRHowZG92dnU1SExDWURhWHJVa3BXV0JVeEtnQ0FKQzBBTno?oc=5",
+      "publisher": "ZENIT - English",
+      "date": "Tue, 29 Dec 2026 08:00:00 GMT",
       "section": "Christian world",
       "sections": [
         "Christian world"
       ],
       "sources": [
         {
-          "title": "US Senate Introduces Resolution Condemning the Persecution of Christians Worldwide",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUpxQVZCRXlqejhYZFpYZzh0OUV4bHFLT3hCYllRU215NURlbDgwSTZUR0NWS01Uc1NjOTJCSXFaUnRTLVVKOFVvZjVlT0V4VmRVcDlZVjhlV2UzMW9aaWUxZC1zdGlVdDktX3dLTlhXb0J4Z3VSUVZFVUtjenIxeHNKOTFsVlVacUZfdFB0NVlOUU42Sm54cEZvSk5aZ2RjNnVRcl9lUExYS0ZIbHdnQ2RfcjVmSElL?oc=5",
-          "publisher": "ADF International",
-          "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+          "title": "USA: Senate Confirms Ambassador-at-Large for International Religious Freedom",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ2F1cU44YVNVWHpSSHJZLVpLTnJsZWFta1lOMjR5T2NBdlFJZnFtc1FrNmFOQlAwTlJxSm1RbDRvT0REVUEtdVNtMXBqMHdKM1N1WWFLN1RfOTdLMFU5aTVDQy1udThoVFpFRkZkazVxSmdJZmk5YjNBaG02WlE0eDRXeTBHRHowZG92dnU1SExDWURhWHJVa3BXV0JVeEtnQ0FKQzBBTno?oc=5",
+          "publisher": "ZENIT - English",
+          "date": "Tue, 29 Dec 2026 08:00:00 GMT",
           "section": "Christian world"
         }
       ],
@@ -726,9 +726,9 @@
   ],
   "coverage": {
     "total": 36,
-    "published": 14,
-    "pending": 22,
+    "published": 13,
+    "pending": 23,
     "individuallyReviewed": 0,
-    "topicGuidance": 14
+    "topicGuidance": 13
   }
 }
