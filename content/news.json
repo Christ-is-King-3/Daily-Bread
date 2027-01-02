@@ -1,46 +1,6 @@
 {
-  "updated": "2027-01-01T19:51:44.281906+00:00",
+  "updated": "2027-01-02T06:12:16.188699+00:00",
   "items": [
-    {
-      "title": "UK weather latest: Storm Eric brings snow and fresh ice warnings - follow live",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GSDZ4SXJBLWM0WUFrVFJCOFhPZFNBdGZEZVh4Y3dla054R0J4a2FET0dUVVRwOTlwVEhNM2RndzdDdzVxWEZTWWxVLUVmc0ttTWt5YndPMkE?oc=5",
-      "publisher": "BBC",
-      "date": "Fri, 01 Jan 2027 18:51:43 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "UK weather latest: Storm Eric brings snow and fresh ice warnings - follow live",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GSDZ4SXJBLWM0WUFrVFJCOFhPZFNBdGZEZVh4Y3dla054R0J4a2FET0dUVVRwOTlwVEhNM2RndzdDdzVxWEZTWWxVLUVmc0ttTWt5YndPMkE?oc=5",
-          "publisher": "BBC",
-          "date": "Fri, 01 Jan 2027 18:51:43 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "topic-guidance"
-    },
-    {
-      "title": "Storm Eric latest: 'Weather bomb' hits UK - with new yellow warning issued",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNC1yTVMyUzlCWThOWEF2WnpsUGVMQ1pod1pPcThvaENXbk5XNExiQkFPMkVtUHZvSWt0UjRWemZtSEpvc3lBSS1YTGNsZ2VqTndjM3BUcktocnJ4ZFdXV01BTG54UXhHeHI0ZzVFYVpmSXp3UFFpem5lNmFqX2M1UEFPd0R3cGhnaU5UOTl6Rk9wMzU3T0NzaGZMYlQzVXgyX3Vva2RVVlp5U3hvWHE3VA?oc=5",
-      "publisher": "Sky News",
-      "date": "Fri, 01 Jan 2027 09:21:46 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "Storm Eric latest: 'Weather bomb' hits UK - with new yellow warning issued",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNC1yTVMyUzlCWThOWEF2WnpsUGVMQ1pod1pPcThvaENXbk5XNExiQkFPMkVtUHZvSWt0UjRWemZtSEpvc3lBSS1YTGNsZ2VqTndjM3BUcktocnJ4ZFdXV01BTG54UXhHeHI0ZzVFYVpmSXp3UFFpem5lNmFqX2M1UEFPd0R3cGhnaU5UOTl6Rk9wMzU3T0NzaGZMYlQzVXgyX3Vva2RVVlp5U3hvWHE3VA?oc=5",
-          "publisher": "Sky News",
-          "date": "Fri, 01 Jan 2027 09:21:46 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "topic-guidance"
-    },
     {
       "title": "Icy weather warnings in place across UK as Storm Eric leaves drivers stranded",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRUw1LVU1SzBMNDU2OUx5Z00xVzZKRjFCQVNMY0hUcmJWeHBNU2RDS0Y2RlBWZzJYZ3QxMG9nREdEUnFwdWNmeGJTa014TmhqSnBRVjc5SGJ1X3MwZ0tNT0FzWVZoQmw3eXpWOWFLYXd1WE5FbE8zTjQ0MENQa0IxLUFjYk1MRm1FWTQ3Rk9IdlNDX0NvY0E4RFo2VENsVkJ1ejQyeHdHQzhMMnc4aWx3VFVR?oc=5",
@@ -62,60 +22,40 @@
       "reflectionStatus": "topic-guidance"
     },
     {
-      "title": "Storm Eric latest: Heavy snow and rain batter UK as Cheltenham races abandoned",
+      "title": "Storm Eric latest: 'Weather bomb' hits - as parts of UK set for freezing night",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNC1yTVMyUzlCWThOWEF2WnpsUGVMQ1pod1pPcThvaENXbk5XNExiQkFPMkVtUHZvSWt0UjRWemZtSEpvc3lBSS1YTGNsZ2VqTndjM3BUcktocnJ4ZFdXV01BTG54UXhHeHI0ZzVFYVpmSXp3UFFpem5lNmFqX2M1UEFPd0R3cGhnaU5UOTl6Rk9wMzU3T0NzaGZMYlQzVXgyX3Vva2RVVlp5U3hvWHE3VA?oc=5",
+      "publisher": "Sky News",
+      "date": "Sat, 02 Jan 2027 06:10:46 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "Storm Eric latest: 'Weather bomb' hits - as parts of UK set for freezing night",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNC1yTVMyUzlCWThOWEF2WnpsUGVMQ1pod1pPcThvaENXbk5XNExiQkFPMkVtUHZvSWt0UjRWemZtSEpvc3lBSS1YTGNsZ2VqTndjM3BUcktocnJ4ZFdXV01BTG54UXhHeHI0ZzVFYVpmSXp3UFFpem5lNmFqX2M1UEFPd0R3cGhnaU5UOTl6Rk9wMzU3T0NzaGZMYlQzVXgyX3Vva2RVVlp5U3hvWHE3VA?oc=5",
+          "publisher": "Sky News",
+          "date": "Sat, 02 Jan 2027 06:10:46 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "topic-guidance"
+    },
+    {
+      "title": "Storm Eric latest: New warning for ice comes into effect after heavy snow causes travel chaos",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2YtUTJsblRrMnUzZWRIVDM5MFQ2VzVqN2s5SG5iT2wteFhTTmlGNFJ5UnBySGpJT2xwalpwb0MybWFlS1lOc3NsaTlJblhsLVlWQmlVdjdMZTVCZkVDdWYwZVhtUXhocVpmZUpVelphRkszYnFHdjVKLU05UW9wOXBwRVNjRmlHVk0zZ2dCaHhaX0t6Q0tub210X2xKQmc?oc=5",
       "publisher": "The Independent",
-      "date": "Fri, 01 Jan 2027 13:45:00 GMT",
+      "date": "Fri, 01 Jan 2027 19:57:00 GMT",
       "section": "UK",
       "sections": [
         "UK"
       ],
       "sources": [
         {
-          "title": "Storm Eric latest: Heavy snow and rain batter UK as Cheltenham races abandoned",
+          "title": "Storm Eric latest: New warning for ice comes into effect after heavy snow causes travel chaos",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2YtUTJsblRrMnUzZWRIVDM5MFQ2VzVqN2s5SG5iT2wteFhTTmlGNFJ5UnBySGpJT2xwalpwb0MybWFlS1lOc3NsaTlJblhsLVlWQmlVdjdMZTVCZkVDdWYwZVhtUXhocVpmZUpVelphRkszYnFHdjVKLU05UW9wOXBwRVNjRmlHVk0zZ2dCaHhaX0t6Q0tub210X2xKQmc?oc=5",
           "publisher": "The Independent",
-          "date": "Fri, 01 Jan 2027 13:45:00 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "topic-guidance"
-    },
-    {
-      "title": "Storm Eric causes travel chaos with drivers stranded on snow-hit motorways",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JU215d1lsQUhqUHBObG52bDR6RWZyd3U4aXQ5RVc4WHlKTTV5a0NyTGFiYUd0X3FrUUMza1NTbWVTR0RqNlpnaWpBOVAtSktid1gxN1VqRE16UGppZGF4UFdkVHNhRVdJdUdBTl96TXloX2RG?oc=5",
-      "publisher": "The Sun",
-      "date": "Fri, 01 Jan 2027 08:38:00 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "Storm Eric causes travel chaos with drivers stranded on snow-hit motorways",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JU215d1lsQUhqUHBObG52bDR6RWZyd3U4aXQ5RVc4WHlKTTV5a0NyTGFiYUd0X3FrUUMza1NTbWVTR0RqNlpnaWpBOVAtSktid1gxN1VqRE16UGppZGF4UFdkVHNhRVdJdUdBTl96TXloX2RG?oc=5",
-          "publisher": "The Sun",
-          "date": "Fri, 01 Jan 2027 08:38:00 GMT",
-          "section": "UK"
-        }
-      ],
-      "reflectionStatus": "topic-guidance"
-    },
-    {
-      "title": "Cold health alert across England as Storm Eric to bring snow and high winds to UK | UK weather",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZVZxeUlFOFR3REZfNG16anVDbjRWN1RYWWxhTFJTUXEwMHhQQXpjSU1ORE9aM1hBSktTbWNUR25hODFJaUpmSnd0TEFESXgwbGNkVEVOc0c3TUJIQ3MwYnV6cjlzN1A0X0NPdFYxd0NZem5TZzY3M1I2REh6YXZRbms1U1piUm9Xc1E1Vm5IcTk5MllrLVd6S3dDdE92VTgxRzRrTVZ6OEUzYlpxNFJSU2RDOGVaNG1fbGJKRktKd0k?oc=5",
-      "publisher": "The Guardian",
-      "date": "Thu, 31 Dec 2026 08:11:00 GMT",
-      "section": "UK",
-      "sections": [
-        "UK"
-      ],
-      "sources": [
-        {
-          "title": "Cold health alert across England as Storm Eric to bring snow and high winds to UK | UK weather",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZVZxeUlFOFR3REZfNG16anVDbjRWN1RYWWxhTFJTUXEwMHhQQXpjSU1ORE9aM1hBSktTbWNUR25hODFJaUpmSnd0TEFESXgwbGNkVEVOc0c3TUJIQ3MwYnV6cjlzN1A0X0NPdFYxd0NZem5TZzY3M1I2REh6YXZRbms1U1piUm9Xc1E1Vm5IcTk5MllrLVd6S3dDdE92VTgxRzRrTVZ6OEUzYlpxNFJSU2RDOGVaNG1fbGJKRktKd0k?oc=5",
-          "publisher": "The Guardian",
-          "date": "Thu, 31 Dec 2026 08:11:00 GMT",
+          "date": "Fri, 01 Jan 2027 19:57:00 GMT",
           "section": "UK"
         }
       ],
@@ -202,26 +142,6 @@
       "reflectionStatus": "topic-guidance"
     },
     {
-      "title": "Sudan tops IRC list of countries most at risk of worsening humanitarian crises for fourth year straight as new era of ‘forever wars’ takes hold",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRXQxci1uMVZ5bG43YThBTVNkZGZxX0o5OF9KMVhKY01uLTVscnk5UFI4WEJ3NHJuVWs3RzJQME92Qlk3UURGYkU3MmtLZW5YWVU1a2NYZklLWDgxUW8xWDBrYUZ6eXNaUm1wYUR3Tmkya04tMUVJeFVyb3NJTGg1UlZiY1IzT3JZV3ZCd2FaWVRkRlZEQ29QakxtV09nT29NUnVBTHRaUWpTS3ZqVkQxWG5iMVNtVlVsUUUwMWFn?oc=5",
-      "publisher": "International Rescue Committee",
-      "date": "Tue, 15 Dec 2026 08:00:00 GMT",
-      "section": "World",
-      "sections": [
-        "World"
-      ],
-      "sources": [
-        {
-          "title": "Sudan tops IRC list of countries most at risk of worsening humanitarian crises for fourth year straight as new era of ‘forever wars’ takes hold",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRXQxci1uMVZ5bG43YThBTVNkZGZxX0o5OF9KMVhKY01uLTVscnk5UFI4WEJ3NHJuVWs3RzJQME92Qlk3UURGYkU3MmtLZW5YWVU1a2NYZklLWDgxUW8xWDBrYUZ6eXNaUm1wYUR3Tmkya04tMUVJeFVyb3NJTGg1UlZiY1IzT3JZV3ZCd2FaWVRkRlZEQ29QakxtV09nT29NUnVBTHRaUWpTS3ZqVkQxWG5iMVNtVlVsUUUwMWFn?oc=5",
-          "publisher": "International Rescue Committee",
-          "date": "Tue, 15 Dec 2026 08:00:00 GMT",
-          "section": "World"
-        }
-      ],
-      "reflectionStatus": "topic-guidance"
-    },
-    {
       "title": "Massacre of the innocents | Aid to the Church in Need",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IeUplMGZYa2dYbzd1LUZ0Z29QenFSZ2ZwaDFmZTJpVEZiQ08wNUtwLVZaSXpqdzROUFF3alFibmhxMlZYemJtb211b2ZRY2FlaVpDN1RGazlIRUhFeFRFZUN3?oc=5",
       "publisher": "Aid to the Church in Need",
@@ -302,6 +222,26 @@
       "reflectionStatus": "topic-guidance"
     },
     {
+      "title": "Papal Charity ACN launches latest report on Christian Persecution",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR19peW1SdGx4WkpCM1VwTWlHZTlLUUN6b2d2M3g1WlZ0cmk2MldkQThSdVBEaUczUzlGWS1mOThFcjVoeVZ4RmYzN2pIbDRQMU5kS2Z5YjlVVkk4TkFwWnJsQUw2bnhwX0MwVHFVV2hNblh2VXl6alJGMXdXYy1raXowaEF3eHdqTzhFMA?oc=5",
+      "publisher": "Catholic News",
+      "date": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "section": "Christian world",
+      "sections": [
+        "Christian world"
+      ],
+      "sources": [
+        {
+          "title": "Papal Charity ACN launches latest report on Christian Persecution",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR19peW1SdGx4WkpCM1VwTWlHZTlLUUN6b2d2M3g1WlZ0cmk2MldkQThSdVBEaUczUzlGWS1mOThFcjVoeVZ4RmYzN2pIbDRQMU5kS2Z5YjlVVkk4TkFwWnJsQUw2bnhwX0MwVHFVV2hNblh2VXl6alJGMXdXYy1raXowaEF3eHdqTzhFMA?oc=5",
+          "publisher": "Catholic News",
+          "date": "Wed, 18 Nov 2026 08:00:00 GMT",
+          "section": "Christian world"
+        }
+      ],
+      "reflectionStatus": "topic-guidance"
+    },
+    {
       "title": "New Zealand commune's funding trust loses charity status over child labor and other misconduct",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVlc1SDVSQmZocUxiQmN1elBMTjQ2dUN1aVZCM0xXQUZMVnJ0UkQ0R2JBUjlSMW9vbzhmOVgtWDdZVWh5SHVnQ0ZGQWxYRkM2Q0tuc05BVmZQN1RteUlnNmZ5blZtc1dnc1BHT1BhZVotaDZ2dF9lTWlUMGFybUZNZkVwVk1NaU9ZMFh2RlhtQWFEa3hGTy03djZYM21qTDhOOXB2Yi1QYld3Tk5IbTlFaTlxNDg5YVZoMTFTbVNLeUJ3ZWxHOXRxYTVqTHlVcnJfcFh3SVk1ZngxR2ZRNlp0Mg?oc=5",
       "publisher": "The Washington Post",
@@ -364,20 +304,20 @@
   ],
   "pendingStories": [
     {
-      "title": "UK staff in Iran temporarily withdrawn Foreign Office says",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdFZQX1Uycms4MFRrVkRZUHk5UXNfMVRhZ1pFWjNneXJ3VzBkbTNVd3Q5cU1wNWpDNkFHR3BPeTd5SVVCalA5Wm1nMkxwdDB1em41dkRlQzdNNUNTVU1zSUJ2WU1sVG5xS1FqcUNZSFk3Tmp5OWFYZ2lielUwREdKWHI3MEV1dTBFbERYZGVOZmxrdTdlYUJHMHNB?oc=5",
+      "title": "Iran latest: US and Israel launch major strikes - as Trump warns they're not finished 'by a long shot'",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRjRza3hHblVCb3oyYVIzd2Z5US1YdTNGcjVoS2pEZXVUa2FfQjA4VjQydXZadGsyODFzNWJDMDVxR19YQXFoR1BxaWRXN3kwdE5lRlZGUFRFQm9EbjhWZ3FndFJEUXJCNF90MktFU21HS2hnS1pHenVGYmI5TWNqSGRjTFFWZXBMbzAxTzlGTDN6cVo0QmdkWktYOFdpX2c?oc=5",
       "publisher": "Sky News",
-      "date": "Fri, 01 Jan 2027 18:45:00 GMT",
+      "date": "Sat, 02 Jan 2027 05:52:10 GMT",
       "section": "UK",
       "sections": [
         "UK"
       ],
       "sources": [
         {
-          "title": "UK staff in Iran temporarily withdrawn Foreign Office says",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdFZQX1Uycms4MFRrVkRZUHk5UXNfMVRhZ1pFWjNneXJ3VzBkbTNVd3Q5cU1wNWpDNkFHR3BPeTd5SVVCalA5Wm1nMkxwdDB1em41dkRlQzdNNUNTVU1zSUJ2WU1sVG5xS1FqcUNZSFk3Tmp5OWFYZ2lielUwREdKWHI3MEV1dTBFbERYZGVOZmxrdTdlYUJHMHNB?oc=5",
+          "title": "Iran latest: US and Israel launch major strikes - as Trump warns they're not finished 'by a long shot'",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRjRza3hHblVCb3oyYVIzd2Z5US1YdTNGcjVoS2pEZXVUa2FfQjA4VjQydXZadGsyODFzNWJDMDVxR19YQXFoR1BxaWRXN3kwdE5lRlZGUFRFQm9EbjhWZ3FndFJEUXJCNF90MktFU21HS2hnS1pHenVGYmI5TWNqSGRjTFFWZXBMbzAxTzlGTDN6cVo0QmdkWktYOFdpX2c?oc=5",
           "publisher": "Sky News",
-          "date": "Fri, 01 Jan 2027 18:45:00 GMT",
+          "date": "Sat, 02 Jan 2027 05:52:10 GMT",
           "section": "UK"
         }
       ],
@@ -404,6 +344,26 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
+      "title": "World welcomes new year with spectacular firework displays",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xaWdvVjRpV1Q2M0w3aEtWay1XZ253NDdCVXdwTUtTNkZuNHdhYmo2d0N4M0VKbnBMN3EtT0NZY3NvRmlTYXFGdVNpdUxrWUpBd2RiVl8yUE4?oc=5",
+      "publisher": "BBC",
+      "date": "Thu, 31 Dec 2026 16:25:28 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "World welcomes new year with spectacular firework displays",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xaWdvVjRpV1Q2M0w3aEtWay1XZ253NDdCVXdwTUtTNkZuNHdhYmo2d0N4M0VKbnBMN3EtT0NZY3NvRmlTYXFGdVNpdUxrWUpBd2RiVl8yUE4?oc=5",
+          "publisher": "BBC",
+          "date": "Thu, 31 Dec 2026 16:25:28 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
       "title": "The latest headlines - as the UK welcomes in 2027",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2I3R3dyWEdvVnBFWnVZM243UUVKb3duOXpaM1ZtUlRydTZaTHNWVDZjRlRWb0wwM2hoSW5uLVJONHo0Q08yNkt0M1NCek9JRC1XLU5MWUt6UndLeUdZaFUyLUY4NnVURDlxc21yeFV4bDkyOEdlUk0wNTBHZ25ERmtMQVM4YU9fNGtVVnNPdw?oc=5",
       "publisher": "ITVX",
@@ -418,6 +378,46 @@
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2I3R3dyWEdvVnBFWnVZM243UUVKb3duOXpaM1ZtUlRydTZaTHNWVDZjRlRWb0wwM2hoSW5uLVJONHo0Q08yNkt0M1NCek9JRC1XLU5MWUt6UndLeUdZaFUyLUY4NnVURDlxc21yeFV4bDkyOEdlUk0wNTBHZ25ERmtMQVM4YU9fNGtVVnNPdw?oc=5",
           "publisher": "ITVX",
           "date": "Fri, 01 Jan 2027 15:02:00 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "Russian woman linked to cyber attack on supermarket freezers",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeU1tS05pQlNqTTB4UExicmVYYURxTlN6WFJBV19Ib1UtdGpQNzU4dFcyVHZNc0tiM19LTnZ3cnZXRzZ4b09yY3dkZ0FINk1YYk1zVjRQZGZ0TDM0dGdzSURNSDBOOFJpaG1VcndzNlhFa3ZIMkw4b2dMNjRmY0RpX1ZJN3hsaDhpNXp6N0RRMkw1SnY4N3RxbGZhSnNMeWFmYlNzX0NOcFJEWGlmV0M0?oc=5",
+      "publisher": "The Telegraph",
+      "date": "Fri, 01 Jan 2027 12:41:00 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "Russian woman linked to cyber attack on supermarket freezers",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeU1tS05pQlNqTTB4UExicmVYYURxTlN6WFJBV19Ib1UtdGpQNzU4dFcyVHZNc0tiM19LTnZ3cnZXRzZ4b09yY3dkZ0FINk1YYk1zVjRQZGZ0TDM0dGdzSURNSDBOOFJpaG1VcndzNlhFa3ZIMkw4b2dMNjRmY0RpX1ZJN3hsaDhpNXp6N0RRMkw1SnY4N3RxbGZhSnNMeWFmYlNzX0NOcFJEWGlmV0M0?oc=5",
+          "publisher": "The Telegraph",
+          "date": "Fri, 01 Jan 2027 12:41:00 GMT",
+          "section": "UK"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "UK staff in Iran temporarily withdrawn, Foreign Office says",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdFZQX1Uycms4MFRrVkRZUHk5UXNfMVRhZ1pFWjNneXJ3VzBkbTNVd3Q5cU1wNWpDNkFHR3BPeTd5SVVCalA5Wm1nMkxwdDB1em41dkRlQzdNNUNTVU1zSUJ2WU1sVG5xS1FqcUNZSFk3Tmp5OWFYZ2lielUwREdKWHI3MEV1dTBFbERYZGVOZmxrdTdlYUJHMHNB?oc=5",
+      "publisher": "Sky News",
+      "date": "Fri, 01 Jan 2027 21:10:46 GMT",
+      "section": "UK",
+      "sections": [
+        "UK"
+      ],
+      "sources": [
+        {
+          "title": "UK staff in Iran temporarily withdrawn, Foreign Office says",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdFZQX1Uycms4MFRrVkRZUHk5UXNfMVRhZ1pFWjNneXJ3VzBkbTNVd3Q5cU1wNWpDNkFHR3BPeTd5SVVCalA5Wm1nMkxwdDB1em41dkRlQzdNNUNTVU1zSUJ2WU1sVG5xS1FqcUNZSFk3Tmp5OWFYZ2lielUwREdKWHI3MEV1dTBFbERYZGVOZmxrdTdlYUJHMHNB?oc=5",
+          "publisher": "Sky News",
+          "date": "Fri, 01 Jan 2027 21:10:46 GMT",
           "section": "UK"
         }
       ],
@@ -504,20 +504,40 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "Mozambique condemns attacks as Catholic bishop says 34 worshippers beheaded",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RR2lQVTNOYzJaUEhubFRvdHlhM2hEMUJNYXdlRGNRYzhzcEJXTHA4dGd5X2dDSEphNWNQcms1bjR4RGhWLTZxZVdsS2cwMjZmNm9Qc2o3dkY3amc?oc=5",
+      "title": "Somalia warns of humanitarian crisis after Trump bans US remittances to the country",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdmVPTDIyeFlVaEk2dzA3THY4VnVDd2dfSlpNWnYyUHJZSlJjR25oMGRHbW94Zm9ZRGlQY25IODFLWjMxZkRwQ0hYOEV4VWpITzBiUVFaS1hIeEFSeXg2cUVXVnBSbzBBN25DYS1nenducmZYLTVJQnVObnFENkIzWENKWTlUYVlwbVVMbEVGUWo4Rk5NZ3c4d1Fmc3VGUnFaMFUwdHBUVXRSZjZR?oc=5",
+      "publisher": "Middle East Eye",
+      "date": "Fri, 01 Jan 2027 20:39:00 GMT",
+      "section": "World",
+      "sections": [
+        "World"
+      ],
+      "sources": [
+        {
+          "title": "Somalia warns of humanitarian crisis after Trump bans US remittances to the country",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdmVPTDIyeFlVaEk2dzA3THY4VnVDd2dfSlpNWnYyUHJZSlJjR25oMGRHbW94Zm9ZRGlQY25IODFLWjMxZkRwQ0hYOEV4VWpITzBiUVFaS1hIeEFSeXg2cUVXVnBSbzBBN25DYS1nenducmZYLTVJQnVObnFENkIzWENKWTlUYVlwbVVMbEVGUWo4Rk5NZ3c4d1Fmc3VGUnFaMFUwdHBUVXRSZjZR?oc=5",
+          "publisher": "Middle East Eye",
+          "date": "Fri, 01 Jan 2027 20:39:00 GMT",
+          "section": "World"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "How Bradford's multi-faith festive tree became a Christmas controversy",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80Y24zVXJYNUhCcFVmYjNNbVRhWGNvSWRxejdSdm1QSFZVVkVDOG5ndE0tX1YzWTFUSEV0WWYxNVdSdkNFNXBiZHM0U01fbnpYUDVSNjcxUGhvWDA?oc=5",
       "publisher": "BBC",
-      "date": "Thu, 31 Dec 2026 01:16:09 GMT",
+      "date": "Thu, 10 Dec 2026 08:00:00 GMT",
       "section": "Christian world",
       "sections": [
         "Christian world"
       ],
       "sources": [
         {
-          "title": "Mozambique condemns attacks as Catholic bishop says 34 worshippers beheaded",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RR2lQVTNOYzJaUEhubFRvdHlhM2hEMUJNYXdlRGNRYzhzcEJXTHA4dGd5X2dDSEphNWNQcms1bjR4RGhWLTZxZVdsS2cwMjZmNm9Qc2o3dkY3amc?oc=5",
+          "title": "How Bradford's multi-faith festive tree became a Christmas controversy",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80Y24zVXJYNUhCcFVmYjNNbVRhWGNvSWRxejdSdm1QSFZVVkVDOG5ndE0tX1YzWTFUSEV0WWYxNVdSdkNFNXBiZHM0U01fbnpYUDVSNjcxUGhvWDA?oc=5",
           "publisher": "BBC",
-          "date": "Thu, 31 Dec 2026 01:16:09 GMT",
+          "date": "Thu, 10 Dec 2026 08:00:00 GMT",
           "section": "Christian world"
         }
       ],
@@ -538,26 +558,6 @@
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc2M1ZHJVSVEzb2QzVXI2Z19Ud3FyY2JkaWRwRzIwcFBHZ2pYNGxsWXdEaFlLSnhOVEdvbXJUQ25McXBaSDlYcDhBVlpwNmx3VWtlbm5sbGRmbkFjYVRpU3RfdGo2TnFic296UnlVemNVNmtVb0h1aVg4aFQyZVV0ZXFqR1V0Um9EQncyOV9rT0NwSy1QZXdBUDdOWmtMVzc4a2tmZ3Zn?oc=5",
           "publisher": "Vatican News",
           "date": "Mon, 13 Apr 2026 07:00:00 GMT",
-          "section": "Christian world"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
-      "title": "Latter-day Saints share honors for interfaith efforts and charity at Boston Red Sox game",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNXhabGZDSGNZNllXRS1teDJqLUs3V0Jja3ktRTNqU2VLRDI0aGhmdGJJU3NjRVU1ZkdibS1laHVubmpQM2lFa1V0VFdRQVZEajg4ajVTVjc1VmR2cENKVHBlMF83VHU4ZXpvcGwzUUpXNnNQMDU4RDkwUnZqWlVnWkVETGQ2NEtQSXpQcUdtNlRBZzBQRGN0cTE3WUJZWkx1Y2RLQll1M3k0MFY0bXRYUzVaaGJUazJWUW1QU1BxRXhqUQ?oc=5",
-      "publisher": "Church News",
-      "date": "Tue, 29 Sep 2026 07:00:00 GMT",
-      "section": "Christian world",
-      "sections": [
-        "Christian world"
-      ],
-      "sources": [
-        {
-          "title": "Latter-day Saints share honors for interfaith efforts and charity at Boston Red Sox game",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNXhabGZDSGNZNllXRS1teDJqLUs3V0Jja3ktRTNqU2VLRDI0aGhmdGJJU3NjRVU1ZkdibS1laHVubmpQM2lFa1V0VFdRQVZEajg4ajVTVjc1VmR2cENKVHBlMF83VHU4ZXpvcGwzUUpXNnNQMDU4RDkwUnZqWlVnWkVETGQ2NEtQSXpQcUdtNlRBZzBQRGN0cTE3WUJZWkx1Y2RLQll1M3k0MFY0bXRYUzVaaGJUazJWUW1QU1BxRXhqUQ?oc=5",
-          "publisher": "Church News",
-          "date": "Tue, 29 Sep 2026 07:00:00 GMT",
           "section": "Christian world"
         }
       ],
@@ -644,26 +644,6 @@
       "reflectionStatus": "needs-editorial-review"
     },
     {
-      "title": "Mozambique Ministry of National Defense condemns ‘religious persecution’ after 34 Catholics beheaded",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZHp5bkEwcFc2dkF0M0Y5NVVNUkhJQ0pwWV9JcTl0MUdxYlMyeTRoQTNuTTltNzl2UXRpWjUzc1JCRWl4MHFnM3I3WVNJZVpOLWoxMDdHZ1l4RUhYdlpSOEZHX2ttQXY1NDVqOHpUSTRWYmdMdUFNbXBkWm9YYUFST0FYeGdjU2E5ZHZYeXpIUDZQeWs1OGVzX3VILVhnc3BOX3JndlFVaXNSZG9ubDNybWRpdng4NmFJaklUZ09MNWlQV1VtVGc?oc=5",
-      "publisher": "EWTN News",
-      "date": "Thu, 31 Dec 2026 22:14:00 GMT",
-      "section": "Christian world",
-      "sections": [
-        "Christian world"
-      ],
-      "sources": [
-        {
-          "title": "Mozambique Ministry of National Defense condemns ‘religious persecution’ after 34 Catholics beheaded",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZHp5bkEwcFc2dkF0M0Y5NVVNUkhJQ0pwWV9JcTl0MUdxYlMyeTRoQTNuTTltNzl2UXRpWjUzc1JCRWl4MHFnM3I3WVNJZVpOLWoxMDdHZ1l4RUhYdlpSOEZHX2ttQXY1NDVqOHpUSTRWYmdMdUFNbXBkWm9YYUFST0FYeGdjU2E5ZHZYeXpIUDZQeWs1OGVzX3VILVhnc3BOX3JndlFVaXNSZG9ubDNybWRpdng4NmFJaklUZ09MNWlQV1VtVGc?oc=5",
-          "publisher": "EWTN News",
-          "date": "Thu, 31 Dec 2026 22:14:00 GMT",
-          "section": "Christian world"
-        }
-      ],
-      "reflectionStatus": "needs-editorial-review"
-    },
-    {
       "title": "Metropolitan of Zambia and Mozambique warns persecution threatens Christianity’s very presence in parts of Africa",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU3hULXJQZ29QQzh1OXFldWRmaHh4QWV1eU1FOGlNTklnTGtTbFJkd0lpNXRXUUU3WVVnTVVlZzQ1OVJ3VzZZLTBlNXhUNWhXLXZnZkQzbHFyVFg3cXp4eklFYmpiZTAzODdmLTRZWFZmWElaYnNCc1dVMmRNcWxBcEYzQm5yOVh0eTZGSEkyMmpPSk9NOVE2ZEt3a2I3RjRWS2dhcGFKTXRkTlhwMm5CTEJrSVNxQXBMTmtydWswM1ktVlZWdGdsdWtxQm1mTF9kczhRT1pB?oc=5",
       "publisher": "Orthodox Times",
@@ -678,6 +658,26 @@
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU3hULXJQZ29QQzh1OXFldWRmaHh4QWV1eU1FOGlNTklnTGtTbFJkd0lpNXRXUUU3WVVnTVVlZzQ1OVJ3VzZZLTBlNXhUNWhXLXZnZkQzbHFyVFg3cXp4eklFYmpiZTAzODdmLTRZWFZmWElaYnNCc1dVMmRNcWxBcEYzQm5yOVh0eTZGSEkyMmpPSk9NOVE2ZEt3a2I3RjRWS2dhcGFKTXRkTlhwMm5CTEJrSVNxQXBMTmtydWswM1ktVlZWdGdsdWtxQm1mTF9kczhRT1pB?oc=5",
           "publisher": "Orthodox Times",
           "date": "Wed, 30 Dec 2026 08:43:09 GMT",
+          "section": "Christian world"
+        }
+      ],
+      "reflectionStatus": "needs-editorial-review"
+    },
+    {
+      "title": "Mozambique Ministry of National Defense condemns ‘religious persecution’ after 34 Catholics beheaded",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZHp5bkEwcFc2dkF0M0Y5NVVNUkhJQ0pwWV9JcTl0MUdxYlMyeTRoQTNuTTltNzl2UXRpWjUzc1JCRWl4MHFnM3I3WVNJZVpOLWoxMDdHZ1l4RUhYdlpSOEZHX2ttQXY1NDVqOHpUSTRWYmdMdUFNbXBkWm9YYUFST0FYeGdjU2E5ZHZYeXpIUDZQeWs1OGVzX3VILVhnc3BOX3JndlFVaXNSZG9ubDNybWRpdng4NmFJaklUZ09MNWlQV1VtVGc?oc=5",
+      "publisher": "EWTN News",
+      "date": "Thu, 31 Dec 2026 22:14:00 GMT",
+      "section": "Christian world",
+      "sections": [
+        "Christian world"
+      ],
+      "sources": [
+        {
+          "title": "Mozambique Ministry of National Defense condemns ‘religious persecution’ after 34 Catholics beheaded",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZHp5bkEwcFc2dkF0M0Y5NVVNUkhJQ0pwWV9JcTl0MUdxYlMyeTRoQTNuTTltNzl2UXRpWjUzc1JCRWl4MHFnM3I3WVNJZVpOLWoxMDdHZ1l4RUhYdlpSOEZHX2ttQXY1NDVqOHpUSTRWYmdMdUFNbXBkWm9YYUFST0FYeGdjU2E5ZHZYeXpIUDZQeWs1OGVzX3VILVhnc3BOX3JndlFVaXNSZG9ubDNybWRpdng4NmFJaklUZ09MNWlQV1VtVGc?oc=5",
+          "publisher": "EWTN News",
+          "date": "Thu, 31 Dec 2026 22:14:00 GMT",
           "section": "Christian world"
         }
       ],
@@ -726,9 +726,9 @@
   ],
   "coverage": {
     "total": 36,
-    "published": 18,
-    "pending": 18,
+    "published": 15,
+    "pending": 21,
     "individuallyReviewed": 0,
-    "topicGuidance": 18
+    "topicGuidance": 15
   }
 }
